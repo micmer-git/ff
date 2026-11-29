@@ -1,7 +1,42 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-29",
  "notes": [
+  {
+   "emoji": "🌳",
+   "titolo": "Chi la dura la vince (ma più bassa)",
+   "tema": "natura",
+   "batch": "29/11, giro X",
+   "origine": "Ricerca X del 29/11 (@htTweets, ripreso da Mongabay l'11/11/2026); verificato sul paper originale in Nature Ecology & Evolution.",
+   "body": "Un ettaro di foresta amazzonica a Caxiuanã, nel Pará. Sotto le chiome, tra uno e quattro metri da terra, [6.000 pannelli di plastica](https://news.mongabay.com/2026/11/how-would-the-amazon-react-if-it-dried-up-a-25-year-old-field-study-has-the-answer/) deviano metà della pioggia in grondaie. Accanto, un ettaro gemello lasciato in pace.\n\nIl conto, su [Nature Ecology & Evolution](https://www.nature.com/articles/s41559-025-02702-x): nei primi 15 anni di siccità artificiale (2002–2016) la parcella perde 85 tonnellate di carbonio per ettaro su 248, il 34% della biomassa. Muoiono soprattutto i giganti, sopra i 50 cm di diametro. Poi, dal 2017 al 2023, la biomassa smette di scendere e si ferma attorno a 163. Meno alberi, più acqua a testa: misurati 352 alberi nel 2023, anche nella secca di El Niño, quelli sopravvissuti hanno foglie idratate come nella foresta di controllo.\n\n**Però, però, però.** Niente collasso, ma una foresta più bassa, più rada, che mette meno carbonio nel legno. Ed è un ettaro asciugato solo da sotto: la siccità vera arriva anche dall'aria calda, proprio quella che colpisce le chiome più alte. I pannelli sono stati tolti a novembre 2024. Per far ricrescere ceibe e andiroba potrebbero servire decenni, o secoli.\n\nL'Amazzonia sa resistere. Basta sacrificare i più alti.",
+   "x_posts": [
+    "https://x.com/htTweets/status/2126924336405893581"
+   ],
+   "links": [
+    [
+     "Sanchez-Martinez, Martius, … Rowland, Mencuccini, Meir (gruppo Esecaflor), Amazon rainforest adjusts to long-term experimental drought, Nature Ecology & Evolution (15/05/2025, open access)",
+     "https://www.nature.com/articles/s41559-025-02702-x"
+    ],
+    [
+     "Mongabay – How would the Amazon react if it dried up? A 25-year-old field study has the answer (11/11/2026)",
+     "https://news.mongabay.com/2026/11/how-would-the-amazon-react-if-it-dried-up-a-25-year-old-field-study-has-the-answer/"
+    ]
+   ],
+   "checks": [
+    "Numeri di biomassa (85 su 248 MgC/ha, 34%, stabilizzazione 2017–2023 a ~163 MgC/ha, 352 alberi) verificati sul paper; il valore esatto dei 163 è troncato nella mia lettura (163,x).",
+    "6.000 pannelli, 1–4 m di altezza, rimozione a novembre 2024, frase di Lucy Rowland sull'aria calda e sui tempi di ricrescita: da Mongabay, non dal paper.",
+    "Il paper è di maggio 2025: la notizia è tornata a girare a novembre 2026. Mongabay data l'inizio al 2001, il paper al 2002 (gennaio): ho usato il paper.",
+    "Autori verificati sulla pagina Nature: primo autore Pablo Sanchez-Martinez, ultimo Patrick Meir."
+   ],
+   "id": "n99",
+   "ord": 116,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🧬",
    "titolo": "Due piccioni con una fava (peptidica)",
