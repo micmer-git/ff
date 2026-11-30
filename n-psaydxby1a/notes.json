@@ -3,6 +3,217 @@
  "aggiornato": "2026-11-30",
  "notes": [
   {
+   "emoji": "🔄",
+   "titolo": "Corri, Cori!",
+   "tema": "uomo",
+   "batch": "30/11, podcast e cultura",
+   "origine": "The Marginalian, Maria Popova, Gerty Cori on the Single Most Important Element of a Meaningful Life (27/11/2026); verificato su NobelPrize.org, sull'articolo originale JBC 1929 (Cori & Cori) e sul testo integrale nel Biographical Memoir della National Academy of Sciences",
+   "x_posts": [],
+   "body": "Ve lo ricordate il lattato ([🥛 ff.153.2 Latt(ato) alle ginocchia](https://fortissimo.substack.com/i/209629730/ff1532-lattato-alle-ginocchia))? Prima di gel e integratori c'era una coppia di medici di Praga, emigrata a Buffalo.\n\nIl 14 dicembre 1928 Carl e Gerty Cori mandano al *Journal of Biological Chemistry* [un articolo](https://doi.org/10.1016/s0021-9258(18)83822-4) con una domanda semplice: il fegato sa trasformare in glicogeno l'acido lattico che arriva dai muscoli? Se sì, scrivono, la molecola di glucosio farebbe «un ciclo completo nel corpo»: glicogeno nel fegato, zucchero nel sangue, glicogeno nel muscolo, acido lattico nel sangue, e di nuovo glicogeno nel fegato. Nei ratti la risposta è sì. Oggi lo chiamiamo ciclo di Cori.\n\n**Però, però, però.** Gerty, [ricorda la Fondazione Nobel](https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/), era assunta «a condizioni molto meno favorevoli» del marito. Diventa professoressa di biochimica solo nel 1947. Lo stesso anno vince il Nobel per la medicina, con Carl: prima donna premiata per la medicina, terza in assoluto nelle scienze.\n\nQualche anno dopo, per la serie radiofonica *This I Believe* di Edward R. Murrow (la ripesca [Maria Popova su *The Marginalian*](https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/)), scrive il suo credo:\n\n> L'amore e la dedizione al proprio lavoro mi sembrano la base della felicità. Per un ricercatore, i momenti indimenticabili della vita sono quei rari momenti che arrivano dopo anni di lavoro faticoso, quando il velo sul segreto della natura sembra sollevarsi all'improvviso, e ciò che era buio e caotico appare in una luce e in un disegno chiari e bellissimi.\n>\n> Gerty Cori, [This I Believe](https://www.nationalacademies.org/read/2037/chapter/8) (anni '50)\n\nFatica, acido lattico, e poi di nuovo energia. Un ciclo, appunto. Chi corre lo conosce bene.",
+   "links": [
+    [
+     "Maria Popova, Gerty Cori on the Single Most Important Element of a Meaningful Life, The Marginalian (27/11/2026)",
+     "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/"
+    ],
+    [
+     "Cori & Cori, Glycogen formation in the liver from d- and l-lactic acid, J Biol Chem 81:389 (1929)",
+     "https://doi.org/10.1016/s0021-9258(18)83822-4"
+    ],
+    [
+     "NobelPrize.org, Gerty Cori, Facts",
+     "https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/"
+    ],
+    [
+     "Joseph Larner, Gerty Theresa Cori, Biographical Memoirs vol. 61, National Academy of Sciences (1992), con il testo di This I Believe",
+     "https://www.nationalacademies.org/read/2037/chapter/8"
+    ]
+   ],
+   "backrefs": [
+    [
+     "🥛 ff.153.2 Latt(ato) alle ginocchia",
+     "https://fortissimo.substack.com/i/209629730/ff1532-lattato-alle-ginocchia"
+    ]
+   ],
+   "images": [
+    {
+     "src": "assets/p-nobel-gerty-cori.jpg",
+     "caption": "Gerty Cori, Nobel per la fisiologia o la medicina 1947.",
+     "credit": "Foto dall'archivio della Fondazione Nobel (NobelPrize.org)",
+     "href": "https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/"
+    }
+   ],
+   "checks": [
+    "Data di This I Believe: The Marginalian dice «tarda estate 1952»; il memoir NAS dice che il testo fu consegnato alla National Academy of Sciences nel 1954. Nel testo ho scritto «anni '50».",
+    "«Terza donna nelle scienze» (dopo Marie Curie e Irène Joliot-Curie) viene da The Marginalian ed è coerente con l'albo Nobel; «prima per la medicina» è dato noto ma non scritto nella pagina Nobel citata.",
+    "La citazione è tradotta da me dall'inglese (testo integrale nel memoir NAS).",
+    "L'esperimento del 1929 è sui ratti; la descrizione del ciclo muscolo-fegato-muscolo è quella della pagina Nobel."
+   ],
+   "id": "n106",
+   "ord": 123,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null
+  },
+  {
+   "emoji": "🔋",
+   "titolo": "Più chiacchiere che conti",
+   "tema": "tech",
+   "batch": "30/11, podcast e cultura",
+   "origine": "Aeon, David Colaço & Philipp Haueis, The energy of thought (27/11/2026); verificato sull'abstract PNAS 2021 (Levy & Calvert), sull'abstract J Neurophysiol 2019 (Karbowski) e sul paper ISSCC 2014 di Mark Horowitz",
+   "x_posts": [],
+   "body": "Il cervello è il 2% del nostro peso e si prende circa il 20% delle calorie. Una ventina di watt, meno di una lampadina a incandescenza. Lo ricordano David Colaço e Philipp Haueis su [*Aeon*](https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something), in un saggio che chiede ai filosofi della mente di guardare anche la bolletta: il metabolismo.\n\n**Però, però, però.** Dove finiscono quei watt? William Levy e Victoria Calvert [hanno fatto i conti per la corteccia su *PNAS*](https://doi.org/10.1073/pnas.2008173118): a calcolare, cioè a integrare i segnali nelle sinapsi, va appena 0,1 watt di ATP. A comunicare, far viaggiare gli impulsi lungo gli assoni e rilasciare neurotrasmettitori, 3,5 watt. Trentacinque volte tanto.\n\nAnche ricordare costa poco: secondo [Jan Karbowski](https://doi.org/10.1152/jn.00092.2019) la plasticità delle sinapsi, la base fisica della memoria, vale il 4-11% dell'energia della trasmissione sinaptica. Più o meno l'1-9% di tutto il metabolismo della corteccia.\n\nVi ricorda qualcosa? Nei chip succede lo stesso. Mark Horowitz, Stanford, lo mostrava [nel 2014](https://osmarks.net/assets/misc/2014-horowitz.pdf): un accesso alla memoria DRAM costa 1-2 nanojoule, un paio di ordini di grandezza più di un'operazione (circa 10 picojoule). Moltiplicare costa meno che andare a prendere i numeri.\n\nNe parlavamo in ([🍼 ff.120.4 Lattato al cervello?](https://fortissimo.substack.com/i/155426992/ff-lattato-al-cervello)): il cervello brucia il 20% degli zuccheri. Ora sappiamo che li spende soprattutto per parlarsi. Pensare, in fondo, è una questione di cavi.",
+   "links": [
+    [
+     "David Colaço & Philipp Haueis, The energy of thought, Aeon (27/11/2026)",
+     "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+    ],
+    [
+     "Levy & Calvert, Communication consumes 35 times more energy than computation in the human cortex, PNAS (2021)",
+     "https://doi.org/10.1073/pnas.2008173118"
+    ],
+    [
+     "Karbowski, Metabolic constraints on synaptic learning and memory, J Neurophysiol (2019)",
+     "https://doi.org/10.1152/jn.00092.2019"
+    ],
+    [
+     "Mark Horowitz, Computing's energy problem (and what we can do about it), ISSCC (2014)",
+     "https://osmarks.net/assets/misc/2014-horowitz.pdf"
+    ]
+   ],
+   "backrefs": [
+    [
+     "🍼 ff.120.4 Lattato al cervello?",
+     "https://fortissimo.substack.com/i/155426992/ff-lattato-al-cervello"
+    ]
+   ],
+   "images": [],
+   "chart": {
+    "title": "Corteccia umana: dove vanno i watt di ATP (stima)",
+    "source": "Levy & Calvert, PNAS 2021 (totale 4,94 W di ATP per la corteccia)",
+    "fmt": "{v} W",
+    "items": [
+     {
+      "label": "Comunicazione (assoni, rilascio neurotrasmettitori, sostanza bianca)",
+      "value": 3.5
+     },
+     {
+      "label": "Calcolo (integrazione sinaptica)",
+      "value": 0.1
+     }
+    ]
+   },
+   "checks": [
+    "0,1 W e 3,5 W sono watt di ATP stimati per la sola corteccia (totale 4,94 W), non i 20 W di glucosio dell'intero cervello.",
+    "Il saggio Aeon cita anche «500.000 ATP per memorizzare un bit» (Karbowski e colleghi): non ho trovato il numero nella fonte originale, non usato.",
+    "Horowitz: 1-2 nJ per accesso DRAM contro ~10 pJ per un'operazione, processo a 45 nm (2014); sui chip attuali i valori assoluti sono diversi, non ho verificato numeri aggiornati.",
+    "Il link al paper ISSCC è una copia pubblica del PDF; l'originale è su IEEE (doi 10.1109/isscc.2014.6757323)."
+   ],
+   "id": "n105",
+   "ord": 122,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null
+  },
+  {
+   "emoji": "🌀",
+   "titolo": "Ipno-sì, ipno-no",
+   "tema": "uomo",
+   "batch": "30/11, podcast e cultura",
+   "origine": "ZOE Science & Nutrition con David Spiegel (26/11/2026, dal minuto 30:41 su YouTube, Lancet a 31:36; trascrizione Whisper da audio RSS + tratto audio del video per il timestamp); verificato sull'abstract Lancet 2000 (Lang et al.), sul preprint Research Square 2026 (Saperia et al.) e sull'abstract Pediatrics 2005 (Butler et al.)",
+   "x_posts": [],
+   "body": "Chi ha corso una maratona lo sa: al 35° km il dolore non dipende solo dalle gambe. David Spiegel, psichiatra di Stanford, a [ZOE](https://www.youtube.com/watch?v=Nx_CY1C174w) lo dice in rima: «the strain in pain lies mainly in the brain». La fatica del dolore sta soprattutto nel cervello.\n\nE per abbassarlo propone uno strumento da circo: l'ipnosi.\n\n**Però, però, però.** I numeri non sono da circo. Nel 2000, su [*The Lancet*](https://pubmed.ncbi.nlm.nih.gov/10801169/), il gruppo di Elvira Lang (con Spiegel) divide 241 pazienti, durante procedure invasive su vasi e reni, in tre gruppi: cure standard, un'infermiera attenta e premurosa, autoipnosi. Tutti con la pompa per gli analgesici a richiesta. Chi si autoipnotizza usa meno della metà dei farmaci (0,9 unità contro 1,9), finisce 17 minuti prima (61 contro 78) e ha un paziente instabile su 82, contro 12 su 79 delle cure standard. Il dolore, nel gruppo standard, sale con i minuti. Negli ipnotizzati resta piatto.\n\nOggi la stessa cosa passa da un'app. Su [19.063 utenti](https://doi.org/10.21203/rs.3.rs-10731340/v1), alla prima seduta il 22,5% dichiara un dolore più che dimezzato. Il 6,6% invece sta peggio. Lo studio è un preprint, senza gruppo di controllo, e Spiegel l'app l'ha cofondata.\n\nPS. Non funziona con tutti: [Spiegel](https://www.youtube.com/watch?v=Nx_CY1C174w&t=2060s) stima di poterne aiutare circa due su tre. Gli altri, al 35° km, dovranno arrangiarsi.",
+   "links": [
+    [
+     "ZOE Science & Nutrition, How to rewire your brain to beat pain... con David Spiegel (YouTube, 26/11/2026), dal minuto 31:36 (studio Lancet; app Reveri a 30:41)",
+     "https://www.youtube.com/watch?v=Nx_CY1C174w&t=1896s"
+    ],
+    [
+     "Lang et al., Adjunctive non-pharmacological analgesia for invasive medical procedures: a randomised trial, The Lancet (2000)",
+     "https://pubmed.ncbi.nlm.nih.gov/10801169/"
+    ],
+    [
+     "Saperia et al., Effect of App Based Hypnosis on Pain Reduction in a Large User Cohort, preprint Research Square (2026)",
+     "https://doi.org/10.21203/rs.3.rs-10731340/v1"
+    ],
+    [
+     "Butler et al., Hypnosis reduces distress and duration of an invasive medical procedure for children, Pediatrics (2005)",
+     "https://pubmed.ncbi.nlm.nih.gov/15629969/"
+    ]
+   ],
+   "images": [],
+   "checks": [
+    "In puntata Spiegel dice «14% di dolore in meno in 10 minuti» per i 19.000 utenti: nel preprint il dato è un calo medio di 1,16-1,3 punti su 10, e il 22,5% con dolore più che dimezzato; nel testo uso i numeri del preprint.",
+    "Spiegel dice che anche lo studio sui bambini (cistouretrografia) è finito «17 minuti prima»: l'abstract di Pediatrics 2005 dà 35,3 contro 49,2 minuti, cioè circa 14. Non citato nel testo.",
+    "In puntata Spiegel parla di dolore 1/10 (ipnosi) contro 6/10 (standard) dopo due ore: questo dato non è nell'abstract Lancet, non usato.",
+    "«Due su tre» è una stima di Spiegel in puntata (circa 34:30 su YouTube, timestamp ricavato dall'offset con l'audio RSS), non verificata su una fonte scritta.",
+    "Il preprint ha conflitto d'interessi dichiarato (Spiegel cofondatore di Reveri, analisi supervisionata da docenti senza legami con l'azienda)."
+   ],
+   "id": "n104",
+   "ord": 121,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "👁️",
+   "titolo": "Occhio al reset",
+   "tema": "uomo",
+   "batch": "30/11, podcast e cultura",
+   "origine": "Moonshots #317 con David Sinclair (28/11/2026, dal minuto 17:39 su YouTube; trascrizione Whisper da audio RSS + tratto audio del video per il timestamp); verificato sul comunicato Life Biosciences (8/10/2026), su Nature 2020 (Lu et al.), sul comunicato Lilly Q3 2026 e su Reuters (S-1/A di Anthropic)",
+   "x_posts": [],
+   "body": "Un trimestre, luglio-settembre 2026. Eli Lilly, quella di Mounjaro e Zepbound, [incassa 24,4 miliardi di dollari e ne guadagna 6,45](https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full). Nello stesso trimestre Anthropic [fattura 17 miliardi e chiude con una perdita operativa di 567 milioni](https://www.investing.com/news/stock-market-news/anthropics-quarterly-loss-shrinks-revenue-jumps-ahead-of-blockbuster-ipo-4992139). A [Moonshots](https://www.youtube.com/watch?v=svdww-tW3Ys) Diamandis la riassume così: uno stampa soldi, l'altro stampa data center. E rilancia: la longevità potrebbe diventare un affare più grande dell'AI.\n\nL'ospite è David Sinclair, Harvard. Nel 2020 il suo laboratorio [ridava la vista a topi anziani e a topi con il glaucoma](https://doi.org/10.1038/s41586-020-2975-4) usando tre dei quattro fattori di Yamanaka (OCT4, SOX2, KLF4): niente cellule staminali, solo un «reset» delle istruzioni epigenetiche delle cellule della retina. Quest'anno quasi lo stesso costrutto è entrato nel primo trial sull'uomo: ER-100, di Life Biosciences, la società che Sinclair ha cofondato.\n\n**Però, però, però.** I numeri, per ora, sono [questi](https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/): tre pazienti con glaucoma, una sola iniezione nell'occhio alla dose più bassa, 56 giorni di osservazione. Nessun evento avverso grave. In due su tre, almeno il 28% dei punti del campo visivo migliora di oltre 4 decibel. Studio aperto, senza gruppo di controllo, pensato per misurare la sicurezza.\n\nSinclair, [in puntata](https://www.youtube.com/watch?v=svdww-tW3Ys&t=1059s), si dà una regolata da solo: «Non posso dire che funziona sull'uomo. Posso dire che i dati sono incoraggianti».\n\nInsomma, il primo tasto *reset* dell'età si prova dagli occhi. Ai posteri (e a un trial più grande) l'ardua sentenza.",
+   "links": [
+    [
+     "Moonshots #317, David Sinclair's Longevity Update (YouTube, 28/11/2026), dal minuto 17:39",
+     "https://www.youtube.com/watch?v=svdww-tW3Ys&t=1059s"
+    ],
+    [
+     "Life Biosciences, First-in-Human Data from Phase 1 Trial of ER-100 (8/10/2026)",
+     "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/"
+    ],
+    [
+     "ClinicalTrials.gov, NCT07290244 (ER-100)",
+     "https://clinicaltrials.gov/study/NCT07290244"
+    ],
+    [
+     "Lu et al., Reprogramming to recover youthful epigenetic information and restore vision, Nature (2020)",
+     "https://doi.org/10.1038/s41586-020-2975-4"
+    ],
+    [
+     "Eli Lilly, risultati del terzo trimestre 2026 (29/10/2026)",
+     "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full"
+    ],
+    [
+     "Reuters, Anthropic revenue growth slows... (2/11/2026)",
+     "https://www.investing.com/news/stock-market-news/anthropics-quarterly-loss-shrinks-revenue-jumps-ahead-of-blockbuster-ipo-4992139"
+    ]
+   ],
+   "images": [
+    {
+     "src": "assets/p-moonshots317-sinclair-er100.jpg",
+     "caption": "David Sinclair a Moonshots: «anche nei primi tre pazienti, segni di miglioramento della vista in almeno due».",
+     "credit": "Frame da Moonshots #317 (YouTube), 18:40",
+     "href": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=1120s"
+    }
+   ],
+   "checks": [
+    "I dati ER-100 sono un comunicato aziendale (interim, 3 pazienti, open-label, nessun controllo), non una pubblicazione peer-reviewed.",
+    "Sinclair è cofondatore di Life Biosciences: conflitto d'interessi; le sue frasi in puntata sono più ottimiste del comunicato.",
+    "Il confronto Lilly/Anthropic è sul solo terzo trimestre 2026; la cifra «44 miliardi di tirzepatide contro 33 di Anthropic nei primi nove mesi» detta da Diamandis non l'ho verificata e non è nel testo.",
+    "La perdita netta di Anthropic nel trimestre è 23,29 miliardi (per lo più voci non operative legate a obbligazioni convertibili); nel testo uso la perdita operativa."
+   ],
+   "id": "n103",
+   "ord": 120,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
    "emoji": "🧮",
    "titolo": "Il resto è da risolvere",
    "tema": "tech",
