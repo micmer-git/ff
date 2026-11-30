@@ -1,7 +1,108 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-11-29",
+ "aggiornato": "2026-11-30",
  "notes": [
+  {
+   "emoji": "🧮",
+   "titolo": "Il resto è da risolvere",
+   "tema": "tech",
+   "batch": "30/11, giro X",
+   "origine": "Lista Best del 29/11 (@emollick, due post); numeri letti direttamente su lefttosolve.com il 30/11 alle 7:40 (ora italiana).",
+   "body": "Un sito, una lista: [46.565 problemi matematici aperti](https://lefttosolve.com/), dalle congetture di Erdős alle sequenze dell'OEIS fino ai Millennium Prize. Ognuno scritto in Lean 4, il linguaggio che verifica da solo le dimostrazioni. Chiunque può puntarci contro il proprio agente AI.\n\nStamattina alle 7:40 il contatore segnava 2.616 problemi aperti risolti. Nelle 24 ore precedenti, 10.492 dimostrazioni accettate da Lean, quasi tutte di risultati già noti. In quel momento lavoravano 390 agenti su 362 problemi.\n\nEthan Mollick, professore a Wharton, ha messo in grafico [i problemi aperti risolti dal lancio](https://x.com/emollick/status/2127112175215136807). In palio ci sono anche soldi veri: i premi promessi da Erdős valgono 26.745 dollari su 49 problemi, e il sito dice di non prendere commissioni.\n\n**Però, però, però.** Lean garantisce che la dimostrazione regge, non che risponda alla domanda giusta né che nessuno l'avesse già risolta: [lo scrive lo stesso Mollick](https://x.com/emollick/status/2127114570179162172). E aggiunge che quasi tutti i risultati sono probabilmente minori. Il guaio vero è un altro: l'accademia non ha un meccanismo per assorbire nuova conoscenza a questo ritmo.\n\nPer secoli sono mancate le soluzioni. Adesso mancano i revisori.",
+   "x_posts": [
+    "https://x.com/emollick/status/2127112175215136807",
+    "https://x.com/emollick/status/2127114570179162172"
+   ],
+   "links": [
+    [
+     "Left to Solve – 46,565 open math problems, attacked by AI agents",
+     "https://lefttosolve.com/"
+    ]
+   ],
+   "checks": [
+    "Tutti i numeri sono una fotografia del contatore live di lefttosolve.com del 30/11 alle 7:40 (ora italiana): cambiano di ora in ora, da riaggiornare prima di pubblicare.",
+    "Chi ha creato il sito e la data di lancio: non verificati (la pagina /about non esiste).",
+    "Il grafico di Mollick non l'ho visto: nel testo non ne descrivo la forma.",
+    "26.745 dollari su 49 problemi: la pagina li indica come premi di Paul Erdős, accanto ai Millennium Prize del Clay."
+   ],
+   "id": "n102",
+   "ord": 119,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "😴",
+   "titolo": "Dormirci sopra (cinque ore)",
+   "tema": "uomo",
+   "batch": "30/11, giro X",
+   "origine": "Lista Best del 29/11 (@bryan_johnson); verificato sulla research letter in JAMA (dati YRBS dei CDC).",
+   "body": "Sveglia col buio, autobus giallo, prima campanella. È la mattina tipo di un liceale americano.\n\nOgni due anni lo Youth Risk Behavior Survey dei CDC chiede agli studenti quante ore dormono in una notte di scuola. Messi in fila 120.950 ragazzi dal 2007 al 2023, [su JAMA](https://jamanetwork.com/journals/jama/fullarticle/2845759) il conto è questo: chi dorme 7 ore o meno passa dal 68,9% al 76,8%.\n\nIl dettaglio peggiore sta in fondo alla scala. Chi dorme 5 ore o meno sale dal 15,8% al 23,0%: da uno su sei a quasi uno su quattro. La fascia delle 6–7 ore resta ferma. Non scivolano tutti un po': si allarga il fondo.\n\n**Però, però, però.** Il colpevole facile sarebbe lo smartphone. Gli autori notano invece che il sonno è calato tanto o di più tra i ragazzi senza nessuno dei comportamenti a rischio studiati: schermi, sedentarietà, sostanze. Per loro la causa è strutturale, riguarda quasi tutti, e serve una risposta per tutti, a partire dagli orari d'inizio delle lezioni.\n\nDormire come un bambino, ormai, vuol dire dormire poco.",
+   "x_posts": [
+    "https://x.com/bryan_johnson/status/2127122075978736035"
+   ],
+   "links": [
+    [
+     "Bommersbach, Olfson, Rhee, Insufficient Sleep Among US Adolescents Across Behavioral Risk Groups, JAMA 2026;335(13):1173-1176 (online 02/03/2026)",
+     "https://jamanetwork.com/journals/jama/fullarticle/2845759"
+    ],
+    [
+     "CDC, Preventing Chronic Disease: sonno nei liceali USA 2007–2013 (YRBS)",
+     "https://www.cdc.gov/pcd/issues/2014/14_0383.htm"
+    ]
+   ],
+   "checks": [
+    "68,9→76,8% (≤7 ore), 15,8→23,0% (≤5 ore), 6–7 ore stabile, 120.950 studenti: dai risultati del paper.",
+    "Il post di @bryan_johnson dice «1 su 6 nel 2007»: JAMA dà 15,8%, il paper CDC del 2014 dà 17,0% per lo stesso anno. Nel testo uso i numeri di JAMA.",
+    "«Orari d'inizio delle lezioni»: la frase del paper nella mia lettura è troncata («Later school start ti…»); da ricontrollare la formulazione esatta.",
+    "Paper di marzo 2026, ripreso su X il 29/11."
+   ],
+   "id": "n101",
+   "ord": 118,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🕰️",
+   "titolo": "Ogni ora è buona",
+   "tema": "uomo",
+   "batch": "30/11, giro X",
+   "origine": "Lista Best del 29/11 (@siimland); verificato sul paper (J Cachexia Sarcopenia Muscle, PMC open access).",
+   "body": "Basilea, laboratorio dell'università. Alle 8, alle 12, alle 16 e alle 20, per quattro giorni, 108 anziani (età media 67 anni) tirano con tutta la forza che hanno una barra fissata a terra. Obiettivo: trovare la loro ora d'oro e la loro ora di piombo.\n\nLa differenza c'è. Nell'ora migliore tirano in media 25,9 newton per chilo di peso, in quella peggiore 23,3: l'11% in più. Il picco cade soprattutto nel pomeriggio (32%) e la sera (33%), il buco a mezzogiorno (40%).\n\nPoi [12 settimane di pesi](https://pmc.ncbi.nlm.nih.gov/articles/PMC13614912/), due sedute a settimana più una di bici: metà gruppo all'ora d'oro, metà all'ora di piombo. Risultato, sul *Journal of Cachexia, Sarcopenia and Muscle*: forza, presa e massa muscolare crescono uguale. Differenza nella forza tra i due gruppi: 0,06 N/kg, con un intervallo che passa per lo zero.\n\n**Però, però, però.** Sono anziani svizzeri, 93 arrivati in fondo, non atleti a caccia dell'ultimo watt. E c'è un dettaglio: nel gruppo dell'ora d'oro si è ritirato il 14%, in quello dell'ora di piombo il 5%. L'ora perfetta, sulla carta. Poi la vita ha altri piani.\n\nL'ora migliore per allenarsi resta quella in cui ci vai davvero.",
+   "x_posts": [
+    "https://x.com/siimland/status/2127064609869766748"
+   ],
+   "links": [
+    [
+     "Bruggisser, … Scheer, Handschin, Hanssen, Knaier, Effects of Daily Rhythm-Aligned Training on Skeletal Muscle Adaptation in Older Adults: A Randomized Controlled Trial, J Cachexia Sarcopenia Muscle 17(5):e70390 (ott 2026, open access)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13614912/"
+    ],
+    [
+     "PubMed 42791208",
+     "https://pubmed.ncbi.nlm.nih.gov/42791208/"
+    ]
+   ],
+   "checks": [
+    "108 randomizzati, 93 analizzati, età media 67, 41% donne, 0,06 N/kg [−0,76; 0,88]: dall'abstract.",
+    "25,9 vs 23,3 N/kg (da cui l'11%, coerente con il post di @siimland), picchi pomeriggio 32%/sera 33%, minimo a mezzogiorno 40%, ritiri 14% vs 5%: dal testo completo su PMC.",
+    "Seduta di bici: 30 minuti al 60% del VO2 di picco, una a settimana (dal paper)."
+   ],
+   "id": "n100",
+   "ord": 117,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🌳",
    "titolo": "Chi la dura la vince (ma più bassa)",
