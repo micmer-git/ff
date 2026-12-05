@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Rome",
+  "research_window": [
+    "2026-11-30",
+    "2026-12-01"
+  ],
+  "coverage": "Ricognizione mirata di fonti pubbliche. Lista X Best e Discord non consultati. Per il podcast sono state consultate le schede ufficiali, non l'audio.",
+  "sources": [
+    {
+      "url": "https://www.eso.org/public/images/potw2648a/",
+      "publisher": "European Southern Observatory",
+      "date": "2026-11-30",
+      "role": "new publication in the research window"
+    },
+    {
+      "url": "https://www.eso.org/public/news/eso2614/",
+      "publisher": "European Southern Observatory",
+      "date": "2026-11-26",
+      "role": "historical context and telescope operators' position"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.09427",
+      "publisher": "Olivier R. Hainaut, author manuscript on arXiv",
+      "date": "2026-04-10",
+      "role": "technical basis"
+    },
+    {
+      "url": "https://www.planetary.org/planetary-radio/book-club-jim-bell",
+      "publisher": "Planetary Radio, The Planetary Society",
+      "date": "2026-11-20",
+      "role": "archive listening recommendation"
+    },
+    {
+      "url": "https://fortissimo.substack.com/i/225930727/ff1582-microscopi-concettuali",
+      "publisher": "Futuro Fortissimo",
+      "date": "2026-11-21",
+      "role": "issue-level cross-reference"
+    },
+    {
+      "url": "https://github.com/micmer-git/ff/blob/main/n-psaydxby1a/brief/2026-11-26.html",
+      "publisher": "Futuro Fortissimo",
+      "date": "2026-11-26",
+      "role": "verified FF cross-reference"
+    }
+  ],
+  "illustration": "Schema inline originale dei diametri nominali pubblicati dall'ESO."
+}
