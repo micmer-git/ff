@@ -1,7 +1,73 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-15",
  "notes": [
+  {
+   "emoji": "☀️",
+   "titolo": "Prendere il sole (dal vicino)",
+   "tema": "natura",
+   "x_posts": [
+    "https://x.com/ember_energy/status/2128338445110046799"
+   ],
+   "body": "Singapore fa oltre il 90% della sua elettricità con gas importato. Spazio per i pannelli, quasi niente: è una città-isola.\n\nDall'altra parte dello stretto c'è la regione indonesiana di Riau. [Ember ha fatto i conti](https://ember-energy.org/latest-insights/investor-certainty-and-community-support-are-key-to-indonesia-singapore-power-trade/) il 30 novembre: un collegamento da 3,4 GW, se operativo entro il 2030, porterebbe 17,2 TWh l'anno di solare con batterie, giorno e notte. Un quarto della domanda elettrica di Singapore. Servono circa 17 GW di pannelli.\n\nCosto di generazione: dal 20 al 24% in meno del gas di Singapore, prima di contare il cavo. Per l'Indonesia, 1,9 miliardi di dollari l'anno di export, più il 20% della produzione tenuto a casa: 5,7 TWh per Sumatra. Gas risparmiato: circa 3,1 miliardi di metri cubi l'anno.\n\n**Però, però, però.** Lo scenario 2030 è illustrativo, non una previsione: lo scrive Ember stessa. I due governi puntano ai 3,4 GW entro il 2035, e il ministro indonesiano dell'energia ha detto che l'export non partirà a breve. Le licenze, in pratica, vengono rivalutate ogni cinque anni. Le banche ne vogliono venti-venticinque.\n\nIl sole c'è, le batterie costano poco. Mancano le firme.",
+   "links": [
+    [
+     "Ember (Lam Pham), Investor certainty and community support are key to Indonesia-Singapore power trade (30/11/2026)",
+     "https://ember-energy.org/latest-insights/investor-certainty-and-community-support-are-key-to-indonesia-singapore-power-trade/"
+    ]
+   ],
+   "checks": [
+    "Il post di Ember dice anche gas di Singapore dal 90% al 65% entro il 2030: non verificato nel testo del report, non usato."
+   ],
+   "id": "n108",
+   "batch": "15/12",
+   "ord": 125,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🦠",
+   "titolo": "Un batterio tira l'altro",
+   "tema": "tech",
+   "x_posts": [
+    "https://x.com/small_LM/status/2130348094030045526"
+   ],
+   "body": "Un ingegnere di machine learning, Ryan Xu, con due settimane di biologia imparata da autodidatta. Niente laboratorio, niente piastre di Petri. Un portatile e una flotta di agenti AI.\n\nIn 4 giorni e mezzo di cloud gli agenti hanno passato al setaccio [61.896 metagenomi pubblici](https://github.com/ry-xu/mag-research/blob/main/docs/search_methodology.md): suolo, acqua, sedimenti, intestini. È il DNA che i ricercatori depositano per obbligo e che quasi nessuno rilegge. Prima hanno riscritto i software standard, più veloci, poi li hanno fatti girare giorno e notte. Conto finale: circa 9.650 dollari, 14 centesimi a campione.\n\nRisultato: [235.511 candidate specie di batteri e archea](https://github.com/ry-xu/mag-research/blob/main/docs/quality_and_validation.md) che non compaiono in cinque grandi cataloghi pubblici. Il catalogo di riferimento, GTDB, ne conta 199.923. Più che raddoppiato, in due settimane.\n\n**Però, però, però.** «Specie» qui vuol dire genoma ricostruito dal DNA, sotto il 95% di somiglianza con tutto il noto. Nessuno le ha coltivate né battezzate. Quelle di alta qualità sono circa 101.000, e il minimo prudente calcolato nel rapporto stesso è 204.000. I report li hanno scritti gli agenti e nessuna rivista li ha ancora rivisti.\n\nIl dettaglio più bello: gli intestini di animali selvatici erano esclusi in partenza. Provati per scrupolo, hanno reso da 71 a 142 specie per dollaro, contro una media di 25. Serviva un outsider per non fidarsi delle regole.",
+   "links": [
+    [
+     "Ryan Xu, mag-research (codice e report tecnici, scritti da agenti AI)",
+     "https://github.com/ry-xu/mag-research"
+    ],
+    [
+     "Quality and validation: 235.511 / 177.774 / 100.925 specie, GTDB R232 = 199.923",
+     "https://github.com/ry-xu/mag-research/blob/main/docs/quality_and_validation.md"
+    ],
+    [
+     "Search methodology: 61.896 metagenomi, ~9.650 $, animali selvatici 71–142 specie/$",
+     "https://github.com/ry-xu/mag-research/blob/main/docs/search_methodology.md"
+    ],
+    [
+     "The AI Spotlight, AI Found 235,000 Candidate Bacteria Species for Under $10,000 (11/12/2026)",
+     "https://theaispotlight.com/a/ai-235000-new-bacteria-species-dwarf-planet-every-science-next/"
+    ]
+   ],
+   "checks": [
+    "Specie candidate (MAG), non descritte formalmente; report scritti da agenti AI, non peer-reviewed."
+   ],
+   "id": "n107",
+   "batch": "15/12",
+   "ord": 124,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🔄",
    "titolo": "Corri, Cori!",
