@@ -1,7 +1,94 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-16",
  "notes": [
+  {
+   "emoji": "🐧",
+   "titolo": "Il pinguino di Schrödinger (vivo a metà)",
+   "tema": "natura",
+   "x_posts": [
+    "https://x.com/gaspworld/status/2132824281545638387"
+   ],
+   "body": "Tre giorni di vela, 700 km a sud-est della Nuova Zelanda. Isole Bounty: granito nudo, niente spiagge, albatri e otarie. Lì vive uno dei pinguini meno studiati al mondo, il pinguino dal ciuffo eretto.\n\nTra il 2022 e il 2024 i ricercatori del Tawaki Project [li hanno contati tutti](https://www.eurekalert.org/news-releases/1148795), con droni calati dalle scogliere e piccoli droni FPV dentro le grotte marine. Prima volta per l'intera specie, su PLOS ONE.\n\nLe Bounty, 50 ettari in tutto, ospitano circa 27.800 coppie, stabili da almeno 25 anni. Le Antipodi, 40 volte più grandi e considerate la roccaforte, ne hanno circa 29.800: [−43% dal 1995](https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/).\n\n**Però, però, però.** Il colpevole non è uno solo. Le colonie piccole si difendono peggio dagli stercorari, che mangiano uova e pulcini; crollati i pinguini saltarocce, forse hanno ripiegato su questi. Tempeste più violente provocano frane. E fuori stagione i pinguini delle Antipodi nuotano fino al fronte polare antartico, quelli delle Bounty restano vicino a casa.\n\nStessa specie, due destini. Dipende da dove vai a pescare.",
+   "links": [
+    [
+     "University of Otago via EurekAlert!, Schrödinger's Penguin: one species, two contrasting outcomes (21/10/2026)",
+     "https://www.eurekalert.org/news-releases/1148795"
+    ],
+    [
+     "Mongabay (Jeremy Hance), Survey of world's least-known penguin finds boom and bust (14/12/2026)",
+     "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/"
+    ]
+   ],
+   "checks": [
+    "Paper PLOS ONE (Mattern et al., 21/10/2026) non letto direttamente: dati dal comunicato di Otago e da Mongabay. Il −43% è di Mongabay; Otago scrive «più del 40%»."
+   ],
+   "id": "n111",
+   "batch": "16/12",
+   "ord": 128,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🕵️",
+   "titolo": "Sottobanco (sempre meno)",
+   "tema": "tech",
+   "x_posts": [
+    "https://x.com/EpochAIResearch/status/2132886308192456930"
+   ],
+   "body": "Marzo 2026: i procuratori americani accusano un cofondatore di Supermicro di aver dirottato verso la Cina 2,5 miliardi di dollari di chip Nvidia, tra il 2024 e il 2025.\n\nQuanto pesava davvero il contrabbando? [Epoch AI l'ha stimato](https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share) partendo dai registri doganali cinesi e sottraendo i chip vendibili legalmente. Nella prima metà del 2025 le importazioni senza licenza valevano il 9% di tutta la potenza di calcolo AI prodotta al mondo, e più di metà di quella che la Cina si procurava.\n\nNel terzo trimestre 2026: 0,79%. I chip cinesi, Huawei e Cambricon, sono al 3,1% dell'offerta mondiale. Le cause, secondo Epoch: più processi negli USA e la stretta di Pechino stessa sugli acquisti di Nvidia.\n\n**Però, però, però.** Sono stime da dogana, e chi contrabbanda ha ottimi motivi per falsificare meglio i documenti. Epoch lo ammette. L'indizio che l'offerta si è ristretta davvero è un altro: a metà 2026 i chip di contrabbando costavano il doppio.\n\nAl mercato nero non si chiede lo scontrino. Basta guardare il prezzo.",
+   "links": [
+    [
+     "Epoch AI (Lucio Melito, Isabel Juniewicz), Chips smuggled to China are a shrinking share of global compute after peaking in early 2025 (14/12/2026)",
+     "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share"
+    ]
+   ],
+   "checks": [],
+   "id": "n110",
+   "batch": "16/12",
+   "ord": 127,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🐷",
+   "titolo": "Del maiale non si butta via niente (nemmeno il rene)",
+   "tema": "uomo",
+   "x_posts": [
+    "https://x.com/PeterDiamandis/status/2132861003280814187"
+   ],
+   "body": "New Hampshire, una cucina. Molly Falco, 58 anni, è tornata a guidare e a preparare la cena per la famiglia. Prima faticava a fare un metro tra la macchina della dialisi e il letto.\n\nIl 22 novembre 2026 è diventata [la prima persona a vivere un anno intero senza dialisi](https://wyss.harvard.edu/news/molly-falco-marks-one-year-off-dialysis-with-a-gene-edited-pig-kidney) con un rene di maiale modificato geneticamente, trapiantato al Massachusetts General Hospital. Lei l'ha chiamato Lily. Il rene è di eGenesis, nata dal laboratorio di George Church a Harvard, dove con CRISPR hanno imparato a modificare decine di punti del genoma del maiale in un colpo solo.\n\nIl problema è tutto nei numeri, quelli citati dal Wyss Institute: più di 90.000 persone in lista d'attesa per un rene, meno di 30.000 trapianti l'anno, circa 550.000 persone in dialisi.\n\n**Però, però, però.** È una paziente, dentro un trial. Leonardo Riella, il medico che l'ha seguita, [lo dice chiaro](https://www.cbc.ca/radio/asithappens/pig-kidney-transplant-one-year-9.7436372): «Non è il traguardo, è un passo». Potrebbero servire anni prima di vederlo fuori dalle sperimentazioni.\n\nDel maiale non si butta via niente. Ora nemmeno il rene.",
+   "links": [
+    [
+     "Wyss Institute, Molly Falco marks one year off dialysis with a gene-edited pig kidney (7/12/2026)",
+     "https://wyss.harvard.edu/news/molly-falco-marks-one-year-off-dialysis-with-a-gene-edited-pig-kidney"
+    ],
+    [
+     "CBC Radio, Pig kidney transplant patient marks 1 year without dialysis (25/11/2026)",
+     "https://www.cbc.ca/radio/asithappens/pig-kidney-transplant-one-year-9.7436372"
+    ]
+   ],
+   "checks": [
+    "I numeri su lista d'attesa, trapianti e dialisi sono del Wyss Institute; il testo non dice esplicitamente che si riferiscono agli USA."
+   ],
+   "id": "n109",
+   "batch": "16/12",
+   "ord": 126,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "☀️",
    "titolo": "Prendere il sole (dal vicino)",
