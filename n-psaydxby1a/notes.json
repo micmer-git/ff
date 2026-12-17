@@ -1,7 +1,98 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-17",
  "notes": [
+  {
+   "emoji": "🐭",
+   "titolo": "Chi cerca trova (ogni 88 anni)",
+   "tema": "natura",
+   "x_posts": [
+    "https://x.com/philstarlife/status/2133393545960599957"
+   ],
+   "body": "Montagne di San Juan, Colorado sud-occidentale, tra circa 2.300 e 2.600 metri. Un animaletto lungo 3 pollici, sui 7-8 centimetri, che pesa meno di una moneta da 5 centesimi di dollaro.\n\nÈ il toporagno Miipʉvʉchi, *Sorex miipuvuchi*, dalla parola ute per «minuscolo». Il gruppo di Christy McCain dell'Università del Colorado a Boulder [l'ha descritto](https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag112/9230146) il 14 dicembre sul Journal of Mammalogy. [È il primo nuovo mammifero terrestre degli Stati Uniti](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades) trovato da esemplari raccolti sul campo dal 1938, l'anno di un topo tascabile del Texas, *Perognathus collis*. Il primo cranio, lungo mezzo pollice, McCain l'aveva raccolto nel 2012. Per esserne certi ci sono voluti un ritorno sul campo nel 2024, una micro-TAC e il genoma.\n\n**Però, però, però.** In tutto ne hanno trovati nove, nel 2024 solo due nonostante le trappole. Probabilmente ha l'areale più piccolo tra i mammiferi del Colorado, in zone che si scaldano, tra pascolo e incendi.\n\nChi cerca trova. Basta aspettare 88 anni.",
+   "links": [
+    [
+     "Journal of Mammalogy, Describing a newly discovered mammal (Eulipotyphla, Soricidae, Sorex) from Southwest Colorado",
+     "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag112/9230146"
+    ],
+    [
+     "CU Boulder Today, CU scientists discover first new land mammal from the US in 8 decades (15/12/2026)",
+     "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+    ]
+   ],
+   "checks": [
+    "Metri e centimetri convertiti da me (7.600–8.500 piedi, 3 pollici). Paper su JMammal non letto per intero: numeri dal comunicato CU Boulder.",
+    "«Primo in 80+ anni» vale per specie descritte da esemplari nuovi, non per quelle separate con analisi genetiche."
+   ],
+   "id": "n114",
+   "batch": "17/12",
+   "ord": 131,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🐧",
+   "titolo": "Largo ai pinguini",
+   "tema": "tech",
+   "x_posts": [
+    "https://x.com/EpochAIResearch/status/2133291674688434268"
+   ],
+   "body": "Il kernel Linux gira sotto la maggior parte dei siti web del mondo e su tutti i 500 supercomputer più veloci. Per entrarci con una modifica si passa una delle revisioni più severe dell'open source.\n\n[Epoch AI ha contato](https://epoch.ai/data/linux-kernel-new-contributors), dalla storia git del kernel, quante persone ogni mese si vedono accettare la prima modifica. Dal 2015 al 2024: circa 120 al mese. Da luglio 2026: quasi 400. A settembre 445, il massimo della serie. Nel 2025 si stava ancora tra 114 e 183.\n\n**Però, però, però.** I dati non dicono quali modifiche siano state scritte con l'AI. Epoch li tiene nel suo osservatorio sugli impatti dell'AI come indizio, non come prova. E gli ultimi mesi possono ancora salire: una modifica accettata impiega fino a un paio di mesi per arrivare nel ramo principale.\n\nIl pinguino ha triplicato gli amici. Chi abbia scritto le loro patch, per ora, resta tra lui e il git log.",
+   "links": [
+    [
+     "Epoch AI, First-time contributors to the Linux kernel (dati e CSV, aggiornati 13/12/2026)",
+     "https://epoch.ai/data/linux-kernel-new-contributors"
+    ]
+   ],
+   "checks": [
+    "Medie calcolate da me sul CSV di Epoch: 2015–2024 ≈ 122/mese; luglio–settembre 2026 ≈ 394/mese (410, 328, 445)."
+   ],
+   "id": "n113",
+   "batch": "17/12",
+   "ord": 130,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🎭",
+   "titolo": "Molto rumore per 40 sterline",
+   "tema": "uomo",
+   "x_posts": [
+    "https://x.com/ResObscura/status/2133204927363330327"
+   ],
+   "body": "Un venerdì di dicembre, un'ora prima che la figlia di due anni torni dall'asilo. Lo storico Benjamin Breen ha sullo schermo una causa del 1593: tra i convenuti c'è un certo William Shakespere, «yeoman di Londra», citato per un debito di 40 sterline. Più o meno due anni di paga di un artigiano.\n\nAccanto a lui ci sono Richard Burbage, con ogni probabilità il primo Amleto, e Samuel Crosse. Finora il primo contatto documentato tra Shakespeare e Burbage era del 1595. [Breen l'ha trovata](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack) con Claude Fable 5.2 dentro Glyph Machina, un archivio digitalizzato di cause inglesi: il modello ha provato centinaia di grafie del nome e in circa un'ora ha ristretto la ricerca da 54.132 righe a 39 voci. L'ipotesi: un prestito per mettere in scena spettacoli, saltato quando la peste chiuse i teatri di Londra.\n\n**Però, però, però.** L'ultima parola l'hanno avuta gli umani: Alan Nelson, Heather Wolfe della Folger Shakespeare Library e altri esperti hanno confermato l'identificazione. E una seconda causa, del 1594, la stavano già studiando Lucy Munro e Jonathan Powell, a mano, in archivio, da mesi.\n\nMolto rumore per 40 sterline. Che, per la cronaca, non risultano restituite.",
+   "links": [
+    [
+     "Benjamin Breen, Finding Shakespeare in a haystack (Res Obscura, 16/12/2026)",
+     "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+    ],
+    [
+     "Glyph Machina, archivio di cause inglesi",
+     "https://glyphmachina.com"
+    ]
+   ],
+   "checks": [
+    "La scoperta è stata riportata dal Times (16/12/2026, p. 3) secondo Breen: articolo non letto direttamente.",
+    "«Non risultano restituite»: il documento dice che i convenuti non si presentarono e lo sceriffo non trovò beni; non sappiamo come finì."
+   ],
+   "id": "n112",
+   "batch": "17/12",
+   "ord": 129,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🐧",
    "titolo": "Il pinguino di Schrödinger (vivo a metà)",
