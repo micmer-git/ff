@@ -3,6 +3,188 @@
  "aggiornato": "2026-12-17",
  "notes": [
   {
+   "emoji": "🧬",
+   "titolo": "Piegati, ma non spiegati",
+   "tema": "tech",
+   "batch": "17/12, podcast e cultura",
+   "origine": "Aeon, Gregor Greslehner, Structural limits (15/12/2026) e Quanta Magazine, intervista a Mohammed AlQuraishi di Claire L. Evans (14/12/2026); verificato sul post di AlQuraishi del 9/12/2018 e su Jumper et al., Nature 2021",
+   "x_posts": [],
+   "body": "Dicembre 2018. Mohammed AlQuraishi, Columbia, una carriera passata a prevedere al computer la forma delle proteine, scrive sul suo blog: [«noi che abbiamo scommesso la carriera nel rendere obsoleti i cristallografi ora temiamo di diventare obsoleti noi»](https://moalquraishi.wordpress.com/2018/12/09/alphafold-casp13-what-just-happened/). Il motivo è AlphaFold di DeepMind, con previsioni [più che doppiamente accurate](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) rispetto allo stato dell'arte. Due anni dopo [AlphaFold2](https://www.nature.com/articles/s41586-021-03819-2) supera il 90% e il problema viene dato per risolto. Nel 2024 arriva mezzo Nobel per la chimica.\n\nPer misurare il salto: la prima struttura di una proteina, la mioglobina, John Kendrew l'aveva pubblicata nel 1958 a colpi di raggi X, e ci aveva vinto il Nobel del 1962. E c'è il [paradosso di Levinthal](https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less): provare tutte le pieghe possibili, un milione al secondo, richiederebbe più dell'età dell'Universo. La cellula ci mette frazioni di secondo.\n\n**Però, però, però.** Il filosofo della scienza Gregor Greslehner, [su Aeon](https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less), ricorda che prevedere la forma non vuol dire capire perché la proteina si piega così: l'AI è un buon strumento scientifico, «niente di più, ma anche niente di meno». E AlQuraishi, [a Quanta](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/), ha un consiglio per i matematici, che nel 2026 vivono lo stesso shock con le dimostrazioni fatte dall'AI: non combattetela. Lui ha alzato l'asticella: simulare da zero un'intera cellula animale.\n\nInsomma, le proteine si sono piegate. Le spiegazioni, per ora, no.",
+   "links": [
+    [
+     "Gregor Greslehner, Structural limits, Aeon (15/12/2026)",
+     "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
+    ],
+    [
+     "Claire L. Evans, A Protein-Folding Expert Would Like a Word With Mathematicians, Quanta Magazine (14/12/2026)",
+     "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+    ],
+    [
+     "Mohammed AlQuraishi, AlphaFold @ CASP13: «What just happened?» (blog, 9/12/2018)",
+     "https://moalquraishi.wordpress.com/2018/12/09/alphafold-casp13-what-just-happened/"
+    ],
+    [
+     "Jumper et al., Highly accurate protein structure prediction with AlphaFold, Nature (2021)",
+     "https://www.nature.com/articles/s41586-021-03819-2"
+    ]
+   ],
+   "images": [],
+   "checks": [
+    "«Più che doppiamente accurate» e «oltre il 90%» sono le semplificazioni di Quanta (a CASP14 AlphaFold2 ha avuto un GDT mediano intorno a 92).",
+    "Le dimostrazioni AI di Navier-Stokes e Riemann citate da Aeon e Quanta sono ancora in discussione; nel testo resto generico."
+   ],
+   "id": "n119",
+   "ord": 136,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "💫",
+   "titolo": "Che giramento di sassi",
+   "tema": "natura",
+   "batch": "17/12, podcast e cultura",
+   "origine": "Quanta Magazine, Robin George Andrews (16/12/2026); verificato sul preprint arXiv 2610.07584 (Vavilov, Eggl, Greenstreet, 6/10/2026)",
+   "x_posts": [],
+   "body": "Fate girare un disco di pizza sopra la testa: troppo veloce, e l'impasto finisce sui muri. Con gli asteroidi pensavamo valesse lo stesso. La regola empirica: se un asteroide fa un giro su sé stesso in meno di 2,2 ore, [deve essere piccolo, sotto i 150-200 metri](https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/). Più grande si sfalda, perché quasi tutti sono mucchi di ghiaia tenuti insieme dalla gravità, come Dimorphos, quello centrato dalla sonda DART della NASA nel 2022.\n\nPoi in Cile si è acceso il Vera C. Rubin Observatory. Nei suoi primi dati Dmitrii Vavilov e colleghi [hanno trovato 66 asteroidi che girano oltre il limite delle 2,2 ore](https://arxiv.org/abs/2610.07584), quasi tutti più larghi di 150 metri. Due superano i 2 km e fanno un giro completo in circa cinque minuti. Il più grosso, il 491384, misura circa 2,5 km e [gira ogni 4,18 minuti](https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/): è il più grande rotatore ultraveloce mai visto.\n\n**Però, però, però.** Dal colore sembrano di tipo C, ricchi di carbonio e argille: proprio la famiglia friabile che, dove le sonde ci si sono posate, ha la consistenza della schiuma del cappuccino. Per restare interi devono avere una coesione interna che oggi nessuno sa spiegare. E se un giorno ne dovessimo deviare uno, conta parecchio sapere se è un masso unico o un sacco di sassi. Rubin ne troverà altri: si stimano [3,7 milioni di nuovi asteroidi nella fascia principale in dieci anni](https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/).\n\nInsomma, il giramento di sassi è ufficiale. Quello di scatole, ai modellisti, pure.",
+   "links": [
+    [
+     "Quanta Magazine, These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don't They? (16/12/2026)",
+     "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+    ],
+    [
+     "Vavilov, Eggl, Greenstreet, Discovery of 2 km ultra-fast rotating asteroid in Rubin DP2 catalog, arXiv 2610.07584 (6/10/2026)",
+     "https://arxiv.org/abs/2610.07584"
+    ]
+   ],
+   "images": [],
+   "checks": [
+    "Lo studio è un preprint arXiv, non ancora peer-reviewed.",
+    "I periodi precisi (5,34 e 4,18 minuti) vengono da Quanta; l'abstract dice «circa cinque minuti».",
+    "Il tipo C è un'ipotesi degli autori basata sul colore; la «schiuma del cappuccino» è la descrizione di Cristina Thomas a Quanta per gli asteroidi di tipo C in generale."
+   ],
+   "id": "n118",
+   "ord": 135,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🌫️",
+   "titolo": "Nebbia d'autore",
+   "tema": "uomo",
+   "batch": "17/12, podcast e cultura",
+   "origine": "Artforum news (16/12/2026) e ARTnews (15/12/2026) sull'inchiesta del podcast Tatort Kunst (Deutschlandfunk); verificato su NDR (16/12/2026, con la replica della Hamburger Kunsthalle)",
+   "x_posts": [],
+   "body": "Una cresta, un uomo di spalle, sotto un mare di nebbia. Chi fa scialpinismo l'ha vissuto almeno una volta, e tutti l'hanno visto in copertina: è il *Viandante sul mare di nebbia* di Caspar David Friedrich, 1817 circa. Nel 2024 la mostra di Amburgo in cui era la star [ha fatto 335.000 visitatori](https://www.artnews.com/art-news/news/caspar-david-friedrich-wanderer-sea-of-fog-attribution-1234810637/).\n\nIl problema: il quadro non è firmato né datato, e [per circa 120 anni nessuno sa dove sia stato](https://www.artnews.com/art-news/news/caspar-david-friedrich-wanderer-sea-of-fog-attribution-1234810637/). Ricompare nel 1938 nella galleria berlinese di Wilhelm August Luz, perito della Camera delle belle arti del Reich, che non dirà mai da dove arriva. Nel 1947, a Wiesbaden, viene esposto con un altro nome: Carl Gustav Carus, amico e collega di Friedrich. Ora un'inchiesta in due puntate del podcast [Tatort Kunst di Deutschlandfunk](https://www.ndr.de/kultur/kunst/der-wanderer-ueber-dem-nebelmeer-zweifel-an-urheberschaft-waechst,nebelmeer-102.html) aggiunge le analisi dei pigmenti: come blu c'è solo il blu di Prussia, mentre Friedrich di solito usava smalto o blu cobalto, e c'è tanto giallo nella giacca verde.\n\n**Però, però, però.** La [Kunsthalle risponde](https://www.artforum.com/news/caspar-david-friedrich-authorship-called-into-question-1234766000/) che blu di Prussia e giallo di cromo Friedrich li usava eccome, e che tra il 1817 e il 1938 mancano documenti anche per molte altre sue opere. E a Dresda c'è [un suo disegno a matita del 3 giugno 1813](https://www.artnews.com/art-news/news/caspar-david-friedrich-wanderer-sea-of-fog-attribution-1234810637/) con quasi la stessa roccia. Dentro, le rocce formano un volto umano: un vizio di Friedrich fin dagli anni di Copenaghen, non di Carus.\n\nInsomma, la nebbia in vetta ha un difetto: non si vede chi c'era prima di noi.",
+   "links": [
+    [
+     "Artforum, Caspar David Friedrich's Authorship of Wanderer Called into Question (16/12/2026)",
+     "https://www.artforum.com/news/caspar-david-friedrich-authorship-called-into-question-1234766000/"
+    ],
+    [
+     "ARTnews, Is Caspar David Friedrich's Most Famous Painting Really His? (15/12/2026)",
+     "https://www.artnews.com/art-news/news/caspar-david-friedrich-wanderer-sea-of-fog-attribution-1234810637/"
+    ],
+    [
+     "NDR, «Der Wanderer über dem Nebelmeer»: Zweifel an Urheberschaft wächst (16/12/2026)",
+     "https://www.ndr.de/kultur/kunst/der-wanderer-ueber-dem-nebelmeer-zweifel-an-urheberschaft-waechst,nebelmeer-102.html"
+    ]
+   ],
+   "images": [
+    {
+     "src": "assets/c-friedrich-wanderer.jpg",
+     "caption": "Il Viandante sul mare di nebbia, attribuito a Caspar David Friedrich, 1817 circa. Hamburger Kunsthalle.",
+     "credit": "Pubblico dominio, via Wikimedia Commons",
+     "href": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+    }
+   ],
+   "checks": [
+    "Il dettaglio dei pigmenti (solo blu di Prussia, niente smalto o blu cobalto, molto giallo) è come lo riporta NDR citando il podcast; non ho visto l'analisi originale.",
+    "Le puntate di Tatort Kunst non le ho ascoltate: fonti secondarie (ARTnews, Artforum, NDR).",
+    "Il volto nelle rocce come «vizio di Friedrich e non di Carus» è la tesi del giornalista Stefan Trinks (FAZ), riportata da ARTnews."
+   ],
+   "id": "n117",
+   "ord": 134,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🎓",
+   "titolo": "Cervelli d'origine controllata",
+   "tema": "tech",
+   "batch": "17/12, podcast e cultura",
+   "origine": "Moonshots EP#322 (15/12/2026, minuto 1:14:25 su YouTube; trascrizione Whisper da audio RSS + tratto audio del video per il timestamp); verificato sul rapporto Carnegie Endowment (Damien Ma e Binyi Yang, 23/9/2026)",
+   "x_posts": [],
+   "body": "Prendete gli autori dei paper accettati a NeurIPS 2025, la conferenza dove passa il meglio dell'AI, e ricostruite il loro percorso. L'ha fatto il Carnegie Endowment, e il risultato è [questo](https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race): il 57% ha fatto l'università in Cina, 11 punti più del 2022. Gli Stati Uniti si fermano al 13%. A [Moonshots](https://www.youtube.com/watch?v=zPQ_tOXu-bw&t=4465s) il numero serve per una domanda scomoda: come si dà un nulla osta di sicurezza ai laboratori di frontiera, se più di metà dei cervelli si è formata lì?\n\nConta anche dove lavorano. Nel 2025 [il 41% di questi ricercatori lavora in Cina e il 34% negli Stati Uniti](https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race); nel 2022 era 46% USA contro 27% Cina. E la prima istituzione per talenti AI oggi è l'Università di Pechino. Nel 2022 era Google.\n\n**Però, però, però.** Gli Stati Uniti restano una calamita: nel 2025 [guadagnano 2.145 ricercatori netti, la Cina ne perde 1.729](https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race). Il flusso tra i due resta quasi a senso unico: 30 ricercatori di origine cinese negli USA per ogni americano in Cina, contro 46 nel 2022. E l'Europa? Il rapporto la dà in affanno, mentre il resto dell'Asia sale.\n\nInsomma, l'AI parla inglese, ma ha studiato in cinese.",
+   "links": [
+    [
+     "Moonshots EP#322, OpenAI's GPT-6.3 Astra and Skydive... (YouTube, 15/12/2026), dal minuto 1:14:25",
+     "https://www.youtube.com/watch?v=zPQ_tOXu-bw&t=4465s"
+    ],
+    [
+     "Damien Ma, Binyi Yang, Who's Ahead in the Global AI Talent Race?, Carnegie Endowment (23/9/2026)",
+     "https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race"
+    ]
+   ],
+   "images": [],
+   "checks": [
+    "«Fatto l'università in Cina» = laurea triennale/undergraduate in Cina (definizione Carnegie di «Chinese-origin»).",
+    "In puntata dicono anche che 7 degli 11 ricercatori di punta del Superintelligence Lab di Meta venivano dalla Cina: non verificato, non usato.",
+    "Campione: autori NeurIPS con carriera ricostruibile, non tutti i ricercatori AI."
+   ],
+   "id": "n116",
+   "ord": 133,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "⚖️",
+   "titolo": "In nome del prompt",
+   "tema": "tech",
+   "batch": "17/12, podcast e cultura",
+   "origine": "Moonshots EP#322 (15/12/2026, minuto 10:05 su YouTube; trascrizione Whisper da audio RSS + tratto audio del video per il timestamp); verificato sul post del Polaris Lab di Princeton (3/12/2026, via beSpacific) e su LawSites (8/12/2026)",
+   "x_posts": [],
+   "body": "Una donna fa causa alla polizia locale per come ha indagato sulla morte di un parente. Il giudice federale respinge. Secondo il rilevatore Pangram, quella sentenza è [scritta per l'88% da un'AI](https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html).\n\nA [Moonshots](https://www.youtube.com/watch?v=zPQ_tOXu-bw&t=605s) lo buttano lì: una quota «non banale» delle sentenze federali americane ormai è scritta dall'AI. Il numero viene da [The Invisible Clerk](https://www.bespacific.com/the-invisible-clerk-are-ai-tools-quietly-shaping-court-opinions/), del Polaris Lab di Princeton. Delle 159.963 sentenze depositate tra gennaio e settembre 2026 ne hanno passate al setaccio oltre 4.700. Stima: AI-assistite l'1,95% nelle corti d'appello federali, il 2,02% nei tribunali distrettuali, il 3,22% nelle corti supreme statali. Alla Corte Suprema, zero.\n\n**Però, però, però.** Un terzo dei passaggi segnalati non è il riassunto dei fatti: è [l'applicazione della legge al caso](https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html), cioè la parte che decide chi vince e fa precedente. E dei 68 giudici con almeno una sentenza segnalata, 20 ne hanno almeno metà con lo stesso marchio da luglio in poi. Dall'altra parte, i numeri escono da un detector, con margini larghi (per le corti d'appello federali tra lo 0,9% e il 3%), e per ora lo studio è un post sul blog: il paper deve ancora arrivare.\n\nInsomma, la legge è uguale per tutti. Il ghostwriter, a quanto pare, pure.",
+   "links": [
+    [
+     "Moonshots EP#322, OpenAI's GPT-6.3 Astra and Skydive... (YouTube, 15/12/2026), dal minuto 10:05",
+     "https://www.youtube.com/watch?v=zPQ_tOXu-bw&t=605s"
+    ],
+    [
+     "Liu, Liao, Saebo, Henderson, The Invisible Clerk: Are AI Tools Quietly Shaping Court Opinions?, Polaris Lab Princeton (3/12/2026), via beSpacific",
+     "https://www.bespacific.com/the-invisible-clerk-are-ai-tools-quietly-shaping-court-opinions/"
+    ],
+    [
+     "Bob Ambrogi, Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI, LawSites (8/12/2026)",
+     "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html"
+    ]
+   ],
+   "images": [],
+   "checks": [
+    "Non ho trovato il post originale sul sito del Polaris Lab: cifre e intervalli dal testo riportato da beSpacific e da LawSites.",
+    "Pangram è un rilevatore commerciale: «88% AI» è la sua stima, non una prova; una sentenza è segnalata se oltre il 10% del testo risulta AI.",
+    "«Non banale» è come lo dicono a Moonshots; il dato reale è circa il 2%."
+   ],
+   "id": "n115",
+   "ord": 132,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
    "emoji": "🐭",
    "titolo": "Chi cerca trova (ogni 88 anni)",
    "tema": "natura",
