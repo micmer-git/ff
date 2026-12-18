@@ -1,7 +1,94 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "notes": [
+  {
+   "emoji": "💼",
+   "titolo": "Il primo milione non fa l'imprenditore",
+   "body": "Se vuoi fondare una grande azienda, meglio nascere ricchi o avere un assegno da un milione in banca? Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen Zidar ed Eric Zwick hanno incrociato le dichiarazioni dei redditi personali e societarie americane dal 2000 al 2022: [10 milioni di nuove imprese](https://opportunityinsights.org/paper/entrepreneurs/). I figli dell'1% più ricco fondano un'azienda [quattro volte più spesso](https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf) di quelli sulla mediana (e sette volte più spesso una «superstar» rispetto persino al 90° percentile); crescere a Salt Lake City triplica le probabilità rispetto a Memphis.\n\nViene da pensare ai soldi. E invece no: analizzando i guadagni improvvisi dei dipendenti di [2.100 aziende quotate in borsa](https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf) (dove i primi dieci assunti incassano in media fino a 21 milioni di dollari), gli economisti calcolano che un milione in più di liquidità aumenta la probabilità di mettersi in proprio solo di [0,55 punti percentuali (+9%)](https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf). In tutto, il capitale iniziale spiega [meno del 2%](https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf) del divario per origine familiare e geografia. E anche i punteggi SAT/ACT spiegano pochissimo.\n\nPerò, però, però. Il fattore che pesa davvero è un altro: l'esperienza nei primi anni di lavoro dentro settori imprenditoriali. Chi finisce per caso nel primo ufficio giusto fonda di più e ottiene rendimenti simili alla media. Non mancano i capitali né i geni: mancano le scrivanie iniziali.",
+   "tema": "uomo",
+   "x_posts": [
+    "https://x.com/MargRev/status/2133797931346255922"
+   ],
+   "links": [
+    [
+     "Chetty, Dossi, Smith, Van Reenen, Zidar, Zwick, Creating New Businesses in America, Opportunity Insights / NBER (12/2026)",
+     "https://opportunityinsights.org/paper/entrepreneurs/"
+    ],
+    [
+     "Paper PDF (Owen Zidar / NBER, 12/2026)",
+     "https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf"
+    ]
+   ],
+   "checks": [],
+   "images": [],
+   "id": "n122",
+   "batch": "18/12",
+   "ord": 139,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🦐",
+   "titolo": "Fresco come un gambero",
+   "body": "Sotto il sole saudita, una maglietta di cotone bagnata di sudore è una trappola: trattiene calore e diventa un parco giochi per i batteri. Alla KAUST di Thuwal il gruppo di Qiaoqiang Gan ha provato a risolverla con gli scarti della pescheria: chitosano estratto da gusci di gamberi e granchi legato a un polimero economico, battezzato [Anti-B](https://www.eurekalert.org/news-releases/1155387) e pubblicato su [*Microsystems & Nanoengineering*](https://www.nature.com/articles/s41378-026-01375-1).\n\nIl tessuto riflette la luce solare e lascia sfuggire il calore corporeo senza elettricità. Su pelle simulata all'aperto in condizioni caldo-umide resta [fino a 12,3 °C più fresco del cotone](https://www.eurekalert.org/news-releases/1155387) e 6,2 °C più fresco dei tessuti protettivi standard; su un volontario umano, sotto un pannello cucito su una T-shirt, la pelle è scesa fino a [5,1 °C sotto](https://www.eurekalert.org/news-releases/1155387) un tessuto rinfrescante commerciale. In più abbatte la crescita batterica fino a [7,6 volte rispetto al cotone](https://www.eurekalert.org/news-releases/1155387) (anche dopo 12 ore in acqua calda) e ha retto 60 giorni su un tetto saudita più raggi UV equivalenti a un anno di sole locale.\n\nPerò, però, però. Per ora Anti-B è un foglio elettrofilato, non una maglia che indosseresti volentieri per correre una maratona: gli autori rimandano comfort, tessitura e gestione del sudore alla «ricerca futura». Ottima notizia per i gusci di gambero, meno per chi sperava di trovarla al Decathlon quest'estate.",
+   "tema": "natura",
+   "x_posts": [
+    "https://x.com/OwenGregorian/status/2133565992093602162"
+   ],
+   "links": [
+    [
+     "Wu et al., A scalable skin-friendly antibacterial radiative cooling textile against extreme heatwaves, Microsystems & Nanoengineering (22/09/2026)",
+     "https://www.nature.com/articles/s41378-026-01375-1"
+    ],
+    [
+     "KAUST / EurekAlert, Engineered fabric cools skin by up to 12 degrees Celsius in extreme heat (9/12/2026)",
+     "https://www.eurekalert.org/news-releases/1155387"
+    ]
+   ],
+   "checks": [],
+   "images": [],
+   "id": "n121",
+   "batch": "18/12",
+   "ord": 138,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🧬",
+   "titolo": "A suon di congetture",
+   "body": "Due mesi, migliaia di agenti AI e una scommessa da [100 milioni di dollari](https://www.anthropic.com/conjectures). Il 17 dicembre Anthropic ha aperto *Claude Conjectures*: un catalogo pubblico di [270 scoperte biologiche candidate](https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/) scovate dando in pasto a Claude database genomici e strutturali aperti, fino a [64.000 lettere di DNA grezzo](https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/) alla volta senza software specialistici.\n\nTra le decine di migliaia di piste emerse e poi filtrate dai biologi dell'azienda ce n'è una che farebbe sobbalzare qualunque libro di testo: alcuni virus potrebbero leggere il codice genetico [a blocchi di otto lettere invece che di tre](https://www.anthropic.com/conjectures). Altre riguardano un gene finora ignorato attivo nel cervello umano e una nuova famiglia di recettori olfattivi che spiegherebbe il fiuto leggendario degli squali.\n\nPerò, però, però. Una congettura non è una scoperta: nessuna delle 270 voci ha passato la peer review, e nel proprio laboratorio Anthropic ha raccolto finora [evidenze sperimentali preliminari solo per quattro](https://www.anthropic.com/conjectures). La stessa azienda ammette che alcune si riveleranno false o già note. Per scoprirlo mette sul piatto fino a 100 milioni in grant per biologi veri: l'AI adesso fabbrica ipotesi in serie, ma in laboratorio tocca ancora sporcarsi le mani.",
+   "tema": "tech",
+   "x_posts": [
+    "https://x.com/tferriss/status/2133805571128340493"
+   ],
+   "links": [
+    [
+     "Anthropic, Introducing Claude Conjectures (17/12/2026)",
+     "https://www.anthropic.com/conjectures"
+    ],
+    [
+     "SiliconANGLE, Anthropic launches Claude Conjectures biology catalog with up to $100M in grants (17/12/2026)",
+     "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+    ]
+   ],
+   "checks": [],
+   "images": [],
+   "id": "n120",
+   "batch": "18/12",
+   "ord": 137,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🧬",
    "titolo": "Piegati, ma non spiegati",
