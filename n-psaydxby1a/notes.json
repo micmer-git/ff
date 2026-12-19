@@ -1,7 +1,92 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-19",
  "notes": [
+  {
+   "emoji": "🕊️",
+   "titolo": "La pace dei genitori elicottero",
+   "body": "Quando il crimine scende, ognuno ha il suo colpevole preferito: più polizia, riforme della giustizia, telecamere, addio alla benzina al piombo. Lo psicologo di Stanford Keith Humphreys, in un passaggio [rilanciato da Tyler Cowen su Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html) (via David Wallace-Wells sul *New York Times*), propone una spiegazione molto più banale: la demografia. Due numeri: quanti giovani ci sono, e quanti adulti li tengono d'occhio.\n\nNegli Stati Uniti il risultato è quella che Humphreys chiama «la generazione più avversa al rischio della storia». Le nascite tra adolescenti (15–19 anni) sono crollate da **61,8 ogni 1.000** nel 1991 a **11,7** nel 2025: oltre l'80% in meno. I ragazzi di terza media (*8th grade*) che hanno bevuto alcol nell'ultimo anno sono passati dal **45%** del 1993 al **10%** del 2026; quelli dell'ultimo anno di liceo dal 73% al 38%. I liceali fumatori? Da oltre il 36% nel 1997 a meno del 4%.\n\n**Però, però, però.** Il dividendo di pace ha un prezzo che conosciamo bene. Quando il rapporto si rovesciava — nel *baby boom* — c'erano più disordine, più crimine e più droghe, dice Humphreys, ma anche i Beatles e i movimenti per i diritti civili. Quando ci sono pochi ragazzi e tanti adulti intorno, spariscono le risse ma arrivano i genitori elicottero e l'ansia sociale.\n\nInsomma: strade più sicure, adolescenti più sobri, e forse un po' meno rock'n'roll. Ai posteri l'ardua sentenza.",
+   "tema": "uomo",
+   "x_posts": [
+    "https://x.com/MargRev/status/2134162347090743676"
+   ],
+   "links": [
+    [
+     "Tyler Cowen, One big reason why crime rates are falling (Marginal Revolution, 19 dic 2026)",
+     "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html"
+    ]
+   ],
+   "checks": [
+    "Citazione di Keith Humphreys (Stanford) e serie storiche riprese dal post di Tyler Cowen su Marginal Revolution (19 dic 2026), che cita l'articolo di David Wallace-Wells sul New York Times (non aperto direttamente per paywall)."
+   ],
+   "images": [],
+   "id": "n125",
+   "batch": "19/12, giro X",
+   "ord": 142,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🐑",
+   "titolo": "Pecore fotovoltaiche",
+   "body": "Siamo abituati all'idea che distese di pannelli solari uccidano il paesaggio. Sull'altopiano tibetano, a quasi 2.900 metri di quota nel Qinghai, è successo l'esatto contrario: il parco fotovoltaico di Talatan — ormai **609 chilometri quadrati** su terreno in origine quasi del tutto desertificato — ha funzionato da frangivento e parasole gigante.\n\nSecondo il monitoraggio locale [riportato da The Sheep Site](https://www.thesheepsite.com/tibetan-sheep-graze-beneath-solar-panels-in-qinghai-restoration-project), sotto i pannelli la velocità del vento si è dimezzata, l'evaporazione del suolo è calata del 30% e la copertura vegetale è risalita attorno all'80%. Fin troppo bene: l'erba cresce così alta da fare ombra ai moduli e tagliare la produzione. La soluzione? Oltre **20.000 pecore tibetane** l'anno, portate al pascolo tra le file da 18 cooperative di villaggio su 32 zone.\n\n**Però, però, però.** Conviene distinguere la cartolina dalla climatologia. Uno [studio peer-reviewed su *Theoretical and Applied Climatology*](https://link.springer.com/article/10.1007/s00704-026-06697-8) (novembre 2026), confrontando Talatan con un'area di controllo a 66,3 km, conferma che i pannelli frenano davvero il vento fino a un raggio di **20 km** (massimo calo tra 10 e 15 km, soprattutto in autunno), mentre sulle medie di lungo periodo di temperatura e umidità non trova cambiamenti statisticamente significativi.\n\nNiente miracoli climatici globali, insomma: solo ombrello, erba e pecore che fanno manutenzione gratis. Agrivoltaico involontario.",
+   "tema": "natura",
+   "x_posts": [
+    "https://x.com/archpng/status/2133849773585166344"
+   ],
+   "links": [
+    [
+     "Yue Ding & Mengtian Fan, The influences of the desert photovoltaic power station on local climate (Theoretical and Applied Climatology, nov 2026)",
+     "https://link.springer.com/article/10.1007/s00704-026-06697-8"
+    ],
+    [
+     "The Sheep Site, Tibetan sheep graze beneath solar panels in Qinghai restoration project (17 dic 2026)",
+     "https://www.thesheepsite.com/tibetan-sheep-graze-beneath-solar-panels-in-qinghai-restoration-project"
+    ]
+   ],
+   "checks": [
+    "Le cifre su vento (-50%), evaporazione (-30%), copertura vegetale (80%), 609 km² e oltre 20.000 pecore / 18 cooperative vengono dal monitoraggio locale della prefettura riportato dalla stampa (The Tribune / The Sheep Site). Lo studio peer-reviewed su Theoretical and Applied Climatology (nov 2026) conferma la riduzione netta significativa della velocità del vento fino a 20 km dal parco, ma non trova variazioni statisticamente significative nelle medie di lungo periodo di temperatura e umidità."
+   ],
+   "images": [],
+   "id": "n124",
+   "batch": "19/12, giro X",
+   "ord": 141,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🪐",
+   "titolo": "Tre corpi, nessuna scorciatoia",
+   "body": "Due pianeti che si girano intorno li risolvi a mano, con le leggi di Keplero. Ne aggiungi un terzo, e da tre secoli Newton in poi nessuno riesce a scrivere una formula chiusa. Restava però una domanda da informatici: magari non c'è la formula elegante, ma un algoritmo furbo riesce comunque ad approssimare dove finiranno quei tre sassi?\n\nRisposta secca: no. In un [preprint pubblicato su arXiv](https://arxiv.org/abs/2612.22767), Ilan Doron-Arad ed Elchanan Mossel dimostrano che il problema newtoniano dei tre corpi è **PSPACE-hard** — cioè difficile almeno quanto i problemi NP-completi, e probabilmente molto di più. Tradotto: nessun algoritmo efficiente può approssimare in generale le distanze tra i corpi nemmeno entro un fattore esponenziale, persino su traiettorie piane, senza collisioni e a tempo fisso. Il trucco della dimostrazione è geniale: usare le deflessioni gravitazionali di due corpi che orbitano attorno a un terzo più pesante come porte logiche di un computer.\n\n**Però, però, però.** La vera notizia sta nella penultima riga dell'abstract: la dimostrazione del teorema principale è stata **trovata usando un'AI** e poi verificata formalmente in *Lean*.\n\nUn'intelligenza artificiale che dimostra, nero su bianco, che nemmeno l'universo di Newton accetta scorciatoie computazionali. Cixin Liu avrebbe già pronto il sequel.",
+   "tema": "tech",
+   "x_posts": [
+    "https://x.com/MortalsOfEarth/status/2134142895624171934"
+   ],
+   "links": [
+    [
+     "Ilan Doron-Arad & Elchanan Mossel, The Three-Body Problem is Computationally Hard (arXiv:2612.22767, 14 dic 2026)",
+     "https://arxiv.org/abs/2612.22767"
+    ]
+   ],
+   "checks": [
+    "Preprint arXiv:2612.22767 del 14 dicembre 2026 (non ancora sottoposto a peer review su rivista; la dimostrazione del teorema principale è però verificata formalmente in Lean)."
+   ],
+   "images": [],
+   "id": "n123",
+   "batch": "19/12, giro X",
+   "ord": 140,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "💼",
    "titolo": "Il primo milione non fa l'imprenditore",
