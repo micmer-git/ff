@@ -1,7 +1,100 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-19",
+ "aggiornato": "2026-12-20",
  "notes": [
+  {
+   "emoji": "🍎",
+   "titolo": "L'AI in classe? Meglio in cattedra",
+   "tema": "uomo",
+   "batch": "20/12, giro X",
+   "body": "A scuola siamo in piena psicosi da divieto: smartphone negli armadietti, temi scritti a penna, rilevatori di testi generati dall'AI che scambiano per bot persino i compiti fatti a mano. Tutti fissati su cosa succede quando il chatbot finisce sul banco dello studente. Quasi nessuno si era chiesto cosa succeda se lo metti invece sulla cattedra.\n\nLa prima risposta su scala nazionale negli Stati Uniti arriva dal [working paper NBER 36146](https://www.nber.org/papers/w36146) di Christopher Campos, Eric Chyn, Ryan Lee e John Singleton (rilanciato oggi da [Tyler Cowen su Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html)). Incrociando i contratti di acquisto dei distretti scolastici con i risultati degli studenti in matematica e inglese, gli autori stimano che l'adozione di piattaforme di AI generativa pensate per gli insegnanti alza i punteggi di **+0,066 deviazioni standard** dopo due anni. E alle scuole medie il salto raddoppia: **+0,136 deviazioni standard**. Il tutto con licenze che costano **pochi dollari l'anno per studente**.\n\n**Però, però, però.** Il meccanismo non è la magia del silicio: i presidi dei distretti che adottano la piattaforma riportano più didattica differenziata e a piccoli gruppi — i docenti usano l'AI per adattare esercizi e materiali ai singoli livelli — e soprattutto più formazione per gli insegnanti. E il guadagno è maggiore dove i due ingredienti vanno insieme. Forse il modo migliore per salvare la scuola dall'AI non è cacciarla dall'aula, ma darla a chi insegna prima ancora che a chi copia.",
+   "x_posts": [
+    "https://x.com/MargRev/status/2134526739946848722"
+   ],
+   "links": [
+    [
+     "Christopher Campos, Eric Chyn, Ryan Lee & John Singleton, The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER Working Paper 36146, dic 2026)",
+     "https://www.nber.org/papers/w36146"
+    ],
+    [
+     "Tyler Cowen, The Effects of Teacher-Facing Generative AI (Marginal Revolution, 20 dic 2026)",
+     "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html"
+    ]
+   ],
+   "checks": [
+    "NBER Working Paper 36146 (dicembre 2026, non ancora peer-reviewed su rivista). Tutti i numeri (+0,066 SD generale a 2 anni, +0,136 SD alle scuole medie, costo di pochi dollari/studente/anno) verificati direttamente sull'abstract ufficiale NBER."
+   ],
+   "images": [],
+   "id": "n128",
+   "ord": 145,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🦎",
+   "titolo": "Salvare chi ci ha dato Ozempic",
+   "tema": "natura",
+   "batch": "20/12, giro X",
+   "body": "Ogni volta che sentite parlare di Ozempic, Wegovy e dell'impero farmaceutico dei GLP-1, dovreste fare un inchino a un rettile velenoso del deserto: il mostro di Gila. Negli anni Novanta John Eng e Jean-Pierre Raufman trovarono nel suo veleno un ormone simile al nostro GLP-1 ma molto più longevo, da cui nel 2005 nacque Byetta, il capostipite di tutti i farmaci dimagranti di oggi.\n\nQuando però Pebbles, un mostro di Gila del Creature Conservancy vicino ad Ann Arbor, ha preso il *Cryptosporidium* — un parassita quasi sempre letale per i rettili — non esisteva nessuna cura. Aveva perso circa il **30% del peso corporeo** e il veterinario consigliava l'eutanasia. Il chimico Tim Cernak (University of Michigan, ex Merck) ha isolato il parassita al microscopio elettronico e usato l'AI per setacciare la letteratura medica in cerca di una molecola già esistente: è saltata fuori la **paromomicina**. **Sette dosi** nascoste in topi e quaglie, e ad aprile 2026 Pebbles era in remissione da un anno intero, come racconta [Brad Feld sul suo blog](https://feld.com/archives/2026/12/saving-pebbles-the-gila-monster/) rilanciando il [TED talk di Cernak sulla *conservation chemistry*](https://www.youtube.com/watch?v=ejRUjfyCYrA).\n\n**Però, però, però.** C'è un dettaglio che dice tutto sulla nostra scala di priorità: prima di trovare un filantropo privato, Cernak aveva chiesto finanziamenti a un'azienda farmaceutica che incassa miliardi grazie ai farmaci ispirati al mostro di Gila. Risposta? Zero dollari. Riconoscenza evolutiva non pervenuta.",
+   "x_posts": [
+    "https://x.com/bfeld/status/2134471101698945116"
+   ],
+   "links": [
+    [
+     "Brad Feld, Saving Pebbles the Gila Monster (20 dic 2026)",
+     "https://feld.com/archives/2026/12/saving-pebbles-the-gila-monster/"
+    ],
+    [
+     "Tim Cernak, Meet the Chemists Saving Endangered Animals (TED, dic 2026)",
+     "https://www.youtube.com/watch?v=ejRUjfyCYrA"
+    ]
+   ],
+   "checks": [
+    "Storia raccontata da Brad Feld (20 dic 2026) sulla base del lavoro di Tim Cernak (University of Michigan, ex Merck) e del suo TED talk pubblicato questa settimana (dicembre 2026). Cifre confermate dal post di Feld: perdita del ~30% del peso corporeo, 7 dosi di paromomicina, remissione confermata per un anno ad aprile 2026."
+   ],
+   "images": [],
+   "id": "n127",
+   "ord": 144,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "📐",
+   "titolo": "Un milione di dollari, zero autori umani",
+   "tema": "tech",
+   "batch": "20/12, giro X",
+   "body": "Nel 2000 il Clay Mathematics Institute ha messo un milione di dollari su ciascuno dei sette *Millennium Prize Problems*. Ventisei anni dopo ne abbiamo incassato uno solo (la congettura di Poincaré, e Perelman ha pure rifiutato l'assegno). Ieri sera Sam Altman e Greg Brockman hanno lasciato su X un link senza commenti, come si fa quando si vuole far saltare la sedia ai matematici: un [preprint di OpenAI sulla congettura di Birch e Swinnerton-Dyer](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md) per tutte le curve ellittiche sui razionali.\n\nI numeri dell'operazione fanno girare la testa prima ancora delle equazioni. Il rilascio (archiviato come *family 386*) comprende **quattro manoscritti** per un totale di circa **2.569 pagine** — solo quello sul rango di BSD ne conta **896** — affiancati da una [formalizzazione in Lean](https://github.com/openai/math/blob/main/lean/docs/386.md) che copre l'uguaglianza del rango, la finitezza dei gruppi di Tate–Shafarevich e l'ipotesi di Riemann per curve ellittiche. Nell'intestazione del repository non compare nessun autore umano: solo un modello interno non ancora rilasciato.\n\n**Però, però, però.** Prima di stappare lo champagne conviene leggere le note a piè di pagina. Su ℚ la dimostrazione stabilisce la parte sul rango ma lascia indeterminato in generale il coefficiente dominante della formula completa; e soprattutto, a poche ore dalla pubblicazione, nessun matematico indipendente ha ancora verificato che le definizioni scritte in Lean coincidano davvero con il problema originale senza scappatoie nascoste. Se regge, sarà la prima medaglia Fields senza codice fiscale. Altrimenti, il più colossale *bluff* da 2.500 pagine della storia della matematica.",
+   "x_posts": [
+    "https://x.com/sama/status/2134459705598894566"
+   ],
+   "links": [
+    [
+     "OpenAI, On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q (GitHub openai/math, 19 dic 2026)",
+     "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md"
+    ],
+    [
+     "OpenAI, Lean guide – Family 386 (GitHub openai/math)",
+     "https://github.com/openai/math/blob/main/lean/docs/386.md"
+    ]
+   ],
+   "checks": [
+    "Preprint rilasciato da OpenAI il 19 dicembre 2026 su GitHub (family 386) e alphaXiv con formalizzazione in Lean; nessun matematico esterno ha ancora verificato la dimostrazione né controllato le definizioni Lean. Su Q il risultato copre la parte sul rango e lascia indeterminato in generale il coefficiente dominante (le cifre sulle pagine, 896 e ~2.569, provengono dal resoconto di AI Chat Daily sul rilascio)."
+   ],
+   "images": [],
+   "id": "n126",
+   "ord": 143,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🕊️",
    "titolo": "La pace dei genitori elicottero",
