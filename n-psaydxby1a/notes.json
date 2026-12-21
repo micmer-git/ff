@@ -3,6 +3,183 @@
  "aggiornato": "2026-12-21",
  "notes": [
   {
+   "emoji": "💔",
+   "titolo": "L'empatia che non era morta",
+   "tema": "uomo",
+   "batch": "21/12, podcast e cultura",
+   "origine": "Noema Magazine (17/12/2026, «The End Of Empathy» di Jacob Baynham); verificato su Konrath et al. 2011 (PubMed 20688954) e Masserman et al. 1964 (PubMed 14239459)",
+   "x_posts": [],
+   "images": [],
+   "body": "Nel 2025 Elon Musk dice da Joe Rogan che «la debolezza fondamentale della civiltà occidentale è l'empatia», un *bug* da sfruttare. E da quindici anni chiunque parli del crollo morale dei giovani cita la celebre meta-analisi di [Sara Konrath et al. (2011)](https://pubmed.ncbi.nlm.nih.gov/20688954/) su 72 campioni e **13.737 studenti** universitari americani tra il 1979 e il 2009: *empathic concern* giù del **48%**, capacità di mettersi nei panni altrui (*perspective-taking*) giù del **34%**.\n\n**Però, però, però.** Come ricostruisce Jacob Baynham su [Noema](https://www.noemamag.com/the-end-of-empathy), Konrath aveva fotografato proprio il punto più basso della curva. Nel suo aggiornamento successivo sul decennio **2009–2018** (con Alison Jane Martingano), sia l'empatia emotiva sia il *perspective-taking* tra gli studenti americani sono **risaliti** (non ancora ai livelli del 1979, ma in chiara ripresa). E negli ultimi dieci anni gli studi trovano persino una lieve correlazione *positiva* tra uso dei social ed empatia. Del resto l'altruismo non è un'invenzione occidentale recente: già nel [1964 Masserman et al.](https://pubmed.ncbi.nlm.nih.gov/14239459/) mostrarono che macachi rhesus preferivano **digiunare fino a 12 giorni** pur di non tirare una catena che dava una scossa elettrica a un altro macaco.\n\nIl vero corto circuito, avverte la sociologa del MIT Sherry Turkle, non è che gli umani abbiano smesso di sentire. È che i *chatbot* simulano una *«pretend empathy»* dove *«there is nobody home»* — e a forza di frequentarla, rischiamo di accontentarci della recita.",
+   "links": [
+    [
+     "Noema – The End Of Empathy (17/12/2026)",
+     "https://www.noemamag.com/the-end-of-empathy"
+    ],
+    [
+     "Konrath et al. 2011, PSPR (PubMed)",
+     "https://pubmed.ncbi.nlm.nih.gov/20688954/"
+    ],
+    [
+     "Masserman et al. 1964, Am J Psychiatry (PubMed)",
+     "https://pubmed.ncbi.nlm.nih.gov/14239459/"
+    ]
+   ],
+   "checks": [
+    "Konrath et al. 2011 (PMID 20688954): verificati 72 campioni, N=13.737 studenti USA, 1979–2009, calo più marcato dopo il 2000 su Empathic Concern e Perspective Taking; le percentuali esatte −48% e −34% sono riportate da Noema citando lo studio.",
+    "Aggiornamento Konrath/Martingano 2009–2018 (ripresa dell'empatia): riportato da Noema e confermato dal titolo/snippet SPSP (spsp.org ha risposto 403 al fetch diretto).",
+    "Masserman et al. 1964 (PMID 14239459): titolo e studio verificati su PubMed; il dettaglio «fino a 12 giorni di digiuno» è riportato da Noema."
+   ],
+   "id": "n136",
+   "ord": 153,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🏛️",
+   "titolo": "18 miliardi all'asta, 36 a casa",
+   "tema": "uomo",
+   "batch": "21/12, podcast e cultura",
+   "origine": "Artforum (17/12/2026 Sotheby's $9,7B e 18/12/2026 tagli Guggenheim NY); verificato su Artnet News (Christie's $8,5B) e Bloomberg",
+   "x_posts": [],
+   "images": [],
+   "body": "Due notizie uscite a ventiquattr'ore di distanza sulla stessa pagina di *Artforum* raccontano la spaccatura dell'arte contemporanea meglio di qualunque saggio.\n\nIl 17 dicembre [Sotheby's annuncia vendite record per **9,7 miliardi di dollari** nel 2026](https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167/) (+36% in un anno, il massimo dalla fondazione nel 1744: 4,9 miliardi di *fine art*, 2,9 di lusso, 1,6 di auto). Una settimana prima [Christie's aveva chiuso a **8,5 miliardi**](https://news.artnet.com/market/christies-2026-results-2848495) (+38%, record in 260 anni di storia, con un Pollock da 181,2 milioni e gli offerenti Gen Z saliti del 53%). Totale delle due case d'asta: **18,2 miliardi di dollari** in un solo anno.\n\n**Però, però, però.** Il giorno dopo, 18 dicembre, il [Guggenheim di New York licenzia **36 dipendenti**](https://www.artforum.com/news/layoffs-at-guggenheim-in-wake-of-abu-dhabi-outpost-opening-1234766215/) — il **14%** dei suoi ~250 lavoratori, quarto giro di tagli in sei anni — esattamente **una settimana dopo** aver tagliato il nastro del nuovo Guggenheim di Abu Dhabi progettato da Frank Gehry da **1 miliardo di dollari**. A New York gli ingressi non sono mai tornati ai livelli pre-Covid, l'aumento dei biglietti non è bastato e la dotazione (*endowment*) è scesa a 127 milioni di dollari dopo 40 milioni di prelievi: appena sopra i 108 milioni del 2008 e circa un quarto di musei paragonabili come il Whitney o il Philadelphia Museum of Art.\n\nL'arte non è mai stata così ricca in sala d'asta — né così a corto di fiato nei musei dove si entra pagando un biglietto.",
+   "links": [
+    [
+     "Artforum – Sotheby's $9,7B (17/12/2026)",
+     "https://www.artforum.com/news/sothebys-projects-record-9-7-billion-in-sales-2026-1234766167/"
+    ],
+    [
+     "Artnet – Christie's $8,5B (11/12/2026)",
+     "https://news.artnet.com/market/christies-2026-results-2848495"
+    ],
+    [
+     "Artforum – Tagli al Guggenheim NY (18/12/2026)",
+     "https://www.artforum.com/news/layoffs-at-guggenheim-in-wake-of-abu-dhabi-outpost-opening-1234766215/"
+    ]
+   ],
+   "checks": [
+    "Sotheby's $9,7B (+36%, record dal 1744; fine art $4,9B, luxury $2,9B, auto $1,6B): verificato su Artforum (17/12/2026).",
+    "Christie's $8,5B (+38%, record in 260 anni; Pollock Number 7A $181,2M; Gen Z bidders +53%): verificato su Artnet News (11/12/2026).",
+    "Guggenheim NY: 36 licenziamenti (~14% di ~250 dipendenti), quarto taglio in 6 anni, una settimana dopo l'apertura di Abu Dhabi ($1B, Gehry), endowment a $127M a fine 2025 ($40M prelevati, $108M nel 2008, ~25% di Whitney/Philadelphia): verificato su Artforum (18/12/2026, che cita NYT) e Bloomberg."
+   ],
+   "id": "n135",
+   "ord": 152,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🐸",
+   "titolo": "Il singhiozzo del girino",
+   "tema": "natura",
+   "batch": "21/12, podcast e cultura",
+   "origine": "The Marginalian (18/12/2026, «How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups»); verificato su Straus et al. 2003 (BioEssays, PubMed 12539245)",
+   "x_posts": [],
+   "images": [],
+   "body": "Oliver Sacks ha ventisette anni ed è al suo primo turno da specializzando quando un paziente, dopo un intervento, inizia a singhiozzare senza tregua per **sei giorni**. I farmaci falliscono tutti. Tra lo scetticismo dei colleghi, Sacks fa entrare un ipnotista: uno schiocco di dita e il singhiozzo sparisce per sempre.\n\nPerché un bug così assurdo — inspirazione brusca e glottide che si chiude di colpo con quel ridicolo *«hic»* — esiste ancora nel nostro tronco encefalico? Su [The Marginalian](https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/) Maria Popova riprende l'ipotesi filogenetica di [Straus et al. su *BioEssays* (2003)](https://pubmed.ncbi.nlm.nih.gov/12539245/): il singhiozzo ha la stessa identica firma neurale della **ventilazione branchiale dei girini** e degli anfibi a doppia respirazione. Quando un girino pompa acqua sulle branchie senza allagarsi i polmoni, contrae i muscoli inspiratori e sigilla la glottide: in pratica fa un unico, lunghissimo singhiozzo. Come il riflesso degli anfibi, anche il nostro si placa aumentando la CO₂ inalata o con il baclofene (agonista GABA-B).\n\n**Però, però, però.** Se non abbiamo più le branchie da centinaia di milioni di anni, perché l'evoluzione non ha cancellato quel codice *legacy*? Secondo Straus e colleghi, quel circuito arcaico è sopravvissuto nei mammiferi perché ha permesso di costruire i generatori di ritmo della faringe che servono ai neonati per **poppare e respirare insieme** senza soffocare.\n\nPortiamo in testa centomila miliardi di sinapsi e, nel retrobottega del cervello, la valvola di emergenza di un girino. La prossima volta che vi prende il singhiozzo, almeno sapete con chi prendervela.",
+   "links": [
+    [
+     "The Marginalian (18/12/2026)",
+     "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/"
+    ],
+    [
+     "Straus et al. 2003, BioEssays (PubMed)",
+     "https://pubmed.ncbi.nlm.nih.gov/12539245/"
+    ]
+   ],
+   "checks": [
+    "Straus et al. 2003 (BioEssays, PMID 12539245) verifica: chiusura della glottide in inspirazione, inibizione da aumento di CO2, abolizione da baclofene (agonista GABA-B), omologia con la ventilazione branchiale negli anfibi bimodali (rane/girini) e conservazione nei mammiferi legata a suzione/respirazione.",
+    "L'episodio del paziente di Oliver Sacks con singhiozzo da sei giorni guarito dall'ipnotista proviene dal racconto di Maria Popova sulle memorie di Sacks."
+   ],
+   "id": "n134",
+   "ord": 151,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🍄",
+   "titolo": "Funghi al sole (per la vitamina D)",
+   "tema": "natura",
+   "batch": "21/12, podcast e cultura",
+   "origine": "ZOE Science & Nutrition (17/12/2026, «2026 wrapped - Part 1», min 23:00–27:15, Prof. Robin May); verificato sulla review di Cardwell et al. 2018 (Nutrients, PubMed 30322118)",
+   "x_posts": [],
+   "images": [],
+   "body": "Prendete una vaschetta di funghi del supermercato, toglieteli dalla plastica e metteteli sul tavolo in giardino a prendere il sole per un'ora o due. Non dietro il vetro della finestra, che filtra gli UV-B: proprio fuori, all'aria aperta. Sembra una ricetta da stregoni, e invece è chimica pura.\n\nNella puntata [2026 Wrapped di ZOE](https://zoe.com/learn/2026-wrapped-the-best-health-tips-of-the-year-part-1) il microbiologo Robin May (già ospite dell'[episodio sui funghi](https://zoe.com/learn/how-to-unlock-the-secret-power-of-the-mushrooms)) spiega perché i funghi industriali cresciuti al buio hanno quasi zero vitamina D: proprio come la nostra pelle, i funghi convertono una molecola della membrana (l'ergosterolo) in **vitamina D2** grazie ai raggi ultravioletti. La magia è che la reazione è spontanea e funziona anche *dopo* la raccolta. La [review su *Nutrients* di Cardwell et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/30322118/) conferma che funghi freschi esposti al sole o a lampade UV mantengono **oltre 10 µg di vitamina D2 per 100 g** anche dopo conservazione e cottura — praticamente l'intero fabbisogno giornaliero raccomandato in una porzione da 50–100 grammi, dall'unica fonte alimentare non animale e non fortificata.\n\n**Però, però, però.** Occhio a come li cucinate: vitamine B, C e potassio nei funghi sono idrosolubili, quindi bollirli e buttare l'acqua significa scaricare nel lavandino metà del tesoro (se li cuocete nel sugo, invece, resta tutto lì). E la vitamina D dei funghi è D2, meno comune della D3 animale.\n\nMorale invernale: prima di comprare l'ennesimo barattolo di integratori, portate i vostri *champignon* (o ancora meglio i *pleurotus*) a fare la tintarella in balcone.",
+   "links": [
+    [
+     "ZOE 2026 Wrapped – Part 1",
+     "https://zoe.com/learn/2026-wrapped-the-best-health-tips-of-the-year-part-1"
+    ],
+    [
+     "ZOE – Prof. Robin May sui funghi",
+     "https://zoe.com/learn/how-to-unlock-the-secret-power-of-the-mushrooms"
+    ],
+    [
+     "Cardwell et al. 2018, Nutrients (PubMed)",
+     "https://pubmed.ncbi.nlm.nih.gov/30322118/"
+    ]
+   ],
+   "checks": [
+    "Cardwell et al. 2018 (Nutrients, PMID 30322118) verifica: generazione di vitamina D2 da UV, livello >10 µg/100 g di peso fresco mantenuto anche dopo conservazione e cottura (vicino al fabbisogno giornaliero internazionale), unica fonte non animale e non fortificata con quantità sostanziali in una singola porzione.",
+    "In puntata (min 24:30) Robin May dice che gli oyster mushrooms (pleurotus) producono in media ~100 volte più vitamina D dei comuni field/button mushrooms: Cardwell 2018 conferma una forte variabilità tra specie ma non fissa un rapporto 100x; per prudenza nel testo il rapporto 100x non è stato citato come numero assoluto."
+   ],
+   "id": "n133",
+   "ord": 150,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "👑",
+   "titolo": "L'imperatore nudo (del quantistico)",
+   "tema": "tech",
+   "batch": "21/12, podcast e cultura",
+   "origine": "Moonshots EP #323 (17/12/2026, ~1:37:00 su YouTube; trascrizione Whisper da audio RSS); verificato sul blog di Scott Aaronson (Shtetl-Optimized, ?p=10379)",
+   "x_posts": [],
+   "images": [
+    {
+     "src": "assets/1221-ms323.jpg",
+     "caption": "Moonshots EP #323 (17/12/2026): la discussione su quantistico, crittografia e prove formali AI.",
+     "credit": "Moonshots with Peter Diamandis / YouTube",
+     "href": "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5815s"
+    }
+   ],
+   "body": "A cena con colleghi, il teorico della computazione Scott Aaronson non riesce nemmeno ad arrivare al dessert: tra una portata e l'altra OpenAI e Anthropic caricano su GitHub dimostrazioni certificate in Lean di problemi aperti dagli anni Sessanta. Prima l'esponente della moltiplicazione di matrici fissato a **ω = 9/4** (con tanto di *lower bound* razionale dopo mezzo secolo dal teorema di Strassen del 1969), poi la complessità della Trasformata di Fourier scesa a **N (log N)^(1/2+o(1))** contro lo storico O(N log N).\n\nA [Moonshots EP #323](https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5815s) Alex Wissner-Gross ne trae la conseguenza più scomoda del giorno: *«the quantum computing emperor has no clothes»*. Le grandi promesse del calcolo quantistico — *protein folding*, chimica quantistica e persino gli attacchi alla crittografia classica — se le sta mangiando l'AI su silicio normale. E sul suo blog [Shtetl-Optimized](https://scottaaronson.blog/?p=10379), Aaronson conferma che «da più fonti affidabili» è virtualmente certo che i laboratori AI abbiano già in cassaforte una o più bombe algoritmiche contro sistemi crittografici oggi in uso.\n\n**Però, però, però.** Lo stesso Aaronson frena subito: non ha visto i dettagli e non vuole alimentare voci su Bitcoin o ECDSA. E in puntata Dave Blundin ricorda che nello stesso laboratorio del MIT (quello di Dirk Englund) la scommessa vera non è più il qubit criogenico, ma il calcolo fotonico — con proiezioni orali fino a un milione di volte sulla velocità d'inferenza.\n\nSe la crittografia cade prima che arrivi un computer quantistico decente, qualcuno dovrà spiegare ai fondi di *venture capital* a cosa servivano quei lampadari d'oro a zero kelvin.",
+   "links": [
+    [
+     "Moonshots EP #323 (min 1:37:00)",
+     "https://www.youtube.com/watch?v=xm8Z-S9QX1c&t=5815s"
+    ],
+    [
+     "Scott Aaronson, Shtetl-Optimized",
+     "https://scottaaronson.blog/?p=10379"
+    ]
+   ],
+   "checks": [
+    "Durata audio RSS ms323.mp3: 6322 s (1:45:22) contro 1:44:58 (6298 s) su YouTube: lo scarto di ~24 s è stato compensato nel link (&t=5815s ≈ 1:36:55).",
+    "Sul blog di Aaronson (?p=10379) sono verificati ω = 9/4, il bound N(log N)^(1/2+o(1)) sulla Fourier Transform, il riferimento ai certificati Lean di OpenAI/Anthropic e la frase «virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells» sulla crittografia, con esplicito invito a non diffondere voci non verificate su ECDSA/Bitcoin.",
+    "La cifra «a million X» sul calcolo fotonico (attribuita da Dave Blundin a una conversazione con Dirk Englund al MIT, min 1:33:40) è una stima orale/previsione da podcast, non un benchmark pubblicato: nel testo è attribuita come proiezione orale."
+   ],
+   "id": "n132",
+   "ord": 149,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
    "emoji": "⏱️",
    "titolo": "Che ore fa il DNA?",
    "body": "C'è un'industria intera che ti vende la tua «età biologica» con un prelievo di sangue o un tampone salivare, come se dentro le cellule ticchettasse un unico cronometro svizzero. Uno [studio pubblicato il 20 dicembre 2026 su *npj Aging*](https://www.nature.com/articles/s41514-026-00625-w) da Xuanming Hong, Wenjing Gao e colleghi — ripreso su X anche da [David Sinclair](https://x.com/davidasinclair/status/2134812706142364100) — mette alla prova proprio quell'assunto, confrontando la genetica di **9 orologi dell'invecchiamento** di tre famiglie diverse: 3 basati sulla metilazione del DNA, 1 sulle proteine e 5 sui metaboliti.\n\nSu **23 coppie cross-omiche** incrociate via dati GWAS, **solo 4** mostrano una correlazione genetica anche solo nominalmente significativa. Scendendo nel dettaglio di un'analisi trascrittomica su **19 tessuti**, i segnali condivisi da tutte e tre le famiglie di orologi si riducono a **2** in tutto il corpo umano: il gene *GRB7* nella tiroide e *GSDMA* nel muscolo scheletrico. Il resto viaggia per conto proprio, con qualche ponte isolato (*TERT* tra metilazione e metaboliti; *TET2*, *FTO*, *RORA* e *CELSR2* tra proteine e metaboliti).\n\n**Però, però, però.** Questo non significa che gli orologi biologici siano fuffa: significa che misurano pezzi diversi dello stesso declino — l'usura epigenetica non è lo stato metabolico, né il profilo proteico. Aspettarsi un numero unico è come giudicare lo stato di una macchina guardando solo il contachilometri o solo la pressione delle gomme.\n\nMorale per i fanatici della longevità: se un test ti ringiovanisce di cinque anni, prima di festeggiare controlla quale lancetta sta guardando.",
