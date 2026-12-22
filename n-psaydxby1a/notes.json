@@ -1,7 +1,122 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-22",
  "notes": [
+  {
+   "emoji": "🦵",
+   "titolo": "Un pancreas nei muscoli",
+   "tema": "uomo",
+   "batch": "22/12, giro X",
+   "origine": "X lista Best (@EricTopol, 21/12/2026); verificato sul comunicato ufficiale Kriya Therapeutics / Breakthrough T1D (17/12/2026), ABC News (21/12/2026) e Washington Post (19/12/2026)",
+   "x_posts": [
+    "https://x.com/EricTopol/status/2135030301554606184"
+   ],
+   "body": "Quando si cerca di curare il diabete di tipo 1 — che solo negli Stati Uniti riguarda **oltre 2 milioni di persone** — la strada classica è sempre stata la stessa: sostituire o trapiantare le cellule beta del pancreas distrutte dal sistema immunitario. Il guaio è che quel sistema immunitario resta lì pronto ad attaccarle di nuovo, costringendo spesso a una **immunosoppressione cronica**.\n\n**Però, però, però.** E se invece di aggiustare il pancreas chiedessimo una mano alle gambe? Il 17 dicembre [Kriya Therapeutics ha annunciato la somministrazione al primo paziente umano al mondo](https://www.breakthrought1d.org/for-the-media/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes/) di **KRIYA.288**, una terapia genica *in vivo* con vettore AAV (trial clinico di fase 1/2 **RELIEVE**, codice NCT07831798, raccontato anche dal [*Washington Post*](https://www.washingtonpost.com/health/2026/12/19/first-patient-gets-experimental-gene-therapy-type-1-diabetes/) e da [ABC News](https://abcnews.com/Health/person-receives-1st-kind-gene-therapy-type-1/story?id=139097489)). Con **una singola iniezione ambulatoriale** ecoguidata nel muscolo scheletrico della gamba, il vettore istruisce le cellule muscolari — che sono longeve — a produrre **glucochinasi**, un enzima normalmente presente nel fegato che smaltisce lo zucchero in eccesso quando la glicemia sale, **senza immunosoppressione** e indipendentemente dal pancreas.\n\nPiedi per terra: finora è stato dosato **un solo paziente** in uno studio che prevede di arruolare circa **30 adulti** (18–65 anni, diabetici da almeno 5 anni) e seguirli per **2 anni**, e non esiste ancora nessun dato umano di sicurezza o efficacia. Per parlare di cura è prestissimo, ma l'idea di trasformare i muscoli delle gambe in una valvola di sfogo per il glucosio — soprattutto per chi di chilometri ne macina parecchi — merita di restare sul radar.",
+   "links": [
+    [
+     "Breakthrough T1D / Kriya – Comunicato primo paziente KRIYA.288 (17/12/2026)",
+     "https://www.breakthrought1d.org/for-the-media/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes/"
+    ],
+    [
+     "Washington Post – Radical new therapy for Type 1 diabetes (19/12/2026)",
+     "https://www.washingtonpost.com/health/2026/12/19/first-patient-gets-experimental-gene-therapy-type-1-diabetes/"
+    ],
+    [
+     "ABC News – 1st-of-its-kind gene therapy for Type 1 diabetes (21/12/2026)",
+     "https://abcnews.com/Health/person-receives-1st-kind-gene-therapy-type-1/story?id=139097489"
+    ],
+    [
+     "X – @EricTopol (21/12/2026)",
+     "https://x.com/EricTopol/status/2135030301554606184"
+    ]
+   ],
+   "checks": [
+    "KRIYA.288 (AAV in vivo, glucochinasi nel muscolo scheletrico, singola somministrazione ambulatoriale, senza immunosoppressione cronica, Phase 1/2 RELIEVE NCT07831798, primo paziente dosato annunciato il 17/12/2026): verificato su comunicato ufficiale Kriya / Breakthrough T1D.",
+    ">2 milioni di persone con T1D negli USA, iniezione ecoguidata nella gamba, ~30 adulti (18–65 anni, T1D ≥5 anni), follow-up 2 anni, nessun dato umano di sicurezza/efficacia rilasciato finora: verificati su ABC News (21/12/2026) e sintesi stampa."
+   ],
+   "id": "n139",
+   "ord": 156,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "⭐",
+   "titolo": "Sette forchette per 2.400 ristoranti",
+   "tema": "uomo",
+   "batch": "22/12, giro X",
+   "origine": "X lista Best (@DKThomp, 21/12/2026); verificato sull'inchiesta del New York Times di Brett Anderson (18/12/2026) via citazioni testuali su Marginal Revolution (20/12/2026) e D Magazine (21/12/2026)",
+   "x_posts": [
+    "https://x.com/DKThomp/status/2135075277503951087"
+   ],
+   "body": "La Guida Michelin tiene in mano l'autostima di migliaia di chef e il fatturato di interi ristoranti grazie a un'aura quasi monastica: ispettori anonimi, pagati per girare il mondo e giudicare ogni piatto con rigore assoluto. Solo in Nord America la guida raccomanda e valuta **più di 2.400 ristoranti** tra 24 stati americani, Canada (Vancouver, Ontario, Quebec) e tutto il Messico.\n\n**Però, però, però.** Secondo [un'inchiesta del *New York Times* firmata da Brett Anderson](https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html) (ripresa da [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html) e [D Magazine](https://www.dmagazine.com/micropost/why-is-the-michelin-guides-work-so-sloppy-the-new-york-times-investigates/)), tre ex dipendenti raccontano che per tutto il Nord America Michelin impiega **appena 7 ispettori**. Fate la divisione: sono **343 ristoranti a testa all'anno**, quasi uno al giorno senza ferie, mentre gli ex ispettori parlano di ritmi sfiancanti da circa **300 pasti di ricerca l'anno** (2.100 pasti in tutto, meno dei locali in guida, figuriamoci le visite multiple necessarie per assegnare le stelle). E nel mondo intero sarebbero **meno di 100 ispettori** per oltre **20.000 ristoranti** elencati.\n\nLa conseguenza pratica è che la guida non riesce più a garantire una nuova visita ogni 18 mesi, incassa contributi dagli enti del turismo per aprire nuove edizioni locali (nel Sud degli Stati Uniti gli enti le hanno persino passato le liste dei ristoranti da provare) e in diversi Paesi ha premiato per errore locali **già chiusi**. Michelin non ha smentito i numeri. Più che stelle cadenti, sembrano stelle con il fiatone.",
+   "links": [
+    [
+     "New York Times – Inchiesta Michelin di Brett Anderson (18/12/2026)",
+     "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html"
+    ],
+    [
+     "Marginal Revolution – The economics of restaurant evaluation (20/12/2026)",
+     "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html"
+    ],
+    [
+     "D Magazine – Sintesi inchiesta NYT (21/12/2026)",
+     "https://www.dmagazine.com/micropost/why-is-the-michelin-guides-work-so-sloppy-the-new-york-times-investigates/"
+    ],
+    [
+     "X – @DKThomp (21/12/2026)",
+     "https://x.com/DKThomp/status/2135075277503951087"
+    ]
+   ],
+   "checks": [
+    "7 ispettori per >2.400 ristoranti in Nord America e <100 ispettori per >20.000 ristoranti nel mondo: verificati su citazione testuale dell'inchiesta NYT (18/12/2026, Brett Anderson) riportata da Marginal Revolution (20/12/2026).",
+    "~300 pasti di ricerca/anno, 24 stati USA + Canada + Messico, nessuna garanzia di rivisita ogni 18 mesi, liste dagli enti del turismo del Sud USA, ristoranti chiusi premiati per errore: verificati su D Magazine (21/12/2026). Articolo NYT dietro paywall; dati da 3 ex dipendenti anonimi, non smentiti da Michelin."
+   ],
+   "id": "n138",
+   "ord": 155,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🎹",
+   "titolo": "Čajkovskij in venti minuti",
+   "tema": "tech",
+   "batch": "22/12, giro X",
+   "origine": "Like di Michele su X (@AndrewGinns, Applied AI @OpenAI, 21/12/2026); verificato sul post ufficiale di OpenAI Voyager (openai.com/index/voyager/)",
+   "x_posts": [
+    "https://x.com/AndrewGinns/status/2135020544613335082"
+   ],
+   "body": "In *Io, Robot* (2004) Will Smith chiedeva sarcastico se una macchina potesse mai scrivere una sinfonia. Per ora accontentiamoci che suoni Čajkovskij senza steccare. Il 21 dicembre OpenAI ha presentato [Voyager](https://openai.com/index/voyager/), il programma per portare i suoi modelli di frontiera — a partire da **GPT-Ada**, battezzato in onore di Ada Lovelace — su chip, ingegneria fisica e robotica. Nella demo raccontata da [Andrew Ginns](https://x.com/AndrewGinns/status/2135020544613335082), un ricercatore si è seduto accanto a un robot come un maestro di pianoforte con un allievo alle prese con la *Danza della Fata Confetto*.\n\n**Però, però, però.** Tra un tentativo e l'altro, invece di ripetere alla cieca sui tasti veri, il modello testava diverse posizioni delle dita **in simulazione** prima di tornare sul pianoforte reale. Risultato: su un passaggio da **59 note**, il robot è passato dal sbagliarne **12** (47/59) a suonarle **tutte 59 giuste in meno di 20 minuti**. Nella stessa presentazione GPT-Ada ha guidato un altro robot a estrarre un vaso storto da una stampante 3D — alzando la mano libera per osservarlo di profilo con la camera sul polso e raddrizzarlo (73 minuti condensati in 58 secondi) — e ha progettato da zero core CPU RISC-V a 64 bit con il **90%** dei progetti validi e un *throughput* stimato **5,0×** il riferimento (contro 2,1× di GPT-6.3 Astra).\n\nCome ha notato un commentatore su X, quando suona un umano ascoltiamo l'interpretazione; quando suona un robot contiamo le note giuste. Resta il fatto che se un braccio meccanico sistema la diteggiatura in venti minuti provando nella propria testa simulata, il prossimo saggio di fine anno rischia di diventare imbarazzante.",
+   "links": [
+    [
+     "OpenAI – Introducing OpenAI Voyager (21/12/2026)",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "X – @AndrewGinns (21/12/2026)",
+     "https://x.com/AndrewGinns/status/2135020544613335082"
+    ]
+   ],
+   "checks": [
+    "OpenAI Voyager / GPT-Ada (openai.com/index/voyager/): verificati 12/59 note sbagliate → 59/59 corrette in <20 minuti con test in simulazione tra i tentativi; vaso nella stampante 3D (73 min in 4 sessioni, 58s di video); RISC-V 64-bit 90% passing designs, throughput stimato 5,0× vs reference (2,1× GPT-6.3 Astra, 1,6× GPT-6.2 Astra).",
+    "Avvertenza: demo interna OpenAI, nessun benchmark indipendente o paper peer-reviewed pubblicato sul compito pianistico."
+   ],
+   "id": "n137",
+   "ord": 154,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "💔",
    "titolo": "L'empatia che non era morta",
