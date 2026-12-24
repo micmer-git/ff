@@ -1,7 +1,106 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-24",
  "notes": [
+  {
+   "emoji": "💡",
+   "titolo": "L'orologio nella lampadina",
+   "tema": "tech",
+   "batch": "24/12, giro X",
+   "x_posts": [
+    "https://x.com/neevjain/status/2135453800572002741"
+   ],
+   "body": "Pensi di aver girato un video anonimo in una stanza senza finestre né orologi. Peccato che la lampadina sul soffitto stesse scrivendo data e ora in ogni fotogramma.\n\nLa rete elettrica punta ai **50 Hz** in Europa e ai **60 Hz** in Nord America, ma non ci resta mai ferma davvero: mentre milioni di lavatrici e fabbriche si accendono e si spengono, la frequenza oscilla di continuo di frazioni minuscole di hertz, in modo identico su tutta la rete sincrona. Nell'arco di qualche minuto quelle micro-variazioni formano una firma irripetibile: è la **Electric Network Frequency (ENF) analysis**. Introdotta in fonica forense nel **2005** da [Catalin Grigoras](https://www.semanticscholar.org/paper/Digital-audio-recording-analysis:-the-Electric-Grigoras/349101590c7a2f2696fbfe738104e340f8e49821) ascoltando il ronzio impercettibile della corrente nei file audio, nel **2013** è diventata anche visiva grazie a [Garg, Varna e Wu su IEEE](https://dl.acm.org/doi/10.1109/TIFS.2013.2272217): lo sfarfallio invisibile di una lampada collegata alla rete basta a datare un video confrontandolo con i registri storici della rete elettrica.\n\n**Però, però, però.** Il trucco ha i suoi limiti: servono alcuni minuti di segnale continuo sotto luce in corrente alternata (o vicino al ronzio di rete) e un archivio di riferimento della frequenza di quella specifica griglia. All'aperto, a luce naturale e a batteria, l'orologio tace.\n\nAnche quando spegni il GPS, insomma, la presa nel muro continua a tenere il diario.",
+   "links": [
+    [
+     "Catalin Grigoras – Digital audio recording analysis: the Electric Network Frequency (ENF) Criterion (2005)",
+     "https://www.semanticscholar.org/paper/Digital-audio-recording-analysis:-the-Electric-Grigoras/349101590c7a2f2696fbfe738104e340f8e49821"
+    ],
+    [
+     "Garg, Varna & Wu – \"Seeing\" ENF: Power-Signature-Based Timestamp for Digital Multimedia, IEEE TIFS (2013)",
+     "https://dl.acm.org/doi/10.1109/TIFS.2013.2272217"
+    ],
+    [
+     "X – @neevjain, like di Michele (22/12/2026)",
+     "https://x.com/neevjain/status/2135453800572002741"
+    ]
+   ],
+   "checks": [
+    "Frequenze nominali di rete 50 Hz (Europa) / 60 Hz (Nord America), paper fondativo audio Catalin Grigoras (2005, Int. J. Speech, Language and the Law 12(1):63–76) e estensione ottica/video Garg, Varna & Wu (2013, IEEE Transactions on Information Forensics and Security 8(9), DOI 10.1109/TIFS.2013.2272217): verificati su Semantic Scholar e ACM/IEEE."
+   ],
+   "id": "n145",
+   "ord": 162,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🇺🇸",
+   "titolo": "L'America in retromarcia",
+   "tema": "uomo",
+   "batch": "24/12, giro X",
+   "x_posts": [
+    "https://x.com/KobeissiLetter/status/2135918070619140606"
+   ],
+   "body": "Per decenni gli Stati Uniti hanno avuto un superpotere demografico che l'Europa si sognava: crescevano sempre, anche quando le culle rallentavano. Quel motore, nei dodici mesi chiusi il 1° luglio 2026, si è quasi spento.\n\nSecondo le stime Vintage 2026 appena pubblicate dallo [U.S. Census Bureau](https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html), la popolazione americana è aumentata di appena **507.881 persone** (**+0,15%**, a 342,3 milioni), dopo il +1,0% del 2024 e il +0,52% del 2025. Il motivo è un'inversione storica: per la prima volta da decenni il saldo migratorio internazionale è diventato negativo, **-28.344** (sono uscite più persone di quante ne siano entrate), crollando dal picco di **+2,7 milioni** del 2024 e +1,3 milioni del 2025. **17 stati più Washington D.C.** hanno perso abitanti — il massimo dal **1945**, contro 5 l'anno prima — e perfino le locomotive hanno frenato: Florida da +1,8% a +0,3%, Texas da +2,0% a +0,6%.\n\n**Però, però, però.** Il totale regge ancora in positivo grazie al saldo naturale: le nascite hanno superato i decessi di **536.225 unità** (9.732 in più rispetto al 2025, perché la mortalità è scesa più in fretta della natalità). È comunque un cuscinetto sottile, come ammette Lauren Bowers del Census Bureau, e **26 stati** registrano ormai saldo migratorio negativo.\n\nSenza arrivi dall'estero, anche il Paese più giovane del G7 scopre che il futuro pesa più del passato.",
+   "links": [
+    [
+     "U.S. Census Bureau – Nation's Net International Migration Hits Historic Low (17/12/2026)",
+     "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
+    ],
+    [
+     "X – @KobeissiLetter (24/12/2026)",
+     "https://x.com/KobeissiLetter/status/2135918070619140606"
+    ]
+   ],
+   "checks": [
+    "Crescita 507.881 (+0,15%, 342,3M) tra 1/07/2025 e 1/07/2026, saldo migratorio internazionale -28.344 (da +2,7M nel 2024 e +1,3M nel 2025), 17 stati + D.C. in calo (massimo dal 1945, contro 5 nel 2025), 26 stati con saldo migratorio negativo, saldo naturale +536.225 (+9.732 sul 2025), Florida 1,8%→0,3% e Texas 2,0%→0,6%: tutti verificati sul comunicato ufficiale census.gov (17/12/2026).",
+    "Escluse dal testo le cifre extra del post X non presenti nel comunicato Census letto (es. «1954» e proiezione 2027 di 179.000)."
+   ],
+   "id": "n144",
+   "ord": 161,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🎲",
+   "titolo": "La scienza con il seme 42",
+   "tema": "tech",
+   "batch": "24/12, giro X",
+   "x_posts": [
+    "https://x.com/cryptopunk7213/status/2135859432751878397"
+   ],
+   "body": "Un computer non sa davvero tirare i dadi. Genera sequenze finte a partire da un numero iniziale, il *seed*: se usi sempre `42`, `0` o `123`, escono sempre gli stessi numeri. John von Neumann diceva che chi cerca la casualità nell'aritmetica è «in stato di peccato»; due detective della metascienza hanno appena scoperto quanti ricercatori ci sono cascati.\n\nCome racconta [Ars Technica](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/), Dan Elton (Metascience Observatory) e Derik Kauffman (startup Blacklight) hanno scandagliato la letteratura scientifica cercando dati «sperimentali» identici a sequenze generate da Python con seed banali. Su *Nature Communications*, dove i dati grezzi vanno allegati, Elton ha trovato lo **0,073%** di articoli con numeri casuali spacciati per veri e Kauffman lo **0,45%**; il 10 dicembre Blacklight ha pubblicato una lista di **500 paper** filtrati con AI. C'è finito dentro anche il laboratorio del Nobel David Baker, che ha lavorato un intero weekend per rifare i conti sui dati reali e lanciare un audit automatico sugli altri studi.\n\n**Però, però, però.** Circa **due terzi** dei numeri casuali nei paper sono del tutto innocenti: simulazioni dichiarate, *jitter* grafico per rendere leggibili i punti, o figure segnaposto rimaste per sbaglio (una ventina di autori ha già confermato l'errore in buona fede). Perfino Kauffman ha ammesso che prendere di mira Baker è stato infelice, ed Elton ha riconosciuto la fretta nel pubblicare un triage AI non ancora verificato a mano.\n\nL'AI promette di smascherare la scienza truccata — purché qualcuno controlli anche i detective.",
+   "links": [
+    [
+     "Ars Technica – Matt von Hippel, Hundreds of papers include randomly generated data (23/12/2026)",
+     "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+    ],
+    [
+     "X – @cryptopunk7213 (23/12/2026)",
+     "https://x.com/cryptopunk7213/status/2135859432751878397"
+    ]
+   ],
+   "checks": [
+    "Lista di 500 paper pubblicata da Blacklight il 10/12/2026, Nature Communications 0,073% (Elton) e 0,45% (Kauffman), ~2/3 casi innocenti, weekend di rianalisi nel lab di David Baker, ~20 autori con errori in buona fede: tutti verificati su arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/ (23/12/2026).",
+    "Il post X @cryptopunk7213 parla di «armageddon» contro le frodi; la fonte primaria ridimensiona molto: gran parte dei casi sono errori tecnici o triage AI non ancora vagliato manualmente."
+   ],
+   "id": "n143",
+   "ord": 160,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🚂",
    "titolo": "Londra ferma al 1939",
