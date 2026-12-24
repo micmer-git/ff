@@ -3,6 +3,182 @@
  "aggiornato": "2026-12-24",
  "notes": [
   {
+   "emoji": "💦",
+   "titolo": "Il sudore sulla Sistina",
+   "tema": "natura",
+   "batch": "24/12, podcast e cultura",
+   "origine": "Artforum (22/12/2026) + Euronews (20/12/2026) + Wanted in Rome (21/12/2026, riprendendo Il Messaggero)",
+   "x_posts": [],
+   "images": [],
+   "body": "Stai col naso all'insù dentro la Cappella Sistina, stretto gomito a gomito con altre centinaia di persone, e pensi di essere uno spettatore passivo. In realtà stai facendo chimica sull'intonaco rinascimentale: l'acido lattico del sudore reagisce con il calcio dell'affresco e lascia dietro di sé un velo bianco di **lattato di calcio**.\n\nTra **febbraio e marzo 2026**, dopo circa **18 mesi di studi**, i restauratori dei Musei Vaticani avevano appena ripulito a mano il *Giudizio Universale* di Michelangelo (1536–1541) proprio da quella patina salina, tamponandolo con carta giapponese imbevuta di acqua distillata o deionizzata. Nove mesi dopo — come riferiscono [Euronews](https://www.euronews.com/2026/12/20/sistine-chapel-frescoes-threatened-by-new-white-patina-opposite-last-judgement), [Wanted in Rome](https://www.wantedinrome.com/news/new-white-patina-appears-on-sistine-chapel-walls.html) e [Artforum](https://www.artforum.com/news/grime-sistine-chapel-walls-threatens-michelangelo-frescoes-1234766495/) citando *Il Messaggero* — nuove chiazze biancastre visibili a occhio nudo sono comparse sulle pareti opposte, sui finti tendaggi *trompe-l'œil* della fascia inferiore e sulla parete delle *Storie di Mosè* del Quattrocento (con lievi rigonfiamenti superficiali), notate prima da una guida e poi ai Vespri del **18 dicembre**. Sotto osservazione c'è l'impianto di climatizzazione e filtraggio installato nel **2014**, chiamato ogni giorno a compensare temperatura, umidità, CO₂ e microparticelle organiche di migliaia di visitatori.\n\n**Però, però, però.** Il *Giudizio Universale* appena pulito non risulta toccato, e i Musei Vaticani non hanno ancora pubblicato analisi chimiche sulla nuova patina: oggi non è ancora confermato se sia di nuovo lattato di calcio né in quanti mesi si sia formata.\n\nLa cappella è rimasta aperta persino durante il restauro di primavera: a furia di voler vedere Michelangelo da vicino, il pubblico finisce letteralmente per incollarsi al muro.",
+   "links": [
+    [
+     "Euronews, Sistine Chapel frescoes threatened by new white patina (20/12)",
+     "https://www.euronews.com/2026/12/20/sistine-chapel-frescoes-threatened-by-new-white-patina-opposite-last-judgement"
+    ],
+    [
+     "Artforum, Creeping White Grime on Sistine Chapel Walls (22/12)",
+     "https://www.artforum.com/news/grime-sistine-chapel-walls-threatens-michelangelo-frescoes-1234766495/"
+    ],
+    [
+     "Wanted in Rome (21/12, via Il Messaggero)",
+     "https://www.wantedinrome.com/news/new-white-patina-appears-on-sistine-chapel-walls.html"
+    ]
+   ],
+   "checks": [
+    "Verificati su Euronews (20/12), Wanted in Rome (21/12) e Artforum (22/12): restauro Giudizio Universale febbraio–marzo 2026 dopo ~18 mesi di studi, rimozione depositi di lattato di calcio (acido lattico da sudorazione + calcio dell'intonaco) con carta giapponese e acqua distillata/deionizzata; nuove chiazze notate ai Vespri del 18 dicembre 2026 su fascia inferiore trompe-l'œil e parete Storie di Mosè; impianto HVAC/filtraggio in funzione dal 2014.",
+    "Esplicitamente segnalato come non ancora verificato dai Musei Vaticani se la nuova patina di dicembre sia chimicamente lattato di calcio e in quanto tempo si sia formata."
+   ],
+   "id": "n150",
+   "ord": 167,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🖼️",
+   "titolo": "Guernica vale zero euro",
+   "tema": "uomo",
+   "batch": "24/12, podcast e cultura",
+   "origine": "Artforum (23/12/2026) + ARTnews (22/12/2026), su comunicazione ufficiale del Museo Nacional Centro de Arte Reina Sofía al Congresso dei Deputati spagnolo",
+   "x_posts": [],
+   "images": [],
+   "body": "Immagina il revisore contabile che apre il foglio Excel del patrimonio museale di Madrid, scorre ottomila righe di quadri e sculture e arriva alla tela più famosa del Novecento: **Guernica** di Pablo Picasso (1937). Nella casella «valore monetario» digita **0 €** e salva.\n\nNon è un errore di battitura, ma la chiusura ufficiale dell'inventario del Museo Reina Sofía, consegnato al Congresso dei Deputati spagnolo a metà dicembre e ripreso da [ARTnews](https://www.artnews.com/art-news/news/reina-sofia-picasso-guernica-zero-euros-valuation-1234811517/) e [Artforum](https://www.artforum.com/news/reina-sofia-values-picassos-guernica-at-nothing-1234766560/). Alla fine del 2025 il museo aveva ancora **8.332 opere** senza alcun valore contabile registrato; tra aprile e maggio 2026 una commissione parlamentare aveva dato al direttore Manuel Segade un ultimatum secco: completare le stime entro il **31 dicembre** o rischiare la rimozione. Tra maggio e dicembre ogni singolo pezzo della collezione ha ricevuto una cifra in euro — tranne uno. *Guernica* è rimasta a **zero euro** perché il suo valore è giudicato «incalcolabile» e non determinabile in modo affidabile.\n\n**Però, però, però.** Il gesto ha un'aria filosofica, quasi da paradosso sull'inestimabile, ma la spinta era tutt'altro che poetica: un rapporto del **2024** della Corte dei Conti spagnola (sui conti 2021 del museo) aveva trovato **66 opere non localizzate**, **27 senza ubicazione identificata** e **146 in deposito senza indicare dove**. Prima ancora di discutere quanto vale l'arte, bisognava capire in quale stanza fosse finita.\n\nLa contabilità ha un solo modo per ammettere che qualcosa non ha prezzo: scriverci accanto il numero più piccolo che conosce.",
+   "links": [
+    [
+     "ARTnews, Picasso's Guernica Is Worth €0 on the Reina Sofía's Books (22/12)",
+     "https://www.artnews.com/art-news/news/reina-sofia-picasso-guernica-zero-euros-valuation-1234811517/"
+    ],
+    [
+     "Artforum, Reina Sofía Values Picasso's Guernica at €0 (23/12)",
+     "https://www.artforum.com/news/reina-sofia-values-picassos-guernica-at-nothing-1234766560/"
+    ]
+   ],
+   "checks": [
+    "Verificati su ARTnews (22/12/2026) e Artforum (23/12/2026): 8.332 opere senza valore monetario a fine 2025; ultimatum parlamentare al direttore Manuel Segade con scadenza 31 dicembre 2026; revisione maggio–dicembre 2026; Guernica (1937) unica opera iscritta a 0 euro in quanto di valore incalcolabile.",
+    "Verificati su ARTnews i numeri del rapporto 2024 della Corte dei Conti spagnola (su operazioni 2021): 66 opere non localizzate, 27 senza ubicazione identificata, 146 in deposito senza ubicazione specifica."
+   ],
+   "id": "n149",
+   "ord": 166,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "💧",
+   "titolo": "Quattordici giorni ad acqua",
+   "tema": "uomo",
+   "batch": "24/12, podcast e cultura",
+   "origine": "The Rich Roll Podcast #1034 (21/12/2026, Dr. Alan Goldhamer, min 19:40–20:10 e 32:31–33:45; trascrizione Whisper da audio RSS); verificato su PubMed 40765844 (analisi DXA) e PubMed 39599745 (trial NCT04515095 su ipertensione)",
+   "x_posts": [],
+   "images": [
+    {
+     "src": "assets/1224-rr-goldhamer.jpg",
+     "caption": "Dr. Alan Goldhamer al Rich Roll Podcast (#1034, 21/12/2026): grasso viscerale e digiuno idrico supervisionato.",
+     "credit": "The Rich Roll Podcast / YouTube",
+     "href": "https://www.youtube.com/watch?v=_CmxJxmykx4"
+    }
+   ],
+   "body": "Chiudere qualcuno in una clinica residenziale in California per due settimane a sola acqua distillata sembra una punizione medievale. Eppure la scansione DXA fatta prima, subito dopo e sei settimane più tardi racconta una curva di composizione corporea che spiazza.\n\nAl [Rich Roll Podcast #1034](https://richroll.com/podcast/alan-goldhamer-1034/) (min 19:40 e 32:31), Alan Goldhamer — fondatore del TrueNorth Health Center — porta i nuovi dati pubblicati dal suo gruppo sul digiuno idrico prolungato sotto controllo medico. Nella [analisi DXA](https://pubmed.ncbi.nlm.nih.gov/40765844/) su adulti con sovrappeso o obesità (età mediana **62 anni**, mediana **14 giorni** di sola acqua, **6 giorni** di rialimentazione vegetale integrale e **45 giorni** di mantenimento), alla fine del digiuno il **74% del peso perso** è massa magra (acqua, glicogeno e tessuto non adiposo). Quarantacinque giorni dopo, il rapporto si ribalta: il peso resta a **−8,2%**, la massa grassa scende a **−14,7%**, il grasso viscerale a **−15,8%** (con il grasso che diventa il **67% del calo totale**) e il contenuto minerale osseo non si muove. Nel trial gemello su **29 pazienti** ipertesi ([NCT04515095, PubMed 39599745](https://pubmed.ncbi.nlm.nih.gov/39599745/), mediana 11 giorni di digiuno), la pressione mediana è scesa sotto **130/80 mmHg** sospendendo i farmaci, con il **93%** di ritenzione a sei settimane e nessun evento avverso grave.\n\n**Però, però, però.** Al microfono Goldhamer arrotonda verso l'alto: parla di «−40% di grasso viscerale» negli uomini e di massa magra «completamente recuperata» a sei settimane, mentre il paper DXA peer-reviewed riporta **−15,8%** di grasso viscerale e una massa magra ancora a **−4,4%** al follow-up. E il trial sull'ipertensione ha **29 persone**, zero gruppo di controllo e pazienti motivati che hanno scelto una clinica residenziale: tutto tranne un protocollo fai-da-te.\n\nA digiuno il corpo brucia prima ciò che gli pesa di meno recuperare; il difficile comincia il giorno in cui torni davanti al frigorifero di casa.",
+   "links": [
+    [
+     "The Rich Roll Podcast #1034 (21/12, min 19:40 e 32:31)",
+     "https://richroll.com/podcast/alan-goldhamer-1034/"
+    ],
+    [
+     "Analisi DXA digiuno idrico (PubMed 40765844)",
+     "https://pubmed.ncbi.nlm.nih.gov/40765844/"
+    ],
+    [
+     "Trial NCT04515095 ipertensione (PubMed 39599745)",
+     "https://pubmed.ncbi.nlm.nih.gov/39599745/"
+    ]
+   ],
+   "checks": [
+    "Verificato su PubMed 40765844: età mediana 62 anni, 14 giorni digiuno idrico + 6 giorni refeeding + 45 giorni mantenimento; a fine digiuno FFM = 74% del peso perso; a 45 giorni BW −8,2%, FFM −4,4%, FM −14,7%, VAT −15,8%, FM = 67% del peso perso, BMC invariato.",
+    "Discrepanza podcast vs paper segnalata esplicitamente: in puntata (min 19:46) Goldhamer cita «−40% visceral fat» nei maschi e recupero completo della massa magra a 6 settimane, cifre non confermate dall'abstract di PubMed 40765844.",
+    "Verificato su PubMed 39599745 (NCT04515095): studio single-arm pre-post su n = 29 pazienti con ipertensione stadio 1–2 senza diabete tipo 2, mediana 11 giorni (range 7–40), ritenzione 93% a 6 settimane, BP mediana <130/80 mmHg off-meds, nessun AE grave."
+   ],
+   "id": "n148",
+   "ord": 165,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🌰",
+   "titolo": "Le calorie che la mandorla non ti dà",
+   "tema": "natura",
+   "batch": "24/12, podcast e cultura",
+   "origine": "ZOE Science & Nutrition (22/12/2026, «Most replayed moment: The healthiest snacks according to science», Prof. Sarah Berry, min 05:44–07:56; trascrizione Whisper da audio RSS); verificato su Novotny et al. 2012 (AJCN, PubMed 22760558) e Dikariyanto et al. 2020 (ATTIS RCT, AJCN, PubMed 32412597)",
+   "x_posts": [],
+   "images": [],
+   "body": "Prendi una manciata di mandorle da **28 grammi** e leggi l'etichetta: **168–170 kcal**, quasi tutte di grassi. Il conto sembra chiuso, da manuale ottocentesco. Peccato che il tuo intestino di quel manuale se ne freghi.\n\nNella puntata di [ZOE Science & Nutrition](https://zoe.com/learn/7-gut-friendly-snacks-that-won-t-destroy-your-diet) (min 05:44–07:56) la nutrizionista Sarah Berry spiega perché chi mangia frutta secca intera nei trial clinici non ingrassa: circa il **30% delle calorie** esce intatto dall'altra parte. Lo aveva misurato con bilancia e provette [Novotny et al. (2012, AJCN)](https://pubmed.ncbi.nlm.nih.gov/22760558/) su **18 adulti** raccogliendo urine e feci per **9 giorni**: l'energia davvero assorbita da una porzione di mandorle è **129 kcal** (4,6 kcal/g), **32% in meno** rispetto ai fattori di Atwater stampati sulle confezioni. La colpa — o il merito — è della «matrice alimentare»: pareti cellulari vegetali così rigide che tengono intrappolati i lipidi fino al colon, dove diventano cibo per il microbioma. E nello studio randomizzato [ATTIS](https://pubmed.ncbi.nlm.nih.gov/32412597/) diretto dal gruppo di Berry al King's College (Dikariyanto et al. 2020, **107 adulti** per **6 settimane**), sostituire il **20% delle calorie giornaliere** di snack tipici (mini-muffin) con mandorle tostate intere ha alzato la vasodilatazione endoteliale di **+4,1 punti percentuali** e tagliato il colesterolo LDL di **−0,25 mmol/L**, senza aumentare il peso.\n\n**Però, però, però.** Nello stesso trial ATTIS il grasso epatico, la glicemia, l'insulina e i trigliceridi non si sono mossi di una virgola; la stima del «−30% di rischio cardiovascolare» citata da Berry in puntata è una proiezione dai marker vascolari, non un endpoint clinico di infarti. E lo sconto calorico del 32% vale per la mandorla *intera*: se la frulli in crema spalmabile, le pareti cellulari le hai già sfondate tu col mixer.\n\nLe etichette nutrizionali contano le calorie come se lo stomaco fosse un forno a combustione; invece mastica male e lascia un terzo del conto ai batteri.",
+   "links": [
+    [
+     "ZOE Science & Nutrition (ep. 22/12, min 05:44–07:56)",
+     "https://zoe.com/learn/7-gut-friendly-snacks-that-won-t-destroy-your-diet"
+    ],
+    [
+     "Novotny et al. 2012, AJCN (PubMed 22760558)",
+     "https://pubmed.ncbi.nlm.nih.gov/22760558/"
+    ],
+    [
+     "Dikariyanto et al. 2020, ATTIS RCT, AJCN (PubMed 32412597)",
+     "https://pubmed.ncbi.nlm.nih.gov/32412597/"
+    ]
+   ],
+   "checks": [
+    "Verificato su PubMed 22760558 (Novotny et al. 2012, AJCN): 18 adulti, 129 kcal/28 g (4,6 ± 0,8 kcal/g) misurate contro 168–170 kcal (6,0–6,1 kcal/g) da fattori di Atwater, sovrastima del 32%.",
+    "Verificato su PubMed 32412597 (Dikariyanto et al. 2020, ATTIS RCT, AJCN): n = 107 (51 mandorle vs 56 controllo), 20% dell'energia giornaliera per 6 settimane, FMD +4,1 punti percentuali (IC 95% 2,2–5,9), LDL −0,25 mmol/L (IC 95% −0,45 a −0,04), nessuna differenza su grasso epatico, glucosio, insulina e trigliceridi.",
+    "La frase di Sarah Berry sul «30% reduction in cardiovascular disease risk» (min 06:25) è una stima estrapolata dai marker endoteliali/LDL, esplicitata come tale nel testo."
+   ],
+   "id": "n147",
+   "ord": 164,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🐤",
+   "titolo": "Il canarino nella risonanza",
+   "tema": "tech",
+   "batch": "24/12, podcast e cultura",
+   "origine": "Aeon (22/12/2026, Morten L. Kringelbach & Gustavo Deco, «Mapping our dynamic minds»); verificato sul preprint medRxiv di Deco et al. (giugno 2026, PMC13278206)",
+   "x_posts": [],
+   "images": [],
+   "body": "Un adolescente entra in una risonanza magnetica, resta fermo qualche minuto a occhi aperti senza fare nulla e poi torna a casa. Nessun questionario clinico, nessun sintomo ancora visibile. Eppure, un anno dopo, quel singolo tracciato basale riesce a prevedere chi svilupperà ansia e depressione.\n\nSu [Aeon](https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness) i neuroscienziati Morten Kringelbach e Gustavo Deco raccontano il passaggio dalla vecchia mappa statica del cervello ai *whole-brain generative models*, che simulano l'intera dinamica elettrica come un fluido turbolento. Nel loro preprint [«A Canary in the Mind»](https://pmc.ncbi.nlm.nih.gov/articles/PMC13278206/) (medRxiv, giugno 2026), su **150 adolescenti** della coorte HCP BANDA di Boston, la firma di «interferenza» tra precuneo, corteccia prefrontale ventromediale e cingolata anteriore prevede i sintomi a **12 mesi** nei soggetti fuori campione con una correlazione **r = 0,60**. Sullo stesso identico dataset, la connettività funzionale classica si fermava a **ρ = 0,22** (Morfini et al. 2025): quasi un terzo.\n\n**Però, però, però.** È ancora un *preprint* su medRxiv, non revisionato tra pari, costruito su **150 ragazzi** di una sola coorte americana e senza validazione clinica esterna. In neuroimmagini il passo tra un r = 0,60 in laboratorio e uno screening che funzioni davvero in ambulatorio ha già fatto cadere parecchie promesse.\n\nChiamarlo canarino nella miniera ha senso: se funziona, avvisa prima del crollo; se cinguetta a vuoto, riempie i corridoi di falsi allarmi.",
+   "links": [
+    [
+     "Aeon, Mapping our dynamic minds (22/12)",
+     "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
+    ],
+    [
+     "Deco, Kringelbach et al. 2026 (medRxiv / PMC13278206)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278206/"
+    ]
+   ],
+   "checks": [
+    "Verificati su PMC13278206 (medRxiv v2, 30 giugno 2026, doi:10.64898/2026.06.08.26355206): n = 150 adolescenti nella coorte HCP BANDA, predizione prospettica a 1 anno in held-out participants r = 0.60, contro ρ = 0.22 della connettività funzionale classica sullo stesso dataset (Morfini et al. 2025).",
+    "Segnalato chiaramente nel testo che è un preprint medRxiv non ancora peer-reviewed e senza validazione esterna."
+   ],
+   "id": "n146",
+   "ord": 163,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
    "emoji": "💡",
    "titolo": "L'orologio nella lampadina",
    "tema": "tech",
