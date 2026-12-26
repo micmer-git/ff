@@ -1,7 +1,104 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-26",
  "notes": [
+  {
+   "emoji": "🌙",
+   "titolo": "La borsa rende meglio a occhi chiusi",
+   "tema": "uomo",
+   "batch": "26/12",
+   "body": "L'immagine classica del trader è davanti a sei monitor, caffè in mano, pronto a cogliere il movimento giusto tra la campanella delle 9:30 e quella delle 16:00 di Wall Street. Nel 2026, però, chi ha guardato lo schermo tutto il giorno ha perso soldi, mentre chi ha comprato prima di andare a dormire ha fatto il colpo.\n\nIl dato, rilanciato da [@KobeissiLetter](https://x.com/i/status/2136616685658673461) e verificato direttamente sulla serie giornaliera di [Yahoo Finance](https://finance.yahoo.com/quote/SPY/history/) per l'ETF sull'S&P 500 (**SPY**, **247 sedute** fino al 24 dicembre 2026), è netto: comprare in chiusura e vendere all'apertura del giorno dopo avrebbe reso **+14,09%** (+14,2% nella serie Kobeissi), mentre comprare all'apertura e vendere in chiusura avrebbe perso **-4,86%** (-6,1% secondo Kobeissi). Tenere semplicemente SPY per tutto l'anno ha fruttato **+8,55%** (+7,3% nella serie Kobeissi). In altre parole, quasi tutta la pressione in vendita dell'anno si è concentrata a mercati aperti, mentre il rendimento positivo è maturato fuori orario.\n\n**Però, però, però.** Non è magia notturna: a Wall Street chiusa escono trimestrali, dati macro e reazioni delle borse asiatiche ed europee, e chi provasse davvero a fare **247 compravendite** l'anno vedrebbe buona parte del guadagno mangiata da spread, slippage e tasse sul capital gain.\n\nResta una lezione comoda per il sonno: sui mercati, come nella vita, spesso facciamo più danni quando siamo svegli e convinti di dover fare qualcosa.",
+   "x_posts": [
+    "https://x.com/i/status/2136616685658673461"
+   ],
+   "links": [
+    [
+     "Yahoo Finance – SPY Historical Data (verifica indipendente 2026, 247 sedute)",
+     "https://finance.yahoo.com/quote/SPY/history/"
+    ],
+    [
+     "X – @KobeissiLetter (Best list, 26/12/2026)",
+     "https://x.com/i/status/2136616685658673461"
+    ]
+   ],
+   "checks": [
+    "Scarto minore tra Kobeissi (+14,2% / -6,1% / +7,3%) e verifica Yahoo Finance OHLC al 24/12/2026 (+14,09% / -4,86% / +8,55%), dovuto a data di cutoff o aggiustamento dividendi"
+   ],
+   "images": [],
+   "id": "n156",
+   "ord": 173,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🌿",
+   "titolo": "Il tabacco che si redime",
+   "tema": "natura",
+   "batch": "26/12",
+   "body": "Poche piante sulla Terra hanno la fedina penale del tabacco, responsabile diretto di milioni di morti per tumore ogni anno. Eppure un suo parente stretto di laboratorio, *Nicotiana benthamiana*, ha appena imparato a fabbricare uno dei chemioterapici più usati al mondo.\n\nLo dimostra lo studio guidato da Sotirios Kampranis all'Università di Copenaghen, pubblicato su [Nature Chemical Biology](https://www.nature.com/articles/s41589-026-02376-x) e raccontato da [The Scientist](https://www.the-scientist.com/tobacco-plants-could-help-make-a-costly-cancer-drug-75345). I ricercatori hanno trasferito **oltre 20 geni** presi da diverse specie di tasso (*Taxus*) dentro le foglie di *Nicotiana benthamiana*, ricostruendo per la prima volta l'intera via biosintetica del **paclitaxel** (Taxol), finora estratto da colture cellulari o semisintesi costose partite dalla corteccia del tasso del Pacifico. Al primo tentativo le foglie producevano appena **0,104 microgrammi** di principio attivo per grammo di tessuto secco; accoppiando i geni sugli stessi vettori di DNA, ingegnerizzando un enzima fungino e aggiungendo acido benzoico con un enzima di *Arabidopsis*, la resa è balzata a **61,05 microgrammi per grammo** — **oltre 500 volte** tanto, in linea con i **40–100 microgrammi per grammo** della corteccia di tasso e ben sopra i **2–10 µg/g** dei suoi aghi.\n\n**Però, però, però.** I geni inseriti funzionano solo in espressione temporanea: per competere con la produzione industriale, stima la bioingegnera Susan Roberts (UMass Lowell), servirebbero **1–2 grammi per chilogrammo** di biomassa secca — circa venti o trenta volte la resa attuale.\n\nLa ricetta della redenzione del tabacco c'è tutta; prima di togliergli la macchia dalla fedina penale, però, tocca portarla in fabbrica.",
+   "x_posts": [
+    "https://x.com/i/status/2136545217297752225"
+   ],
+   "links": [
+    [
+     "Nature Chemical Biology – Liang et al., Complete biosynthesis and production of paclitaxel in a plant host (2026)",
+     "https://www.nature.com/articles/s41589-026-02376-x"
+    ],
+    [
+     "The Scientist – Tobacco Plants Could Help Make a Costly Cancer Drug",
+     "https://www.the-scientist.com/tobacco-plants-could-help-make-a-costly-cancer-drug-75345"
+    ],
+    [
+     "X – @PeterDiamandis (Best list, 25/12/2026)",
+     "https://x.com/i/status/2136545217297752225"
+    ]
+   ],
+   "checks": [],
+   "images": [],
+   "id": "n155",
+   "ord": 172,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "📖",
+   "titolo": "Genesi a seimila dollari",
+   "tema": "tech",
+   "batch": "26/12",
+   "body": "Un tempo per adattare le Sacre Scritture al cinema servivano cineprese in formato VistaVision, comparse a migliaia nel deserto e il budget di uno studio hollywoodiano. A Natale 2026, invece, un singolo utente su X ha caricato il testo della Bibbia su un modello linguistico e ha premuto invio.\n\nL'account [@emberclips_ai](https://x.com/i/status/2136543010812997968) ha pubblicato un lungometraggio anime integrale della Bibbia che in poche ore ha raccolto oltre **62.900 like**. Il video caricato su X dura esattamente **11.457 secondi** — **3 ore e 11 minuti**, che l'autore arrotonda a «3,5 ore» — ed è stato prodotto con una pipeline automatica in quattro passaggi spiegata [nel post successivo](https://x.com/i/status/2136582945460953103): upload del testo su **Claude Opus 5.6**, traduzione in giapponese, collegamento via MCP a Higgsfield Anime Studio e generazione end-to-end affidata all'agente. Conto finale dichiarato: circa **6.000 dollari**, l'equivalente di un'utilitaria usata per quasi nove episodi da venti minuti — quando un singolo episodio di animazione giapponese tradizionale viaggia nell'ordine delle centinaia di migliaia di dollari.\n\n**Però, però, però.** Il budget da 6.000 dollari è autodichiarato dall'autore senza ricevute né breakdown dei crediti, e il salto dai milioni di dollari a poche migliaia azzera il costo di produrre, non la fatica di guardare: creare tre ore di anime è diventato facile, convincere qualcuno a restare fino all'Apocalisse molto meno.\n\nIn principio era il Verbo; adesso, a quanto pare, basta un prompt e una carta di credito con un buon massimale.",
+   "x_posts": [
+    "https://x.com/i/status/2136543010812997968",
+    "https://x.com/i/status/2136582945460953103"
+   ],
+   "links": [
+    [
+     "X – @emberclips_ai, anime della Bibbia (dai like di Michele, 25/12/2026)",
+     "https://x.com/i/status/2136543010812997968"
+    ],
+    [
+     "X – @emberclips_ai, pipeline e spesa dichiarata (~$6k)",
+     "https://x.com/i/status/2136582945460953103"
+    ]
+   ],
+   "checks": [
+    "Spesa di ~$6.000 autodichiarata dall'autore su X, non verificata in modo indipendente",
+    "Durata effettiva del file video su X: 11.457 s (3h 11m), non 3h 30m come scritto nel post"
+   ],
+   "images": [],
+   "id": "n154",
+   "ord": 171,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "📺",
    "titolo": "Otto ore di tubo",
