@@ -1,7 +1,105 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-27",
  "notes": [
+  {
+   "emoji": "⏱️",
+   "titolo": "Un minuto vale un'ora e mezza",
+   "tema": "uomo",
+   "batch": "27/12",
+   "body": "Le linee guida fanno un cambio semplice: 1 minuto di attività vigorosa vale 2 minuti di attività moderata. Bastano 75 minuti di fatica a settimana invece di 150 di passeggiata svelta. Il cambio, però, nasce in gran parte da questionari: la gente racconta quanto si muove.\n\nUno studio su [Nature Communications](https://www.nature.com/articles/s41467-025-63475-2) ha usato gli accelerometri al polso di **73.485** partecipanti della UK Biobank, seguiti per **8 anni** in media. Per avere lo stesso calo del rischio di morte per tutte le cause, 1 minuto vigoroso equivale a **4,1** minuti moderati e a **52,6** minuti leggeri. Per il diabete di tipo 2 si sale a **9,4** e **94** minuti, e per la mortalità per cancro il rapporto con l'attività leggera arriva a **1:156**. Il numero lo ha rilanciato [@siimland](https://x.com/i/status/2136869472942043529).\n\n**Però, però, però.** È uno studio osservazionale: chi riesce a fare sforzi intensi è spesso già più sano, e il polso misura i movimenti, non lo sforzo reale (bici e salite gli sfuggono in parte).\n\nMorale da Orezzo: la salita fatta a tutta conta davvero. La passeggiata in Città Alta pure, ma serve un po' più di tempo.",
+   "x_posts": [
+    "https://x.com/i/status/2136869472942043529"
+   ],
+   "links": [
+    [
+     "Nature Communications – Wearable device-based health equivalence of different physical activity intensities (ott. 2025)",
+     "https://www.nature.com/articles/s41467-025-63475-2"
+    ],
+    [
+     "X – @siimland (Best list, 26/12/2026)",
+     "https://x.com/i/status/2136869472942043529"
+    ]
+   ],
+   "checks": [
+    "Paper dell'ottobre 2025 (non nuovissimo); numeri verificati da abstract e risultati via indice di ricerca, nature.com non raggiungibile direttamente (503)",
+    "Il «75 vs 150 minuti» è la regola OMS 1:2, citata nel paper come convenzione"
+   ],
+   "id": "n159",
+   "ord": 176,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🐨",
+   "titolo": "Lo sguardo da koala",
+   "tema": "natura",
+   "batch": "27/12",
+   "body": "Pupilla verticale: pensiamo subito al gatto che ci fissa dal divano, alla vipera, all'Occhio di Sauron. Lo sguardo del predatore notturno, insomma.\n\nJesse Parsons, ricercatore indipendente australiano, e John Morris del Westmead Hospital hanno guardato le foto degli occhi di **721 specie** di mammiferi terrestri, dai tupaie ai primati ([Proceedings of the Royal Society B](https://doi.org/10.1098/rspb.2026.0990), raccontato da [New Scientist](https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/)). Nessun legame tra pupilla verticale e caccia all'agguato: tra le specie con la fessura solo il **20%** sono predatori da imboscata. Gli altri sono erbivori: koala, toporagni elefante, ratti del bambù, gerbilli, nutrie, cincillà. La pupilla verticale va con la luce fioca e con il corpo piccolo, e una simulazione ottica sull'occhio del gatto suggerisce che aumenti la luminosità ai lati del campo visivo.\n\n**Però, però, però.** Martin Banks di Berkeley frena: far entrare più raggi nell'occhio non vuol dire vedere meglio, e l'ipotesi della luce periferica resta da dimostrare.\n\nInsomma, l'occhio da cattivo dei film ce l'ha soprattutto chi mangia foglie. Il gatto ce l'ha in prestito.",
+   "x_posts": [
+    "https://x.com/i/status/2136797326882505009"
+   ],
+   "links": [
+    [
+     "Proceedings of the Royal Society B – Parsons & Morris, doi 10.1098/rspb.2026.0990",
+     "https://doi.org/10.1098/rspb.2026.0990"
+    ],
+    [
+     "New Scientist – How koalas are forcing us to rethink why some animals have cat-like pupils (23/12/2026)",
+     "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/"
+    ],
+    [
+     "Phys.org – Why do some mammals have vertical pupils?",
+     "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html"
+    ]
+   ],
+   "checks": [
+    "Numeri (721 specie, 20% predatori) verificati su New Scientist; paper non letto per intero"
+   ],
+   "id": "n158",
+   "ord": 175,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🔭",
+   "titolo": "Waterloo, vista dal colle",
+   "tema": "tech",
+   "batch": "27/12",
+   "body": "È l'una del pomeriggio del 18 giugno 1815. Napoleone sta per lanciare migliaia di uomini contro Wellington, guarda a destra e verso Saint-Lambert vede qualcosa di scuro uscire dai boschi. Francesi di rinforzo o prussiani? Gli storici ci litigano da due secoli.\n\nEthan Mollick ([@emollick](https://x.com/i/status/2136975538455531859)) ha chiesto ad Astra, il modello di OpenAI, di ricostruire la vista dal posto di comando di Rossomme con le mappe altimetriche del Belgio. Il risultato è un [sito interattivo in 3D](https://waterloo-sightlines.netlify.app/): sulla strada alta, a **8,2 km**, la linea tra l'occhio di un cavaliere e il cappello di un soldato prussiano passa sopra il terreno di circa **90 cm**. Davanti alla chiesa di Saint-Lambert, a **7,3 km**, avrebbe dovuto attraversare più di **4 metri** di terra. Provate **81 posizioni** nel raggio di 100 metri: il soldato in paese resta invisibile da tutte.\n\n**Però, però, però.** Vedere una colonna non vuol dire sapere di chi è. Secondo i resoconti, l'identità dei prussiani arriva da un prigioniero verso le 16:30, a battaglia già iniziata. E una siepe basta a rovinare tutto il calcolo.\n\nUn modello linguistico e una mappa altimetrica chiudono (forse) una disputa da tesi di dottorato. A Napoleone, allora, è mancato soprattutto un drone.",
+   "x_posts": [
+    "https://x.com/i/status/2136975538455531859"
+   ],
+   "links": [
+    [
+     "Waterloo Sightlines – Could Napoleon see the Prussians coming?",
+     "https://waterloo-sightlines.netlify.app/"
+    ],
+    [
+     "X – @emollick (Best list, 27/12/2026)",
+     "https://x.com/i/status/2136975538455531859"
+    ]
+   ],
+   "checks": [
+    "Ricostruzione fatta con l'AI (Astra) e pubblicata da Mollick, non peer-reviewed; numeri presi dal sito"
+   ],
+   "id": "n157",
+   "ord": 174,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🌙",
    "titolo": "La borsa rende meglio a occhi chiusi",
