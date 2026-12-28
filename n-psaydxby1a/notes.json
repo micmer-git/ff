@@ -1,7 +1,98 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-27",
+ "aggiornato": "2026-12-28",
  "notes": [
+  {
+   "emoji": "🏛️",
+   "titolo": "A cena con Aristotele (sui sassolini)",
+   "tema": "uomo",
+   "batch": "28/12",
+   "body": "Anno 343 a.C. Filippo II di Macedonia cerca un precettore per il figlio tredicenne e chiama Aristotele. La scuola la mette a Mieza, lontano dalle distrazioni della corte: filosofia, retorica, scienza e arte di governare per Alessandro e per i figli dei nobili che diventeranno i suoi generali.\n\nGli archeologi guidati da Angeliki Kottaridi hanno trovato nella sala dei banchetti del ginnasio reale un mosaico di **150 metri quadrati**, fatto di migliaia di ciottoli di fiume posati uno a uno ([The Guardian](https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece)). Per la ministra della cultura greca Lina Mendoni è «di gran lunga il più grande» del suo genere in epoca classica: un giardino del paradiso con un fiore bianco al centro e ninfe dorate negli angoli, circa **tre volte** il pavimento gemello del palazzo di Aigai. La sala ospitava fino a **24** commensali sdraiati per i simposi: cena più dibattito filosofico.\n\n**Però, però, però.** A salvarlo sono stati i Romani, che nel **148 a.C.** distrussero il ginnasio: le macerie lo hanno sigillato per oltre due millenni. Finora ne è stata ripulita solo metà, il resto l'anno prossimo.\n\nLa prima università del mondo, dice Mendoni. Di sicuro la prima con una mensa all'altezza.",
+   "x_posts": [
+    "https://x.com/i/status/2136638802605343167"
+   ],
+   "links": [
+    [
+     "The Guardian – Huge mosaic found at 'world's first university' where Aristotle taught Alexander the Great (22/12/2026)",
+     "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"
+    ],
+    [
+     "X – ricostruzione 3D del ginnasio di Mieza",
+     "https://x.com/i/status/2136638802605343167"
+    ]
+   ],
+   "checks": [
+    "Il post X è una ricostruzione 3D di un utente, non ufficiale; fatti dal Guardian e dal comunicato del Ministero della Cultura greco"
+   ],
+   "id": "n162",
+   "ord": 179,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🌳",
+   "titolo": "Il signore degli anelli (di CO₂)",
+   "tema": "natura",
+   "batch": "28/12",
+   "body": "Tagli un tronco e conti gli anelli: uno per anno. Dentro però c'è anche un archivio chimico che racconta quanta CO₂ la foglia ha catturato e quanta acqua ha lasciato andare.\n\nMarja Haagsma dell'Oregon State University e colleghi hanno messo insieme gli anelli di **140 specie** da **500 siti** forestali nel mondo ([Science Advances](https://doi.org/10.1126/sciadv.aem9401), raccontato da [UW News](https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/)). Tra il 1901 e il 2014 la fotosintesi delle foglie è cresciuta in media del **25%**, spinta soprattutto dalla CO₂ in più nell'aria. I modelli ecologici di riferimento, per lo stesso periodo, davano un calo del **3%**. E oltre il **60%** dell'aumento di efficienza nell'uso dell'acqua si spiega proprio con la fotosintesi più veloce.\n\n**Però, però, però.** Catturare carbonio non vuol dire tenerselo: lo studio guarda la foglia, non quanto resta nel legno o nel suolo. Prima o poi, avverte Abigail Swann della University of Washington, la curva si appiattirà. E i campioni non coprono il pianeta in modo uniforme.\n\nGli alberi, intanto, hanno battuto le nostre previsioni. Non era difficile.",
+   "x_posts": [
+    "https://x.com/i/status/2135803887521022197"
+   ],
+   "links": [
+    [
+     "Science Advances – Haagsma et al., Tree rings show global CO2-driven rise in leaf photosynthesis… since 1901",
+     "https://doi.org/10.1126/sciadv.aem9401"
+    ],
+    [
+     "UW News – Trees ramp up photosynthesis in response to rising CO2 levels (18/12/2026)",
+     "https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/"
+    ],
+    [
+     "X – @ScienceAdvances",
+     "https://x.com/i/status/2135803887521022197"
+    ]
+   ],
+   "checks": [
+    "Il −3% dei modelli viene dal post di @ScienceAdvances; paper non letto per intero (paywall)"
+   ],
+   "id": "n161",
+   "ord": 178,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🎲",
+   "titolo": "La risposta è 42 (i dati no)",
+   "tema": "tech",
+   "batch": "28/12",
+   "body": "Nella *Guida galattica per gli autostoppisti* la risposta alla domanda fondamentale sulla vita, l'universo e tutto quanto è 42. Per centinaia di articoli scientifici è anche l'origine dei dati: il seed da cui Python fa partire i suoi numeri casuali.\n\nDan Elton (Metascience Observatory) e Derik Kauffman (startup Blacklight) hanno confrontato i dati pubblicati con le sequenze generate da seed banali come **42**, **0** o **123** ([Ars Technica](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)). Il 10 dicembre Blacklight ha pubblicato una lista di **500** articoli. Su Nature Communications, dove i dati grezzi sono obbligatori, i numeri casuali spacciati per misure sono lo **0,073%** degli articoli secondo Elton e lo **0,45%** secondo Kauffman, che sull'intera letteratura stima un **1%**. Nella rete è finito anche un articolo del laboratorio del Nobel David Baker, che ha passato il weekend a rifare l'analisi su dati veri.\n\n**Però, però, però.** Circa **due terzi** dei casi sono innocenti: simulazioni dichiarate, o un po' di rumore aggiunto per rendere leggibile un grafico. Il primo filtro l'ha fatto un LLM, poi ricontrollato a mano, e i due ammettono di aver pubblicato con troppa fretta.\n\nPer truccare i dati con stile, insomma, serve almeno un seed originale.",
+   "x_posts": [],
+   "links": [
+    [
+     "Ars Technica – Hundreds of papers include randomly generated data (23/12/2026)",
+     "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+    ]
+   ],
+   "checks": [
+    "Nessun post X affidabile da embeddare: le fonti social gonfiano i numeri. Le percentuali sono stime degli stessi autori delle scansioni (Ars Technica); lista Blacklight e liste Metascience Observatory non lette direttamente"
+   ],
+   "id": "n160",
+   "ord": 177,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "⏱️",
    "titolo": "Un minuto vale un'ora e mezza",
