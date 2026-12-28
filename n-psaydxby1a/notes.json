@@ -3,6 +3,78 @@
  "aggiornato": "2026-12-28",
  "notes": [
   {
+   "emoji": "🫘",
+   "titolo": "La soia, assolta per non aver commesso il fatto",
+   "tema": "uomo",
+   "batch": "28/12, podcast e cultura",
+   "origine": "The Rich Roll Podcast, «The Best Episodes of 2026: Part 1» (24/12/2026, clip sulla prevenzione oncologica, min 31:38–35:00; trascrizione Whisper da audio RSS, subs-1228/rr-best2026.txt); verificato su Nechuta et al. 2012 (AJCN, PubMed 22648714)",
+   "x_posts": [],
+   "images": [],
+   "body": "Per anni, a chi aveva avuto un tumore al seno, la soia veniva sconsigliata quasi sottovoce: contiene isoflavoni, e gli isoflavoni somigliano agli estrogeni. Meglio tofu e latte di soia lontani dal piatto.\n\nNel [best of 2026 del Rich Roll Podcast](https://richroll.com/podcast/best-of-2026-part-one/), prima parte (min 34:32), un'ospite che lavora con pazienti oncologici ribalta il mito: tra le donne già operate, chi mangiava più soia aveva un rischio di recidiva più basso del **25%**. Il numero torna con [Nechuta et al. (2012, American Journal of Clinical Nutrition)](https://pubmed.ncbi.nlm.nih.gov/22648714/): **9.514** sopravvissute al tumore al seno da due coorti americane e una cinese, seguite in media **7,4 anni**, **1.348** recidive. Chi assumeva almeno **10 mg di isoflavoni al giorno** dopo la diagnosi aveva un rischio di recidiva con HR **0,75** (IC 95% 0,61–0,92), circa un quarto in meno, sia in America sia in Cina.\n\n**Però, però, però.** È uno studio osservazionale: chi mangia soia può essere diverso in tante altre cose. E nello stesso lavoro la mortalità per tumore al seno (HR **0,83**) e quella per tutte le cause (HR **0,87**) andavano nella stessa direzione, ma senza significatività statistica. L'ospite attribuisce il dato a una linea guida dell'American Cancer Society del 2022 e lo dice più marcato nei tumori estrogeno-negativi: due dettagli che non ho potuto verificare sul testo completo.\n\nIl sospettato era il tofu. Forse il vero problema era avergli dato la colpa prima di guardare i dati.",
+   "links": [
+    [
+     "The Rich Roll Podcast – The Best Episodes of 2026: Part 1 (24/12/2026, min 34:32)",
+     "https://richroll.com/podcast/best-of-2026-part-one/"
+    ],
+    [
+     "Nechuta et al. 2012, Am J Clin Nutr – Soy food intake after diagnosis of breast cancer and survival (PubMed 22648714)",
+     "https://pubmed.ncbi.nlm.nih.gov/22648714/"
+    ]
+   ],
+   "checks": [
+    "Verificato su PubMed 22648714 (Nechuta et al. 2012, AJCN): 9.514 sopravvissute, follow-up medio 7,4 anni, 1.348 recidive; ≥10 mg/die di isoflavoni: recidiva HR 0,75 (0,61–0,92), mortalità specifica HR 0,83 (0,64–1,07), mortalità per tutte le cause HR 0,87 (0,70–1,10), entrambe non significative.",
+    "NON VERIFICATO: l'ospite cita «American Cancer Society, 2022» come fonte del −25%; la linea guida ACS 2022 per i sopravvissuti (CA Cancer J Clin, PMID 35294043) non è accessibile in testo completo da qui. Il −25% corrisponde però all'HR 0,75 di Nechuta 2012.",
+    "NON VERIFICATO: l'affermazione che l'effetto sia «più marcato nei tumori ER-negativi» non è stata controllata sul testo completo.",
+    "Nome dell'ospite non riportato: nella trascrizione Whisper si sente solo «Don»; tra gli ospiti della compilation c'è la Dr. Dawn Mussallem (RRP 968), ma l'identificazione non è certa.",
+    "Timestamp min 34:32 dalla trascrizione Whisper dell'audio RSS."
+   ],
+   "id": "n164",
+   "ord": 181,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🍚",
+   "titolo": "Riscaldata, la pasta si raffredda (di glicemia)",
+   "tema": "natura",
+   "batch": "28/12, podcast e cultura",
+   "origine": "ZOE Science & Nutrition, «2026 wrapped: The best health tips of the year – Part 2» (24/12/2026, Sarah Berry, min 06:46; trascrizione Whisper da audio RSS, subs-1228/zoe-wrapped2.txt, confrontata con il transcript ufficiale su zoe.com); verificato su Sonia et al. 2015 (APJCN, PubMed 26693746) e Nutrients 2026 (PubMed 41978202)",
+   "x_posts": [],
+   "images": [],
+   "body": "Il giorno dopo Natale apri il frigo e trovi le lasagne e il riso avanzati. Li scaldi per dovere, convinto che il piatto buono fosse quello appena sfornato. Forse ti sbagli.\n\nNella seconda puntata del riepilogo 2026 di [ZOE Science & Nutrition](https://zoe.com/learn/2026-wrapped-the-best-health-tips-of-the-year-part-2) (min 06:46) Sarah Berry ricorda l'amido resistente: patate, pasta e riso, cotti e poi raffreddati, ne formano di più, e lo tengono anche riscaldati. L'intestino tenue non lo digerisce, così arriva al colon e sfama i batteri. Nello studio di [Sonia et al. (2015)](https://pubmed.ncbi.nlm.nih.gov/26693746/) il riso bianco appena cotto aveva **0,64 g** di amido resistente ogni 100 g; dopo **24 ore a 4 °C** e un passaggio in padella, **1,65 g**, circa **2,6 volte** tanto. In **15 adulti** sani la risposta glicemica scendeva da **152** a **125 mmol·min/L**. E in un trial crossover su [Nutrients (2026)](https://pubmed.ncbi.nlm.nih.gov/41978202/), **32 adulti** con diabete di tipo 1 hanno mangiato pasta appena cotta oppure raffreddata e riscaldata, con la stessa insulina: l'amido resistente saliva da **8,03** a **12,88 g/100 g**, e l'area sotto la curva glicemica scendeva da **524,8** a **211,9 mmol/L × 180 min**, meno della metà.\n\n**Però, però, però.** Il trial sulla pasta riguarda persone con diabete di tipo 1 e pasti da **50 g** di carboidrati; quello sul riso ha solo 15 partecipanti. E qualche grammo di amido resistente in più non trasforma la pasta bianca in un'insalata.\n\nLa nonna che diceva «la pasta la mangi domani» forse aveva ragione: per una volta il frigorifero ha fatto il lavoro del dietologo.",
+   "links": [
+    [
+     "ZOE Science & Nutrition – 2026 wrapped, Part 2 (24/12/2026, min 06:46)",
+     "https://zoe.com/learn/2026-wrapped-the-best-health-tips-of-the-year-part-2"
+    ],
+    [
+     "Sonia et al. 2015, Asia Pac J Clin Nutr – Effect of cooling of cooked white rice on resistant starch content and glycemic response (PubMed 26693746)",
+     "https://pubmed.ncbi.nlm.nih.gov/26693746/"
+    ],
+    [
+     "Nutrients 2026 – Does Resistant Starch Formed by Cooling Pasta Decrease the Postprandial Glycemic Response in Type 1 Diabetes? (PubMed 41978202)",
+     "https://pubmed.ncbi.nlm.nih.gov/41978202/"
+    ]
+   ],
+   "checks": [
+    "Verificato su PubMed 26693746 (Sonia et al. 2015, APJCN): amido resistente 0,64 g/100 g nel riso appena cotto, 1,30 g/100 g dopo 10 h a temperatura ambiente, 1,65 g/100 g dopo 24 h a 4 °C e riscaldato; crossover su 15 adulti sani, risposta glicemica 125 ± 50,1 vs 152 ± 48,3 mmol·min/L (p = 0,047).",
+    "Verificato su PubMed 41978202 (Nutrients 2026, doi 10.3390/nu18071152): RCT crossover su 32 adulti con diabete di tipo 1 in CSII, pasti da 50 g di carboidrati disponibili; amido resistente 12,88 ± 0,06 vs 8,03 ± 0,08 g/100 g; iAUC 211,9 vs 524,8 mmol/L × 180 min (p < 0,0001); picco 10,7 vs 12,6 mmol/L; ipoglicemie invariate.",
+    "Timestamp min 06:46 dalla trascrizione Whisper dell'audio RSS (inizio del passaggio sull'amido resistente), coerente con i timecode delle note ZOE; transcript ufficiale ZOE usato per il testo esatto.",
+    "I due studi non sono citati esplicitamente nella puntata: Berry parla solo dell'amido resistente negli avanzi raffreddati. Collegati qui come verifica del meccanismo.",
+    "Nessun fotogramma: la puntata è stata letta dall'audio RSS."
+   ],
+   "id": "n163",
+   "ord": 180,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
+  {
    "emoji": "🏛️",
    "titolo": "A cena con Aristotele (sui sassolini)",
    "tema": "uomo",
