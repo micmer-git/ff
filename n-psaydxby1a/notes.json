@@ -1,7 +1,83 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-28",
+ "aggiornato": "2026-12-29",
  "notes": [
+  {
+   "emoji": "🎢",
+   "titolo": "La giostra dell'hype che non fa mai il giro",
+   "tema": "tech",
+   "batch": "29/12",
+   "body": "C'è un grafico che nella Silicon Valley vale quasi come legge di natura: la collina di Gartner. Prima il picco delle aspettative gonfiate, poi la fossa della disillusione, infine la lenta risalita verso l'altopiano della produttività. Gartner ne ha appena pubblicato uno sull'AI.\n\nEthan Mollick (Università della Pennsylvania) ha chiesto al suo agente, Astra, di metterlo alla prova: **32** Hype Cycle di Gartner, **1.061** pallini, confrontati con quanto se ne parlava su Hacker News e con gli annunci di lavoro nel Regno Unito ([su X](https://x.com/emollick/status/2137568257704165653)). Pochissimi schemi, e nemmeno **un** ciclo completo. Non è il primo a provarci. Nel 2024 l'*Economist*, sugli stessi dati Gartner, stimava che solo **un quinto** delle tecnologie fa tutto il giro, e che **sei su dieci** di quelle che cadono nella fossa non ne escono più ([The Economist](https://www.economist.com/finance-and-economics/2024/08/19/artificial-intelligence-is-losing-hype)). Il cloud, per dire, è salito in linea retta, senza euforia né crollo.\n\n**Però, però, però.** L'analisi di Mollick l'ha fatta un'AI in una sera e non è pubblicata: niente metodo, niente dati da ricontrollare. Lo stesso Mollick, all'*Economist*, ammetteva che sono «dati a sensazione» e che è difficile dirne qualcosa di definitivo. Già nel 2016 una review accademica trovava incongruenze nei database della stessa Gartner ([Dedehayir e Steinert](https://doi.org/10.1016/j.techfore.2016.04.005)).\n\nIl grafico, insomma, una funzione ce l'ha: riempire le slide.",
+   "x_posts": [
+    "https://x.com/emollick/status/2137568257704165653"
+   ],
+   "links": [
+    [
+     "Ethan Mollick su X (28/12/2026) – 32 Hype Cycle, 1.061 punti, nessun ciclo completo",
+     "https://x.com/emollick/status/2137568257704165653"
+    ],
+    [
+     "The Economist – Artificial intelligence is losing hype (19/08/2024)",
+     "https://www.economist.com/finance-and-economics/2024/08/19/artificial-intelligence-is-losing-hype"
+    ],
+    [
+     "Dedehayir & Steinert (2016) – The hype cycle model: A review and future directions, TFSC 108",
+     "https://doi.org/10.1016/j.techfore.2016.04.005"
+    ]
+   ],
+   "checks": [
+    "Analisi di Mollick fatta da un agente AI e non pubblicata: numeri solo dal suo post su X",
+    "Economist letto da una trascrizione integrale su Reddit (paywall); URL non aperto direttamente"
+   ],
+   "id": "n166",
+   "ord": 183,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🏃",
+   "titolo": "Chi va piano va sano (e senza rughe)",
+   "tema": "uomo",
+   "batch": "29/12",
+   "body": "Lunghi della domenica, doppie sedute, settimane da cento chilometri: chi prepara una maratona vive di volume. Uno studio appena uscito su *Cell Metabolism* dice che oltre una certa soglia il conto arriva, e lo si legge in faccia.\n\nIncrociando UK Biobank e Human Phenome Atlas, centinaia di migliaia di persone, gli autori trovano una curva a J: l'esercizio moderato frena i segni dell'invecchiamento, quello estremo li accelera ([PubMed](https://pubmed.ncbi.nlm.nih.gov/43126135/), [Medical Xpress](https://medicalxpress.com/news/2026-12-excessive-muscles-aging-body.html)). Le rughe peggiorano oltre **~562 minuti** di attività vigorosa a settimana negli uomini e **~455** nelle donne. Il colpevole, nei topi, è l'acidità: con corse da **75 minuti** il pH del muscolo resta basso a lungo e il muscolo libera EPDR1, una proteina che manda in senescenza i fibroblasti di pelle, polmoni e cuore. Con 30 minuti alla stessa intensità, no. E in **15** maratoneti a fine gara EPDR1 era più alta che in 15 sedentari ([FoundMyFitness](https://www.foundmyfitness.com/stories/xvfgnb)).\n\n**Però, però, però.** Il meccanismo è nei topi, e nei maratoneti manca il prelievo prima della gara. Intanto un'altra coorte di **116.221** adulti, seguiti fino a 30 anni, dà a chi fa almeno 10 ore di attività vigorosa a settimana un rischio di morte più basso del **26%**.\n\nNei topi l'antidoto è il bicarbonato. Per noi resta la scelta: una ruga in più o un PB in meno.",
+   "x_posts": [
+    "https://x.com/foundmyfitness/status/2137563659777847655"
+   ],
+   "links": [
+    [
+     "Cell Metabolism (2026) – Muscle acidification links excessive exercise to senescence-associated phenotypes across organs (PubMed)",
+     "https://pubmed.ncbi.nlm.nih.gov/43126135/"
+    ],
+    [
+     "DOI 10.1016/j.cmet.2026.11.005",
+     "https://doi.org/10.1016/j.cmet.2026.11.005"
+    ],
+    [
+     "Medical Xpress – Excessive exercise makes muscles send aging signals (15/12/2026)",
+     "https://medicalxpress.com/news/2026-12-excessive-muscles-aging-body.html"
+    ],
+    [
+     "FoundMyFitness – Prolonged running in mice… EPDR1 (28/12/2026)",
+     "https://www.foundmyfitness.com/stories/xvfgnb"
+    ]
+   ],
+   "checks": [
+    "Soglie ~562/455 min/settimana: dai grafici del paper secondo il post di FoundMyFitness; full text Cell Metabolism non letto (paywall)",
+    "Coorte 116.221 adulti / -26%: studio separato citato da FoundMyFitness, paper originale non letto"
+   ],
+   "id": "n165",
+   "ord": 182,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🫘",
    "titolo": "La soia, assolta per non aver commesso il fatto",
