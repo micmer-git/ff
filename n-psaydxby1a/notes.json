@@ -1,7 +1,106 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-29",
+ "aggiornato": "2026-12-30",
  "notes": [
+  {
+   "emoji": "💰",
+   "titolo": "L'1% fa il 47% (e non è un voto)",
+   "tema": "uomo",
+   "batch": "30/12",
+   "body": "Chi ha un ETF nel cassetto si sente parte del mercato. Lo è, per lo zero virgola.\n\nLa Federal Reserve aggiorna ogni trimestre i Distributional Financial Accounts: chi possiede cosa, tra le famiglie americane. Nel terzo trimestre 2026 l'**1%** più ricco ha **30.500 miliardi di dollari** in azioni e fondi, il **47%** del totale. Nel primo trimestre 2020, al minimo della pandemia, erano 11.600: **2,6 volte** in sei anni e mezzo ([Fed DFA](https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/)). Il 9% successivo ne ha 27.100. Il 10% in cima arriva così all'**88%**.\n\n**Però, però, però.** La metà più povera delle famiglie possiede **288 miliardi**, lo **0,4%**. E il solo 0,1% al vertice, con 14.300 miliardi, ha quasi il doppio di tutto il 90% sotto di lui, fermo a 7.600. Il conto l'ha rilanciato la [Kobeissi Letter](https://x.com/KobeissiLetter/status/2138089808870113462) su X; i dati della Fed lo confermano.\n\nIl mercato è di tutti, come la montagna. Dipende da chi ha la funivia.",
+   "x_posts": [
+    "https://x.com/KobeissiLetter/status/2138089808870113462"
+   ],
+   "links": [
+    [
+     "Federal Reserve – Distributional Financial Accounts, tabella per percentile di ricchezza",
+     "https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/"
+    ],
+    [
+     "Fed DFA – CSV livelli per percentile (corporate equities and mutual fund shares, 2026:Q3)",
+     "https://www.federalreserve.gov/releases/z1/dataviz/download/dfa-networth-levels.csv"
+    ]
+   ],
+   "checks": [
+    "Calcolato dal CSV Fed DFA 2026:Q3: top1% 30,54T$ (46,8%), next9 27,09T$ (41,6%), top10 88,4%, bottom50 0,29T$ (0,44%); 2020:Q1 top1% 11,57T$. Kobeissi scrive 89% (somma di arrotondamenti)"
+   ],
+   "id": "n169",
+   "ord": 186,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🚪",
+   "titolo": "Il NAD entra dalla porta di servizio",
+   "tema": "uomo",
+   "batch": "30/12",
+   "body": "Gli scaffali degli integratori vendono precursori del NAD, NMN e NR, su un'idea di fondo: la molecola intera è troppo grande per entrare nelle cellule, meglio passare i mattoncini e farla ricostruire dentro.\n\nUno studio uscito il 28 dicembre su *Molecular Cell* trova la porta che mancava ([Molecular Cell](https://www.sciencedirect.com/science/article/abs/pii/S1097276526008622)). Con screening CRISPR sull'intero genoma e NAD marcato con isotopi, il gruppo di Gaofeng Fan identifica PepT2 (SLC15A2), un trasportatore di peptidi che, quando la cellula è sotto stress e la sintesi interna arranca, importa il NAD intero, e lo preferisce ai suoi precursori. La struttura al crio-microscopio elettronico, a **3,3 ångström**, mostra come lo afferra. Senza PepT2 i vermi *C. elegans* crescono male e i topi perdono più udito col rumore.\n\n**Però, però, però.** Siamo a cellule, vermi e topi: nessuno ha mostrato che il NAD di una capsula arrivi intatto dove serve. David Sinclair, che sul NAD scommette da vent'anni, nota che PepT2 abbonda nelle vie aeree e immagina un NAD da inalare ([X](https://x.com/davidasinclair/status/2138063802512167147)).\n\nIl NAD bussava alla porta sbagliata. Resta da capire chi gli apre.",
+   "x_posts": [
+    "https://x.com/davidasinclair/status/2138063802512167147"
+   ],
+   "links": [
+    [
+     "Molecular Cell (online 28/12/2026) – Identification of SLC15A2/PepT2 as a membrane transporter for NAD+ cellular entry",
+     "https://www.sciencedirect.com/science/article/abs/pii/S1097276526008622"
+    ],
+    [
+     "DOI 10.1016/j.molcel.2026.12.015",
+     "https://doi.org/10.1016/j.molcel.2026.12.015"
+    ]
+   ],
+   "checks": [
+    "Verificato su abstract e highlights; full text non letto (paywall)",
+    "Inalazione: ipotesi di Sinclair su X, non nel paper"
+   ],
+   "id": "n168",
+   "ord": 185,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🕷️",
+   "titolo": "Casa dolce casa (per 2.100 specie)",
+   "tema": "natura",
+   "batch": "30/12",
+   "body": "Accendete la luce del bagno convinti di essere soli. Statisticamente non lo siete.\n\nIl progetto Never Home Alone ha chiesto per quasi trent'anni, dal 1996 al 2024, di fotografare gli animali selvatici trovati in casa, in ufficio, a scuola: niente cani, niente gatti, niente basilico sul davanzale. Il risultato, pubblicato su *Ecology*: **23.782** osservazioni da circa **3.000** persone in Stati Uniti e Canada, quasi **2.100** specie riconosciute da decine di entomologi e aracnologi ([EurekAlert](https://www.eurekalert.org/news-releases/1152797), [CBC](https://www.cbc.ca/news/science/citizen-science-never-home-alone-9.7437551)). La più comune è la coccinella asiatica; quarto l'antreno, quello che si mangia tappeti e maglioni. Poi centinaia di specie di ragni e, in un garage, un alligatore.\n\n**Però, però, però.** Il numero vero è più alto: quasi metà delle foto si ferma a un gruppo generico, come i ragni dei teridi (oltre mille osservazioni), e il **52%** delle specie è stato visto una volta sola. Il censimento della giungla domestica è appena cominciato, e il dataset è aperto a tutti su [Zenodo](https://doi.org/10.5281/zenodo.20722692).\n\nUn partecipante chiama i ragni saltatori «animali da lavoro»: tengono a bada le mosche. L'affitto lo pagano in natura.",
+   "x_posts": [
+    "https://x.com/NewsHour/status/2138093969967841484"
+   ],
+   "links": [
+    [
+     "Ecology (19/11/2026) – The biodiversity of human dwellings: A dataset of 24,000 observations of indoor life in the United States and Canada (EurekAlert, NC State)",
+     "https://www.eurekalert.org/news-releases/1152797"
+    ],
+    [
+     "CBC News – 2,000 wild species live in our homes with us, study finds",
+     "https://www.cbc.ca/news/science/citizen-science-never-home-alone-9.7437551"
+    ],
+    [
+     "Dataset Never Home Alone (Zenodo)",
+     "https://doi.org/10.5281/zenodo.20722692"
+    ]
+   ],
+   "checks": [
+    "Paper Ecology non letto direttamente (DOI dell'articolo non trovato): numeri da comunicato NC State/EurekAlert e CBC",
+    "Antreno (varied carpet beetle) al n. 4 e 52% di specie viste una volta: da CBC"
+   ],
+   "id": "n167",
+   "ord": 184,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🎢",
    "titolo": "La giostra dell'hype che non fa mai il giro",
