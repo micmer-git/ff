@@ -1,7 +1,67 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "notes": [
+  {
+   "emoji": "🦾",
+   "titolo": "Cinque milioni di braccia (meccaniche)",
+   "tema": "tech",
+   "batch": "31/12",
+   "body": "Entrate in una fabbrica e contate le braccia. Una parte crescente non ha gomiti, ha giunti.\n\nSecondo il World Robotics 2026 dell'International Federation of Robotics, nel 2025 nel mondo sono stati installati **603.000** robot industriali, +11% sull'anno prima e per la prima volta oltre quota 600.000. Quelli in funzione hanno superato i **5 milioni**: 5,079 milioni, +9% ([IFR](https://ifr.org/ifr-press-releases/news/presidents-report-by-jane-heffner-3-2026)). A tirare sono Cina (+20%) e Stati Uniti (+12%); il settore metalli e macchinari cresce del 22%, l'India sale a 10.500 installazioni.\n\n**Però, però, però.** I robot collaborativi, quelli pensati per lavorare spalla a spalla con le persone, sono **66.000**, l'11% delle installazioni, e per la prima volta da quando l'IFR li conta crescono meno del mercato: +7%. Il robot gentile da poster resta una nicchia; avanzano quelli che lavorano da soli.\n\nCinque milioni di colleghi che non chiedono ferie. Nemmeno a Capodanno.",
+   "x_posts": [
+    "https://x.com/PeterDiamandis/status/2138365530146840983"
+   ],
+   "links": [
+    [
+     "IFR – President's Report by Jane Heffner (World Robotics 2026)",
+     "https://ifr.org/ifr-press-releases/news/presidents-report-by-jane-heffner-3-2026"
+    ]
+   ],
+   "checks": [
+    "Numeri dal President's Report IFR (comunicato ufficiale), non dal volume World Robotics 2026 completo",
+    "Il post X cita 603.307 installazioni: l'IFR nel report arrotonda a 603.000"
+   ],
+   "id": "n171",
+   "ord": 188,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🍞",
+   "titolo": "Chi è causa del suo mal (di pancia)",
+   "tema": "uomo",
+   "batch": "31/12",
+   "body": "Pane in tavola, etichetta «senza glutine»: la pancia sta tranquilla. Stesso pane, etichetta «con glutine»: la pancia protesta.\n\nUno studio randomizzato in doppio cieco tra Leeds, Maastricht e Wageningen, pubblicato su *The Lancet Gastroenterology & Hepatology*, ha preso **83** persone convinte di essere sensibili al glutine, senza celiachia né allergia al grano, e le ha divise in quattro gruppi: chi si aspettava il glutine e lo mangiava davvero, chi se lo aspettava e non lo mangiava, e viceversa ([PubMed](https://pubmed.ncbi.nlm.nih.gov/38040019/)). Tra chi il glutine lo mangiava davvero, il punteggio medio dei sintomi intestinali era **16,6 mm** per chi lo sapeva e **6,9 mm** per chi credeva di mangiare pane senza: il **141%** in più, con lo stesso pane.\n\n**Però, però, però.** Il nocebo non spiega tutto. Chi credeva di mangiare glutine ma non lo mangiava si fermava a **11,7 mm**, a metà strada, senza differenze significative con gli altri gruppi, e gli autori scrivono che un effetto aggiuntivo del glutine «non si può escludere» ([The Lancet Gastroenterology & Hepatology](https://www.thelancet.com/article/S2468-1253(23)00317-5/abstract)). E l'**86%** dei partecipanti erano donne, età mediana 27 anni.\n\nPrima di cambiare dieta, forse conviene cambiare etichetta.",
+   "x_posts": [
+    "https://x.com/siimland/status/2138325356939809268"
+   ],
+   "links": [
+    [
+     "The Lancet Gastroenterology & Hepatology (2024) – The effect of expectancy versus actual gluten intake on gastrointestinal and extra-intestinal symptoms in non-coeliac gluten sensitivity (PubMed 38040019)",
+     "https://pubmed.ncbi.nlm.nih.gov/38040019/"
+    ],
+    [
+     "The Lancet Gastroenterology & Hepatology – abstract",
+     "https://www.thelancet.com/article/S2468-1253(23)00317-5/abstract"
+    ]
+   ],
+   "checks": [
+    "Studio non nuovo (Lancet Gastroenterol Hepatol, febbraio 2024; reclutamento 2018–2022): rilanciato su X da @siimland il 30/12/2026",
+    "Il 141% è calcolato da 16,6 vs 6,9 mm (abstract PubMed); numeri letti dall'abstract, non dal full text"
+   ],
+   "id": "n170",
+   "ord": 187,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "💰",
    "titolo": "L'1% fa il 47% (e non è un voto)",
