@@ -3,6 +3,92 @@
  "aggiornato": "2026-12-31",
  "notes": [
   {
+   "emoji": "🏺",
+   "titolo": "Firmato Dave (contro la legge)",
+   "tema": "uomo",
+   "batch": "31/12",
+   "body": "Una vetrina a Charleston, quattro giare di gres smaltato. Su una ci sono poche lettere incise: «LM / Jan 1, 1858 / Dave». Sembra un'etichetta. All'epoca era quasi un reato.\n\nDavid Drake, «Dave the Potter», era schiavo nel distretto di Edgefield, in Carolina del Sud. Secondo l'[International African American Museum](https://iaamuseum.org/news/iaam-announces-agreement-with-family-of-david-drake/) ha fatto circa **40.000** vasi di gres. Molti li firmava, li datava e ci incideva versi suoi, mentre la legge dello stato vietava di insegnare agli schiavi a leggere e scrivere. Il 29 dicembre l'IAAM ha annunciato un accordo con i discendenti: le **4** giare tornano alla famiglia, che le lascia al museo in prestito per **2** anni rinnovabili. È la prima restituzione delle sue opere nello stato dove fu schiavo.\n\n**Però, però, però.** Non è un caso isolato. Da quando nel 2022 la mostra *Hear Me Now* al Met lo ha rimesso al centro, i discendenti hanno chiesto indietro i suoi vasi, e dal 2025 l'hanno fatto anche il Museum of Fine Arts di Boston, il Virginia Museum of Fine Arts e altri ([Artforum](https://www.artforum.com/news/iaam-returns-jugs-to-descendents-of-artist-david-drake-1234767100/)).\n\nSu una giara del 16 agosto 1857 Dave aveva scritto: «I wonder where is all my relation». Per la risposta ci sono voluti **169** anni.",
+   "links": [
+    [
+     "IAAM – Announces Agreement With the Family of Enslaved Ceramicist David Drake (29/12/2026)",
+     "https://iaamuseum.org/news/iaam-announces-agreement-with-family-of-david-drake/"
+    ],
+    [
+     "Artforum – International African American Museum Returns Jugs to Descendants of Enslaved Artist David Drake (30/12/2026)",
+     "https://www.artforum.com/news/iaam-returns-jugs-to-descendents-of-artist-david-drake-1234767100/"
+    ],
+    [
+     "Wikipedia – David Drake (potter)",
+     "https://en.wikipedia.org/wiki/David_Drake_(potter)"
+    ]
+   ],
+   "checks": [
+    "Verificato sul comunicato IAAM: ~40.000 vasi, 4 giare, prestito rinnovabile di 2 anni, prima restituzione in Carolina del Sud, iscrizione «LM / Jan 1, 1858 / Dave», mostra Hear Me Now al Met nel 2022.",
+    "Elenco dei musei che hanno restituito opere dal 2025 (MFA Boston, VMFA, Georgia Museum of Art, Milwaukee, Newark, Telfair): da Artforum, non controllato museo per museo.",
+    "Data 16/08/1857 e verso «I wonder where is all my relation(s)»: da Wikipedia (che riporta «relations»; il discendente nel comunicato IAAM cita «relation»). Fonte secondaria.",
+    "«Quasi un reato»: il comunicato dice che la legge vietava di insegnare agli schiavi a leggere e scrivere; non ho verificato se scrivere in sé fosse punibile per Dave."
+   ],
+   "id": "n173",
+   "ord": 190,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "x_posts": [],
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🧱",
+   "titolo": "Il muro che si rifà ogni settimana",
+   "tema": "uomo",
+   "batch": "31/12",
+   "body": "Fine dicembre: il frigo è pieno di panettone, il cesto della frutta è vuoto. Intanto, dentro di noi, c'è un cantiere che non chiude per ferie.\n\nNel «momento più riascoltato» di [ZOE Science & Nutrition](https://podcasts.apple.com/us/podcast/most-replayed-moment-the-inflammation-crisis-hiding/id1611216298?i=1000809951584) il gastroenterologo Will Bulsiewicz racconta la barriera intestinale: un solo strato di cellule che tiene da una parte il sistema immunitario e dall'altra circa **38.000 miliardi** di batteri (min 06:05; la stima è di [Sender, Fuchs e Milo, 2016](https://pubmed.ncbi.nlm.nih.gov/27541692/)). Si rifà da capo ogni **4–5 giorni** ([van der Flier e Clevers, 2009](https://pubmed.ncbi.nlm.nih.gov/18808327/)), e il cemento è il butirrato che i batteri ricavano dalla fibra (min 09:29).\n\nLa fibra però manca: il **95%** degli americani, adulti e bambini, non arriva alla dose raccomandata, con una media di **16,2 g** al giorno ([Quagliani e Felt-Gunderson, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC6124841/)). Sul *Lancet*, [Reynolds et al. (2019)](https://pubmed.ncbi.nlm.nih.gov/30638909/) mettono insieme **185** studi prospettici e **58** trial: chi ne mangia di più ha un rischio più basso del **15–30%** di morte per tutte le cause e cardiovascolare, ictus, diabete di tipo 2 e tumore del colon. Il beneficio massimo sta tra **25 e 29 g** al giorno.\n\n**Però, però, però.** I 4–5 giorni vengono soprattutto dal topo: nell'intestino tenue umano la rassegna di [Oda, Hatano e Sato (2022)](https://www.sciencedirect.com/science/article/abs/pii/S0959437X22000867) parla di circa **una settimana**. E Reynolds misura associazioni, non trial sulla mortalità.\n\nBuon proposito per il 2027: non mangiare meno, ma portare più cemento al muratore.",
+   "links": [
+    [
+     "ZOE Science & Nutrition – Most replayed moment: The inflammation crisis hiding in your gut, Dr Will Bulsiewicz (29/12/2026; min 01:34, 06:05, 09:29, 10:14, 13:52)",
+     "https://podcasts.apple.com/us/podcast/most-replayed-moment-the-inflammation-crisis-hiding/id1611216298?i=1000809951584"
+    ],
+    [
+     "Reynolds et al. 2019, The Lancet – Carbohydrate quality and human health (PubMed 30638909)",
+     "https://pubmed.ncbi.nlm.nih.gov/30638909/"
+    ],
+    [
+     "Quagliani & Felt-Gunderson 2017, Am J Lifestyle Med – Closing America's Fiber Intake Gap",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124841/"
+    ],
+    [
+     "van der Flier & Clevers 2009, Annu Rev Physiol – Stem cells, self-renewal, and differentiation in the intestinal epithelium (PubMed 18808327)",
+     "https://pubmed.ncbi.nlm.nih.gov/18808327/"
+    ],
+    [
+     "Oda, Hatano & Sato 2022, Curr Opin Genet Dev – Intestinal epithelial organoids",
+     "https://www.sciencedirect.com/science/article/abs/pii/S0959437X22000867"
+    ],
+    [
+     "Sender, Fuchs & Milo 2016, PLoS Biol – Revised estimates for the number of human and bacteria cells in the body (PubMed 27541692)",
+     "https://pubmed.ncbi.nlm.nih.gov/27541692/"
+    ]
+   ],
+   "checks": [
+    "Verificato sull'abstract PubMed 30638909: 185 studi prospettici, 58 trial (4.635 adulti), −15–30% su mortalità per tutte le cause e cardiovascolare, incidenza di malattia coronarica, ictus, diabete di tipo 2 e cancro colorettale (maggiori vs minori consumatori); beneficio massimo a 25–29 g/die.",
+    "Verificato su PMC6124841: «an estimated 95% of American adults and children do not consume recommended amounts of fiber»; media NHANES 2009-2010 16,2 g/die.",
+    "Verificato su PubMed 18808327: epitelio «renewed every 4-5 days». Bulsiewicz in puntata dice 3–5 giorni; Oda et al. 2022 (anteprima ScienceDirect): 3–5 giorni nel tenue del topo, circa 1 settimana nel tenue umano.",
+    "38.000 miliardi: Bulsiewicz parla di «38 trillion microbes»; la stima di Sender et al. 2016 (3,8 × 10^13) riguarda i batteri dell'«uomo di riferimento». Ho controllato solo che il paper sia quello, non il numero nell'abstract.",
+    "NON verificato: «più di 130 condizioni legate all'infiammazione» e «90% dei britannici» con poca fibra (Bulsiewicz, min 01:34 e 10:14); tenuti fuori dal testo.",
+    "Timestamp dalla trascrizione Whisper dell'audio RSS (recap di ~15 min)."
+   ],
+   "id": "n172",
+   "ord": 189,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "x_posts": [],
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
    "emoji": "🦾",
    "titolo": "Cinque milioni di braccia (meccaniche)",
    "tema": "tech",
