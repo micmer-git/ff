@@ -1,7 +1,99 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "notes": [
+  {
+   "emoji": "🪰",
+   "titolo": "Mosche bianche (anzi, grigie)",
+   "tema": "natura",
+   "batch": "01/01",
+   "body": "Un bruco raccolto nella foresta, allevato, etichettato. Qualche settimana dopo, al posto della farfalla, esce una mosca grigia.\n\nNell'Área de Conservación Guanacaste, in Costa Rica, i parataxonomi locali fanno questo lavoro dalla fine degli anni '70: più di **750.000** bruchi allevati e schedati. Da quell'archivio un gruppo guidato da A.J. Fleming della Canadian National Collection ha descritto **79** specie nuove di *Lespesia*, mosche parassitoidi le cui larve crescono dentro i bruchi e li uccidono ([Biodiversity Data Journal](https://doi.org/10.3897/bdj.14.e170433)). Prima se ne conoscevano 84 in tutto il Nuovo Mondo, dal Canada all'Argentina; in quest'area protetta ne contano 81 ([Phys.org](https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html)).\n\n**Però, però, però.** Si assomigliano così tanto che per separarle servono DNA, ospite ed ecologia insieme. E sono schizzinose: il **39%** è noto da una sola specie di bruco, e l'areale mediano è di 46.000 ettari. Perdere un pezzo di foresta vuol dire perdere specie che non abbiamo finito di contare.\n\nMolte portano il nome dei parataxonomi che le hanno allevate. Almeno il merito, qui, non è una mosca bianca.",
+   "x_posts": [
+    "https://x.com/CultScience_/status/2138625218079818117"
+   ],
+   "links": [
+    [
+     "Biodiversity Data Journal (2026) – Fleming et al., The genus Lespesia in Mesoamerica: 79 new species from Area de Conservación Guanacaste",
+     "https://doi.org/10.3897/bdj.14.e170433"
+    ],
+    [
+     "Phys.org – Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests (18/12/2026)",
+     "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
+    ]
+   ],
+   "checks": [
+    "Numeri (750.000 bruchi, 84 vs 81 specie, 39%, 46.000 ha) dal comunicato GDFCF su Phys.org, non letti nel paper",
+    "Phys.org dice sia «worldwide» sia «across the entire New World» per le 84 specie note: uso la citazione diretta dell'autore (Nuovo Mondo)"
+   ],
+   "id": "n176",
+   "ord": 193,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🧬",
+   "titolo": "Paleo-Ozempic",
+   "tema": "uomo",
+   "batch": "01/01",
+   "body": "Due persone, stessa iniezione settimanale. Una perde dieci chili, l'altra quasi niente. Forse la differenza è cominciata nel Paleolitico.\n\nUn preprint su bioRxiv guidato dalle università di Padova e Parma ricostruisce la storia di una variante del recettore del GLP-1, il bersaglio di Ozempic e simili: Gly168Ser (rs6923761). Con genomi antichi e moderni, gli autori stimano che tra **45.000 e 38.000** anni fa, in Eurasia occidentale, sia salita da 0 al **30%** di frequenza in circa 9.000 anni: troppo in fretta per il caso, serve una selezione positiva ([bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.30.776958v1)). Oggi la porta il 34% degli europei, il 6% degli africani e circa l'1% degli asiatici orientali.\n\n**Però, però, però.** È un preprint, non ancora revisionato. Su **236** mammiferi quella posizione è tra i segnali evolutivi più forti del recettore, e nei roditori la stessa serina va con un peso adulto maggiore. Ma se la variante cambi davvero la risposta ai farmaci «resta da stabilire», scrivono gli autori: gli studi clinici finora dicono meno effetto sulla glicemia e più chili persi.\n\nIl test genetico prima della ricetta è un'idea. Per ora, appunto, un'idea.",
+   "x_posts": [
+    "https://x.com/davidasinclair/status/2138649128980959317"
+   ],
+   "links": [
+    [
+     "bioRxiv (preprint, 30/12/2026) – Mezzavilla, Marcati, Pili et al., Paleolithic selection and mammalian evolution at a GLP-1 receptor residue",
+     "https://www.biorxiv.org/content/10.64898/2026.12.30.776958v1"
+    ]
+   ],
+   "checks": [
+    "Preprint non revisionato",
+    "Frequenze 34% / 6% / ~1% citate nel preprint da gnomAD v4.2.1",
+    "L'ipotesi «accumulare grasso quando il cibo scarseggiava» è di Sinclair su X, non è scritta nell'abstract: l'ho lasciata fuori"
+   ],
+   "id": "n175",
+   "ord": 192,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
+  {
+   "emoji": "🔢",
+   "titolo": "Primo dell'anno",
+   "tema": "tech",
+   "batch": "01/01",
+   "body": "Brindisi, conto alla rovescia, calendario nuovo. E un numero che non si lascia dividere da nessuno.\n\nIl 2027 è primo: divisibile solo per 1 e per sé stesso. L'ultimo anno primo era il 2017, **10** anni fa: in mezzo 2019, 2021, 2023 e 2025 fanno 3×673, 43×47, 7×17² e 45². Ma c'è di più, come ha notato Bryan Johnson su X: il 2027 è anche un *primo sicuro*, perché (2027−1)/2 = 1013 è a sua volta primo. L'ultimo anno così era il 1907, **120** anni fa ([OEIS A005385](https://oeis.org/A005385)).\n\n**Però, però, però.** Anche il 2029 è primo, quindi 2027 e 2029 sono primi gemelli, separati da un solo numero pari. La coppia precedente era 1997–1999; la prossima sarà 2081–2083, tra **54** anni ([OEIS A001359](https://oeis.org/A001359)). Chi vuole godersela ha tempo fino a fine 2029.\n\nBuon anno. Indivisibile.",
+   "x_posts": [
+    "https://x.com/bryan_johnson/status/2138834597135646747"
+   ],
+   "links": [
+    [
+     "OEIS A005385 – Safe primes",
+     "https://oeis.org/A005385"
+    ],
+    [
+     "OEIS A001359 – Lesser of twin primes",
+     "https://oeis.org/A001359"
+    ]
+   ],
+   "checks": [
+    "Primalità, primi sicuri (1907 → 2027) e coppie di gemelli (1997, 2027, 2081) calcolati da me per divisione; le pagine OEIS sono il riferimento, non ho letto i b-file riga per riga"
+   ],
+   "id": "n174",
+   "ord": 191,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "images": [],
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🏺",
    "titolo": "Firmato Dave (contro la legge)",
