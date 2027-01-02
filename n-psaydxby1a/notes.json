@@ -1,7 +1,43 @@
 {
  "titolo": "Note Futuro Fortissimo",
- "aggiornato": "2027-01-01",
+ "aggiornato": "2027-01-02",
  "notes": [
+  {
+   "emoji": "📚",
+   "titolo": "Cinquantotto e lode (quasi)",
+   "body": "Una griglia color crema, mese per mese, e in fondo «58 books, 2026». Dan Shipper ha pubblicato così su X [i libri letti nel 2026](https://x.com/danshipper/status/2139085778428805616), da *The Outsider* di Colin Wilson a gennaio a D. H. Lawrence a dicembre.\n\nDentro c'è di tutto: Kant, Borges, Oppenheimer, Steve Jobs, tre Annie Dillard e un blocco di pensiero ebraico, da Buber a Scholem. In un [secondo post](https://x.com/danshipper/status/2139090921568522544) li ha divisi per domanda, da «What is real?» a «What does war do to people?».\n\n**Però, però, però.** Subito dopo ha aggiunto: «to avoid the stolen valor: i didnt finish ulysses or being and time». Due dei 58 sono letture a metà. A chi chiedeva da quale libro ebraico cominciare ha risposto solo: «Buber!».\n\nPiù di un libro a settimana. Anche contando quelli lasciati a metà.",
+   "tema": "uomo",
+   "x_posts": [
+    "https://x.com/danshipper/status/2139085778428805616"
+   ],
+   "links": [
+    [
+     "Dan Shipper su X, versione divisa per domande (categorized)",
+     "https://x.com/danshipper/status/2139090921568522544"
+    ]
+   ],
+   "checks": [
+    "Il conteggio di 58 viene dalla scritta nell'immagine; ho identificato tutte le 58 copertine",
+    "La copertina di Pirsig a dicembre è Lila, non Zen and the Art of Motorcycle Maintenance",
+    "Le risposte di Dan («i didnt finish ulysses or being and time», «Buber!») sono state lette tramite la ricerca X nella conversazione del post"
+   ],
+   "images": [
+    {
+     "src": "assets/danshipper-books-2026.jpg",
+     "caption": "I 58 libri letti da Dan Shipper nel 2026, mese per mese",
+     "credit": "Dan Shipper su X",
+     "href": "https://x.com/danshipper/status/2139085778428805616"
+    }
+   ],
+   "id": "n177",
+   "batch": "02/01, link di Michele",
+   "ord": 194,
+   "stato": "da fare",
+   "done": false,
+   "used_in": null,
+   "chart": null,
+   "backrefs": []
+  },
   {
    "emoji": "🪰",
    "titolo": "Mosche bianche (anzi, grigie)",
